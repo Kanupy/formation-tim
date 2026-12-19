@@ -2,6 +2,8 @@
 
 ## Référentiels de codage (font foi)
 
+Éditions utilisées pour la version 1 de ce module : CIM-10 FR 2023 (version provisoire 2024), guide méthodologique MCO 2024 (BO santé 2024/22), manuel des GHM 2024 (volume 1 et volume 2, CMD 05).
+
 - ATIH, **CIM-10 FR à usage PMSI**, édition de l'année en cours (chapitre IX, catégories I11, I13, I50).
 - ATIH, **Guide méthodologique de production des informations relatives à l'activité médicale et à sa facturation en MCO** (Bulletin officiel santé) : définition du DP, du DR, des DAS ; situations cliniques ; consignes de codage du chapitre V.
 - ATIH, **Manuel des GHM**, volume 2, CMD 05 « Affections de l'appareil circulatoire », racine 05M09 ; annexe des CMA.

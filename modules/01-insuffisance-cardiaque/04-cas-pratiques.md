@@ -33,7 +33,7 @@ Homme de 71 ans, cardiopathie ischémique (infarctus il y a 6 ans, stent), IC co
   - **N17.9** insuffisance rénale aiguë (prise en charge : adaptation thérapeutique et surveillance) ;
   - **Z91.1** non-observance du traitement (facteur déclenchant documenté) ;
   - **Z95.5** présence d'implant coronaire.
-- **Pas d'E87.1** : hyponatrémie ni traitée ni surveillée spécifiquement.
+- **Pas d'E87.18** : hyponatrémie ni traitée, ni explorée, ni surveillée spécifiquement.
 - Racine **05M09** ; l'IRA peut augmenter le niveau de sévérité (vérifier son niveau CMA).
 
 </details>

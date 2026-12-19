@@ -66,6 +66,6 @@ flowchart TD
     Q2 -- "Non" --> NON["Ne pas coder"]
 ```
 
-Exemples : une **hyponatrémie** à 132 mmol/L simplement notée → **non codée** ; la même avec restriction hydrique et ionogrammes répétés → **E87.1 codée**.
+Exemples : une **hyponatrémie** à 132 mmol/L simplement notée → **non codée** ; la même avec restriction hydrique et ionogrammes répétés → **E87.18 codée** (E87.10 si natrémie < 120 mmol/L).
 
 ➡️ Suite : [Cas pratiques](04-cas-pratiques.md)

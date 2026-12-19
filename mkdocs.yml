@@ -9,6 +9,10 @@ site_dir: site
 
 theme:
   name: material
+  custom_dir: site-src/overrides
+  font:
+    text: Atkinson Hyperlegible Next
+    code: Atkinson Hyperlegible Mono
   language: fr
   logo: assets/logo.svg
   favicon: assets/logo.png
@@ -38,6 +42,9 @@ theme:
 
 extra_css:
   - stylesheets/extra.css
+
+extra_javascript:
+  - javascripts/codes.js
 
 markdown_extensions:
   - admonition

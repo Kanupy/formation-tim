@@ -1,11 +1,129 @@
+/* Formation TIM : thème du site.
+   Sarcelle #0E5E6F, orange #E4572E, bleu clair #9CCFD8 (couleurs du logo). */
 :root {
-  --md-primary-fg-color: #0E5E6F;
-  --md-primary-fg-color--light: #9CCFD8;
-  --md-primary-fg-color--dark: #0A4652;
-  --md-accent-fg-color: #E4572E;
+  --tim-sarcelle: #0E5E6F;
+  --tim-sarcelle-fonce: #0A4652;
+  --tim-orange: #E4572E;
+  --tim-bleu: #9CCFD8;
+  --tim-papier: #F4F8F8;
+  --tim-encre: #16343C;
+  --md-text-font: "Atkinson Hyperlegible Next";
+  --md-code-font: "Atkinson Hyperlegible Mono";
+}
+[data-md-color-scheme="default"] {
+  --md-primary-fg-color: var(--tim-sarcelle);
+  --md-primary-fg-color--light: #2C7F8F;
+  --md-primary-fg-color--dark: var(--tim-sarcelle-fonce);
+  --md-accent-fg-color: var(--tim-orange);
+  --md-default-bg-color: var(--tim-papier);
+  --md-default-fg-color: rgba(22, 52, 60, .92);
+  --md-typeset-color: var(--tim-encre);
+  --md-typeset-a-color: var(--tim-sarcelle);
+  --tim-puce-fond: rgba(156, 207, 216, .38);
+  --tim-puce-texte: var(--tim-sarcelle-fonce);
 }
 [data-md-color-scheme="slate"] {
-  --md-primary-fg-color: #0E5E6F;
-  --md-accent-fg-color: #E4572E;
+  --md-primary-fg-color: var(--tim-sarcelle-fonce);
+  --md-primary-fg-color--light: var(--tim-sarcelle);
+  --md-primary-fg-color--dark: #07343D;
+  --md-accent-fg-color: #F0805F;
+  --md-default-bg-color: #0F2329;
+  --md-default-bg-color--light: #14303A;
+  --md-code-bg-color: #14303A;
+  --md-typeset-a-color: var(--tim-bleu);
+  --tim-puce-fond: rgba(156, 207, 216, .14);
+  --tim-puce-texte: var(--tim-bleu);
 }
+
+/* Typographie : un seul corps de texte, très lisible, échelle 1 / 1.25 / 1.6 / 2.2 */
+.md-typeset { font-size: .86rem; line-height: 1.65; }
+.md-typeset h1 { font-weight: 700; font-size: 2.1em; line-height: 1.15; letter-spacing: -.01em; color: var(--md-typeset-color); margin-bottom: .9em; }
+.md-typeset h2 { font-weight: 700; font-size: 1.45em; line-height: 1.25; margin-top: 1.8em; }
+.md-typeset h3 { font-weight: 700; font-size: 1.15em; }
+.md-content__inner > p, .md-content__inner > ul, .md-content__inner > ol { max-width: 38em; }
+
+/* En-tête : le logo garde son cadre blanc sur la barre sarcelle */
 .md-header__button.md-logo img { height: 1.8rem; border-radius: 6px; box-shadow: 0 0 0 1.5px rgba(255,255,255,.85); }
+
+/* Codes CIM-10 et racines de GHM */
+.tim-cim {
+  font-family: var(--md-code-font), ui-monospace, monospace;
+  font-weight: 700;
+  font-size: .94em;
+  color: var(--tim-puce-texte);
+  background: var(--tim-puce-fond);
+  padding: .05em .32em;
+  border-radius: 3px;
+  white-space: nowrap;
+}
+
+/* Tableaux de codes */
+.md-typeset table:not([class]) { font-size: .8rem; border-radius: 4px; border-color: var(--tim-puce-fond); }
+.md-typeset table:not([class]) th { background: var(--tim-sarcelle); color: #fff; font-weight: 700; }
+[data-md-color-scheme="slate"] .md-typeset table:not([class]) th { background: #14303A; color: var(--tim-bleu); }
+
+/* Corrigés repliés : une fiche de correction, pas une alerte */
+.md-typeset details:not([class]) {
+  border: none;
+  border-left: 4px solid var(--tim-orange);
+  border-radius: 0 4px 4px 0;
+  background: var(--md-default-bg-color--light, #fff);
+  box-shadow: none;
+  font-size: .82rem;
+}
+[data-md-color-scheme="default"] .md-typeset details:not([class]) { background: #fff; }
+.md-typeset details:not([class]) > summary { background: transparent; font-weight: 700; color: var(--tim-orange); padding-left: 2.2rem; }
+.md-typeset details:not([class]) > summary::before { background-color: var(--tim-orange); -webkit-mask-image: var(--md-admonition-icon--success); mask-image: var(--md-admonition-icon--success); }
+.md-typeset details:not([class]) > summary::after { color: var(--tim-orange); }
+
+/* Citations (encadrés 📚 💡 ⚠️ des modules) */
+.md-typeset blockquote { border-left: 4px solid var(--tim-bleu); color: inherit; background: var(--tim-puce-fond); padding: .5em 1em; border-radius: 0 4px 4px 0; }
+
+/* Schémas Mermaid : un plan de travail clair */
+.md-typeset .mermaid { padding: 1em; background: #fff; border-radius: 4px; border: 1px solid var(--tim-puce-fond); }
+[data-md-color-scheme="slate"] .md-typeset .mermaid { background: #14303A; }
+
+/* Accueil */
+.tim-hero { background: var(--tim-sarcelle); color: #fff; }
+[data-md-color-scheme="slate"] .tim-hero { background: #0A3A44; }
+.tim-hero__inner {
+  max-width: 61rem; margin: 0 auto; padding: 3.2rem .8rem 3.4rem;
+  display: grid; grid-template-columns: 1.05fr 1fr; gap: 3rem; align-items: center;
+}
+.tim-hero h1 { font-size: 2.3rem; line-height: 1.1; font-weight: 800; margin: 0 0 1rem; letter-spacing: -.015em; color: #fff; }
+.tim-hero p { font-size: .95rem; line-height: 1.6; max-width: 30em; margin: 0 0 1.6rem; color: rgba(255,255,255,.88); }
+.tim-hero__bouton {
+  display: inline-block; background: var(--tim-orange); color: #fff; font-weight: 700; font-size: .8rem;
+  padding: .7em 1.1em; border-radius: 4px;
+}
+.tim-hero__bouton:hover, .tim-hero__bouton:focus-visible { background: #C9431D; color: #fff; }
+.tim-hero a:focus-visible { outline: 3px solid var(--tim-bleu); outline-offset: 3px; }
+
+.tim-code { margin: 0; }
+.tim-code__code {
+  font-family: var(--md-code-font), ui-monospace, monospace; font-weight: 700;
+  font-size: clamp(3.4rem, 9vw, 5.6rem); line-height: 1; letter-spacing: .02em; display: flex;
+}
+.tim-code__code span { padding-bottom: .12em; border-bottom: 4px solid currentColor; margin-right: .08em; }
+.tim-code .s1 { color: #fff; }
+.tim-code .s2 { color: var(--tim-bleu); }
+.tim-code .s3 { color: #FF8A66; }
+.tim-code__parts { list-style: none; margin: 1.1rem 0 0; padding: 0; font-size: .8rem; line-height: 1.5; }
+.tim-code__parts li { margin: 0 0 .35rem; color: rgba(255,255,255,.9); display: grid; grid-template-columns: 2.6em 1fr; gap: .6em; }
+.tim-code__parts b { font-family: var(--md-code-font), ui-monospace, monospace; }
+.tim-code__parts li.s1 b { color: #fff; } .tim-code__parts li.s2 b { color: var(--tim-bleu); } .tim-code__parts li.s3 b { color: #FF8A66; }
+.tim-code figcaption { margin-top: .9rem; font-size: .72rem; color: rgba(255,255,255,.7); }
+
+@media (prefers-reduced-motion: no-preference) {
+  .tim-code__code span { animation: tim-souligne .5s ease-out both; }
+  .tim-code__code .s2 { animation-delay: .35s; } .tim-code__code .s3 { animation-delay: .7s; }
+  .tim-code__parts li { animation: tim-apparait .4s ease-out both; }
+  .tim-code__parts .s1 { animation-delay: .2s; } .tim-code__parts .s2 { animation-delay: .55s; } .tim-code__parts .s3 { animation-delay: .9s; }
+}
+@keyframes tim-souligne { from { border-bottom-color: transparent; } }
+@keyframes tim-apparait { from { opacity: 0; } }
+
+@media (max-width: 44.9em) {
+  .tim-hero__inner { grid-template-columns: 1fr; gap: 2rem; padding: 2rem 1rem 2.4rem; }
+  .tim-hero h1 { font-size: 1.8rem; }
+}

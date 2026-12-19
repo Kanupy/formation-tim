@@ -14,6 +14,10 @@ C'est une maladie **chronique**, ponctuée d'épisodes de **décompensation aigu
 
 ## 1.2 Rappels : comment fonctionne la pompe cardiaque
 
+![Anatomie du cœur en coupe frontale : quatre cavités, quatre valves et gros vaisseaux](images/coeur-anatomie.svg)
+
+Le trajet du sang, en résumé :
+
 ```mermaid
 flowchart LR
     VC["Veines caves"] --> OD["Oreillette droite"] --> VD["Ventricule droit"] --> AP["Artère pulmonaire"] --> P["Poumons<br/>(oxygénation)"]
@@ -29,6 +33,8 @@ flowchart LR
   - la **postcharge** : la résistance contre laquelle le ventricule éjecte (pression artérielle, rétrécissement aortique).
 - La **fraction d'éjection du ventricule gauche (FEVG)** est le pourcentage du volume du VG éjecté à chaque battement. Normale : environ 55 à 70 %. Elle est mesurée en **échocardiographie** (ETT).
 
+![Calcul de la FEVG et correspondance avec l'extension du code CIM-10 FR](images/fevg.svg)
+
 ## 1.3 Les mécanismes de l'IC
 
 ### Dysfonction systolique et diastolique
@@ -39,6 +45,8 @@ flowchart LR
 | FEVG (seuils ESC) | ≤ 40 % | 41 à 49 % | ≥ 50 % |
 | Mécanisme dominant | Le VG se **contracte mal** (dysfonction systolique) | Intermédiaire | Le VG se **remplit mal**, il est rigide (dysfonction diastolique) |
 | Terrain typique | Infarctus, cardiomyopathie dilatée | Variable | Sujet âgé, femme, HTA, diabète, obésité, FA |
+
+![Ventricule gauche normal, dilaté à paroi fine, ou épaissi à cavité petite](images/remodelage.svg)
 
 > 🔎 **Pour le TIM** : la FEVG conditionne l'**extension du code** en CIM-10 FR. Attention, les seuils ATIH ne sont pas exactement ceux de l'ESC (voir [codage](02-codage-pmsi.md#24-lextension-fevg)).
 
@@ -74,6 +82,8 @@ flowchart TD
     G -- "évolution fréquente" --> GL["IC GLOBALE<br/>(congestive)<br/>signes gauches + droits"]
     D --> GL
 ```
+
+![Signes de l'IC gauche (poumons) et de l'IC droite (veines, foie, jambes)](images/ic-gauche-droite.svg)
 
 | Forme | Signes | Causes principales |
 |---|---|---|

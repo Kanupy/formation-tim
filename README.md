@@ -12,7 +12,7 @@ Chaque module associe :
 
 1. une partie **physiopathologie**, pour comprendre la maladie et savoir lire un dossier médical ;
 2. une partie **codage PMSI MCO** (CIM-10 FR, règles du guide méthodologique, impact sur le groupage) ;
-3. des **schémas et arbres de décision** (Mermaid, affichés directement par GitHub) ;
+3. des **schémas anatomiques** (SVG originaux) et des **arbres de décision** (Mermaid, affichés directement par GitHub) ;
 4. des **cas pratiques** avec corrigés.
 
 ## Modules

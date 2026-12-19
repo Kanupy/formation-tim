@@ -15,6 +15,10 @@
 - McDonagh T.A. et al. *2021 ESC Guidelines for the diagnosis and treatment of acute and chronic heart failure.* Eur Heart J 2021 ; mise à jour ciblée 2023.
 - Haute Autorité de santé, parcours de soins de l'insuffisance cardiaque.
 
+## Schémas
+
+Les schémas anatomiques du dossier `images/` sont des dessins originaux réalisés pour ce module (SVG modifiables). Ils sont volontairement simplifiés et ne sont pas à l'échelle.
+
 ## Glossaire
 
 | Sigle | Signification |

@@ -31,4 +31,4 @@ flowchart LR
     D --> E["Vérifier<br/>GHM 05M09, sévérité"]
 ```
 
-> 📚 Codes et règles vérifiés sur la CIM-10 FR (édition 2023), le guide méthodologique MCO 2024 et le manuel des GHM 2024, consultés en décembre 2026. Vérifier l'édition en vigueur avant chaque session de formation.
+> 📚 Codes et règles vérifiés sur les référentiels 2026 : CIM-10 FR à usage PMSI, guide méthodologique MCO (BO du 29 avril 2026), manuel des GHM et CoCoA 2026. Vérifier l'édition en vigueur avant chaque session de formation.

@@ -29,7 +29,7 @@ flowchart TD
     B -- "Gauches + droits :<br/>dyspnée + œdèmes MI,<br/>turgescence jugulaire" --> I500["I50.0-"]
     B -- "Droits secondaires<br/>à une IC gauche" --> I500
     B -- "Rien de précisé,<br/>même après relecture<br/>et question au médecin" --> I509["I50.9<br/>(pas d'extension)"]
-    I501 --> F{"FEVG chiffrée<br/>disponible ?"}
+    I501 --> F{"FEVG chiffrée<br/>disponible ?<br/>(si plusieurs : la plus basse)"}
     I500 --> F
     F -- "Non" --> X9["5e caractère = 9"]
     F -- "Oui" --> V{"Valeur"}

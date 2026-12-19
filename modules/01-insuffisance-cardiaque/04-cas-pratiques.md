@@ -34,7 +34,7 @@ Homme de 71 ans, cardiopathie ischémique (infarctus il y a 6 ans, stent), IC co
   - **Z91.1** non-observance du traitement (facteur déclenchant documenté) ;
   - **Z95.5** présence d'implant coronaire.
 - **Pas d'E87.18** : hyponatrémie ni traitée, ni explorée, ni surveillée spécifiquement.
-- Racine **05M09** ; l'IRA peut augmenter le niveau de sévérité (vérifier son niveau CMA).
+- Racine **05M09**. N17.9 est une CMA de niveau **3** : avec une durée de séjour suffisante, le séjour peut monter en niveau 3.
 
 </details>
 
@@ -64,7 +64,7 @@ Homme de 64 ans, douleur thoracique, sus-décalage ST antérieur. Coronarographi
 <summary>Corrigé</summary>
 
 - **DP : I21.0-** (infarctus transmural de la paroi antérieure, extension selon la CIM-10 FR en vigueur).
-- **DAS : R57.0** choc cardiogénique ; **I50.12** IVG à FEVG < 40 % (si l'IC est mentionnée par le médecin).
+- **DAS : R57.0** choc cardiogénique (CMA de niveau 3) ; **I50.12** IVG à FEVG < 40 % (si l'IC est mentionnée par le médecin).
 - Actes CCAM : coronarographie, angioplastie (acte classant) : racine interventionnelle de la CMD 05, **pas** 05M09.
 - Mode de sortie : décès.
 
@@ -86,6 +86,20 @@ Patiente de 69 ans, décompensation cardiaque gauche, ETT du séjour : « FEVG 4
 
 ---
 
+## Cas 6 : plusieurs FEVG
+
+Homme de 75 ans, IC connue. Le courrier d'admission cite une ETT d'il y a 8 mois : FEVG 35 %. ETT du séjour après traitement : FEVG 45 %. Signes gauches et droits. Quelle extension ?
+
+<details>
+<summary>Corrigé</summary>
+
+- **I50.02** : consigne de la formation, on retient la **FEVG la plus basse** documentée (35 %, < 40 %).
+- Rappel : cette convention n'est pas écrite dans les référentiels ATIH ; elle doit être partagée par le DIM de l'établissement.
+
+</details>
+
+---
+
 ## Quiz express
 
 1. Un OAP cardiogénique se code-t-il J81 ?
@@ -98,7 +112,7 @@ Patiente de 69 ans, décompensation cardiaque gauche, ETT du séjour : « FEVG 4
 <summary>Réponses</summary>
 
 1. Non : **I50.1-**.
-2. **9** (non précisée), après avoir vérifié l'absence d'ETT.
+2. **9** (non précisée), après avoir vérifié l'absence d'ETT. Si plusieurs FEVG : la plus basse.
 3. **I50.-** + **I10** (si l'HTA remplit les critères de DAS).
 4. **05M09** Insuffisances cardiaques et états de choc circulatoire.
 5. Non : pas de prise en charge, pas de DAS.

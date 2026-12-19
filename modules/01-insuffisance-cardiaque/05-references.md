@@ -2,7 +2,9 @@
 
 ## Référentiels de codage (font foi)
 
-Éditions utilisées pour la version 1 de ce module : CIM-10 FR 2023 (version provisoire 2024), guide méthodologique MCO 2024 (BO santé 2024/22), manuel des GHM 2024 (volume 1 et volume 2, CMD 05).
+Éditions utilisées pour ce module : CIM-10 FR à usage PMSI 2026, guide méthodologique MCO 2026 (version définitive, BO du 29 avril 2026), manuel des GHM 2026 (volumes 1 et 2), CoCoA 2026.
+
+- **CoCoA 2026**, vademecum de codage CIM-10 pour le PMSI MCO et SMR (collectif CoCoA, diffusé par Solimed : https://www.solimed.fr/cocoa/). Il rassemble notes d'inclusion et d'exclusion, consignes du guide méthodologique, réponses AGORA et niveaux de CMA. Outil d'aide : il ne remplace pas les publications de l'ATIH.
 
 - ATIH, **CIM-10 FR à usage PMSI**, édition de l'année en cours (chapitre IX, catégories I11, I13, I50).
 - ATIH, **Guide méthodologique de production des informations relatives à l'activité médicale et à sa facturation en MCO** (Bulletin officiel santé) : définition du DP, du DR, des DAS ; situations cliniques ; consignes de codage du chapitre V.

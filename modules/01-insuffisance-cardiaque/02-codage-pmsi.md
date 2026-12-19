@@ -1,6 +1,6 @@
 # 2. Codage PMSI MCO de l'insuffisance cardiaque
 
-> 📚 Vérifié sur la **CIM-10 FR** (édition 2023, publiée par l'ATIH en 2024), le **guide méthodologique MCO 2024** (BO santé 2024/22) et le **manuel des GHM 2024** (volumes 1 et 2). Avant chaque session, confronter aux éditions de l'année en cours. Les points marqués **⚠️ À vérifier** ne sont pas tranchés par ces documents.
+> 📚 Vérifié sur les référentiels **2026** : CIM-10 FR à usage PMSI 2026, **guide méthodologique MCO 2026** (version définitive, BO du 29 avril 2026), **manuel des GHM 2026** (volumes 1 et 2, dont l'annexe des CMA) et **CoCoA 2026** (Solimed) pour les notes d'inclusion et d'exclusion et les consignes AGORA. Le point marqué **⚠️ À vérifier** n'est tranché par aucun de ces documents.
 
 ## 2.1 Où se trouve l'IC dans la CIM-10
 
@@ -21,9 +21,9 @@ Les catégories voisines à connaître :
 | **I13.2-** | Cardionéphropathie hypertensive avec insuffisance cardiaque (congestive) et rénale | HTA + IC + insuffisance rénale |
 | **I97.1** | Autres troubles fonctionnels après chirurgie cardiaque | IC **après chirurgie cardiaque** ou due à une prothèse |
 | **R57.0** | Choc cardiogénique | Défaillance circulatoire avec hypoperfusion d'organes |
-| **I27.9** / **I26.0** | Cardiopathie pulmonaire / embolie pulmonaire avec cœur pulmonaire aigu | IC **droite isolée** d'origine pulmonaire |
+| **I27.9** / **I26.0** | Affection cardiopulmonaire, sans précision (cœur pulmonaire chronique SAI) / embolie pulmonaire avec mention de cœur pulmonaire aigu | IC **droite isolée** d'origine pulmonaire |
 | **P29.0** | Insuffisance cardiaque néonatale | Nouveau-né |
-| **O75.4**, **O99.4** | Complication obstétricale / maladie de l'appareil circulatoire compliquant la grossesse | Grossesse, accouchement, post-partum |
+| **O75.4** ; **O00-O07, O08.8** | IC compliquant un acte de chirurgie obstétricale ou un acte obstétrical ; compliquant un avortement, une grossesse extra-utérine ou molaire | Exclusions de I50 (chapitre XV) |
 | **I46.-** | Arrêt cardiaque | Ne pas confondre avec l'IC |
 
 ## 2.2 Choisir entre I50.0, I50.1 et I50.9
@@ -42,7 +42,7 @@ La catégorie I50 exclut l'IC **due à l'hypertension** (I11.0) et l'IC avec att
 - La seule coexistence d'une HTA et d'une IC **ne suffit pas** : on code alors **I50.-** + **I10** (HTA essentielle) si l'HTA remplit les conditions d'un DAS.
 - HTA + IC + néphropathie hypertensive → **I13.-** (la catégorie comprend « tout état classé en I11.- associé à tout état classé en I12.- »). **I13.0-** sans insuffisance rénale, **I13.2-** avec insuffisance rénale. Penser à coder en plus le stade de la maladie rénale chronique (**N18.-**).
 
-> ⚠️ **À vérifier** : le guide méthodologique 2024 ne donne pas de consigne spécifique sur l'association HTA / IC ; la règle ci-dessus découle des notes d'inclusion et d'exclusion de la CIM-10. Se référer aussi à la doctrine du DIM de l'établissement.
+> 📖 Ni le guide méthodologique 2026 ni CoCoA 2026 n'ajoutent de consigne sur l'association HTA / IC : la règle découle uniquement des notes d'inclusion (I11, I13) et d'exclusion (I50) de la CIM-10. Le mot clé est **« dû à »** : il faut que le lien de causalité figure dans le dossier.
 
 ## 2.4 L'extension FEVG
 
@@ -61,7 +61,7 @@ Exemples : **I50.02** = IC congestive à FEVG < 40 % ; **I50.10** = insuffisance
 
 Où trouver la FEVG ? Dans l'ordre : compte rendu d'ETT du séjour, lettre de sortie, dernier compte rendu d'échographie antérieur cité dans le dossier. Le **9 (non précisée)** n'est acceptable que si aucune valeur n'est disponible.
 
-> ⚠️ **À vérifier** : ni la CIM-10 FR ni le guide méthodologique 2024 ne précisent quelle mesure retenir quand plusieurs FEVG figurent au dossier. Convention proposée : la mesure du séjour, à défaut la plus récente documentée. À valider avec le médecin DIM.
+> 📌 **Plusieurs FEVG au dossier : retenir la plus basse.** C'est la consigne retenue pour cette formation. Ni la CIM-10 FR, ni le guide méthodologique 2026, ni CoCoA 2026 ne tranchent ce point : vérifier qu'elle correspond à la doctrine du DIM de votre établissement.
 
 ## 2.5 Le diagnostic principal (DP)
 
@@ -98,12 +98,30 @@ Une anomalie biologique simplement notée, sans investigation, traitement ni sur
 | **Étiologie** | I25.5 cardiomyopathie ischémique ; I25.2 infarctus ancien ; I42.0 cardiomyopathie dilatée ; I35.0 rétrécissement aortique ; I34.0 insuffisance mitrale ; E85.- amylose | Documentée dans le dossier |
 | **Troubles du rythme** | I48.- fibrillation et flutter auriculaires (le 4ᵉ caractère précise le type) | Pris en charge (contrôle de fréquence, anticoagulation) |
 | **Complications rénales et métaboliques** | N17.- insuffisance rénale aiguë ; N18.- maladie rénale chronique ; **E87.1-** hyponatrémie (E87.10 si < 120 mmol/L, sinon E87.18) ; **E87.5-** hyperkaliémie (E87.50 si > 6,5 mmol/L, sinon E87.58). Pour ces deux subdivisions, le code père est interdit | **Prise en charge** (adaptation de traitement, surveillance spécifique) |
-| **Choc** | R57.0 choc cardiogénique | Défini par le médecin |
+| **Choc** | R57.0 choc cardiogénique | Diagnostic posé par le médecin |
 | **Facteurs déclenchants** | J18.- pneumopathie ; D64.9 anémie ; Z91.1 non-observance du traitement | Documentés |
 | **Comorbidités** | E11.- diabète de type 2 ; J44.- BPCO ; E66.- obésité ; E4x dénutrition | Prise en charge |
 | **Statuts** | Z95.0 stimulateur cardiaque ; Z95.1 pontage aortocoronaire ; Z95.2 prothèse valvulaire ; Z95.5 implant coronaire ; Z92.1 traitement anticoagulant au long cours | Utiles à la description du séjour |
 
-> ⚠️ **À vérifier** : le niveau de sévérité de chaque code dans la liste des **CMA** (annexe 4 du manuel des GHM, volume 1) et les exclusions DP / CMA de l'année.
+### Niveaux de sévérité (CMA) en 2026
+
+Source : annexe des CMA du manuel des GHM 2026, volume 1 (concordant avec CoCoA 2026).
+
+| Code | Niveau CMA | Commentaire |
+|---|---|---|
+| I50.0-, I50.1-, I50.9 | **2** | Toutes extensions FEVG. Utile quand l'IC est en **DAS** d'un autre DP |
+| I11.0-, I13.0-, I13.2- | **2** | |
+| R57.0 choc cardiogénique | **3** | |
+| N17.9 insuffisance rénale aiguë SAI | **3** | |
+| E87.10 hyponatrémie < 120 mmol/L | **3** | E87.18 : niveau **2** |
+| E87.50 hyperkaliémie > 6,5 mmol/L | **2** | E87.58 : niveau **2** |
+| E44.0 dénutrition modérée ; E43 dénutrition grave | **3** | |
+| I48.- fibrillation et flutter auriculaires | **2** | |
+| J18.9 pneumopathie SAI | **2** | |
+| I97.1 ; I27.9 | **2** | |
+| I10 ; I25.5 ; J81 ; D64.9 | non CMA | |
+
+Attention aux **exclusions** : un DAS n'est pas compté comme CMA s'il appartient à une liste d'exclusion liée au DP; chaque code CMA est rattaché à sa liste d'exclusion dans l'annexe du manuel des GHM. Dans la racine 05M09, les diagnostics de la liste D-338 « Exclusions CMA médecine » ne sont pas pris en compte comme CMA.
 
 ## 2.7 Groupage : CMD 05, racine 05M09
 

@@ -1,0 +1,11 @@
+:root {
+  --md-primary-fg-color: #0E5E6F;
+  --md-primary-fg-color--light: #9CCFD8;
+  --md-primary-fg-color--dark: #0A4652;
+  --md-accent-fg-color: #E4572E;
+}
+[data-md-color-scheme="slate"] {
+  --md-primary-fg-color: #0E5E6F;
+  --md-accent-fg-color: #E4572E;
+}
+.md-header__button.md-logo img { height: 1.8rem; border-radius: 6px; box-shadow: 0 0 0 1.5px rgba(255,255,255,.85); }

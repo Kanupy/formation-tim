@@ -1,0 +1,68 @@
+site_name: Formation TIM
+site_description: Modules de formation pour les TIM, physiopathologie et codage PMSI
+site_url: https://kanupy.github.io/formation-tim/
+repo_url: https://github.com/Kanupy/formation-tim
+repo_name: Kanupy/formation-tim
+edit_uri: ""
+docs_dir: build-docs
+site_dir: site
+
+theme:
+  name: material
+  language: fr
+  logo: assets/logo.svg
+  favicon: assets/logo.png
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-night
+        name: Passer en mode sombre
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-sunny
+        name: Passer en mode clair
+  features:
+    - navigation.sections
+    - navigation.indexes
+    - navigation.footer
+    - navigation.top
+    - search.highlight
+    - content.code.copy
+    - toc.follow
+
+extra_css:
+  - stylesheets/extra.css
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+
+plugins:
+  - search:
+      lang: fr
+
+nav:
+  - Accueil: index.md
+  - "Module 01 : Insuffisance cardiaque":
+      - modules/01-insuffisance-cardiaque/README.md
+      - Physiopathologie: modules/01-insuffisance-cardiaque/01-physiopathologie.md
+      - Codage PMSI: modules/01-insuffisance-cardiaque/02-codage-pmsi.md
+      - Arbres de décision: modules/01-insuffisance-cardiaque/03-arbres-decision.md
+      - Cas pratiques: modules/01-insuffisance-cardiaque/04-cas-pratiques.md
+      - Références et glossaire: modules/01-insuffisance-cardiaque/05-references.md

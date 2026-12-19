@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 128" width="520" height="128" role="img" aria-labelledby="t">
+  <title id="t">Formation TIM : physiopathologie et codage PMSI</title>
+  <g>
+    <rect width="128" height="128" rx="28" fill="#0E5E6F"/>
+    <path d="M34 22h42l18 18v66a4 4 0 0 1-4 4H34a4 4 0 0 1-4-4V26a4 4 0 0 1 4-4z" fill="#FFFFFF"/>
+    <path d="M76 22v14a4 4 0 0 0 4 4h14z" fill="#BFE3E8"/>
+    <path d="M46 34h10v10h10v10H56v10H46V54H36V44h10z" fill="#E4572E"/>
+    <rect x="40" y="76" width="18" height="7" rx="3.5" fill="#0E5E6F"/>
+    <rect x="62" y="76" width="22" height="7" rx="3.5" fill="#9CCFD8"/>
+    <rect x="40" y="89" width="12" height="7" rx="3.5" fill="#0E5E6F"/>
+    <rect x="56" y="89" width="28" height="7" rx="3.5" fill="#9CCFD8"/>
+  </g>
+  <g font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif">
+    <text x="152" y="70" font-size="46" font-weight="700" fill="#0E5E6F">Formation <tspan fill="#E4572E">TIM</tspan></text>
+    <text x="154" y="100" font-size="19" font-weight="500" fill="#4A6670" letter-spacing="0.5">Physiopathologie &amp; codage PMSI</text>
+  </g>
+</svg>

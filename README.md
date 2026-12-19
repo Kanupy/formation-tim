@@ -1,3 +1,10 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/logo-horizontal-sombre.svg">
+    <img src="assets/logo-horizontal.svg" alt="Formation TIM : physiopathologie et codage PMSI" width="420">
+  </picture>
+</p>
+
 # Formation TIM : physiopathologie et codage PMSI
 
 Modules de formation destinés aux **techniciens de l'information médicale (TIM)**.

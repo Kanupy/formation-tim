@@ -35,6 +35,12 @@ flowchart LR
 
 ![Calcul de la FEVG et correspondance avec l'extension du code CIM-10 FR](images/fevg.svg)
 
+### Le cycle cardiaque en mouvement
+
+Chaque battement alterne deux temps : la **systole** (le ventricule se contracte et éjecte) et la **diastole** (il se relâche et se remplit). Les **valves** s'ouvrent et se ferment pour que le sang avance toujours dans le même sens. L'animation ci-dessous montre un battement au ralenti, avec l'ECG et le volume du ventricule gauche qui défilent en même temps : c'est là que se « lit » la FEVG.
+
+![Animation d'un battement : systole puis diastole du ventricule gauche, valves, ECG et courbe de volume](images/cycle-cardiaque.svg)
+
 ## 1.3 Les mécanismes de l'IC
 
 ### Dysfonction systolique et diastolique
@@ -47,6 +53,10 @@ flowchart LR
 | Terrain typique | Infarctus, cardiomyopathie dilatée | Variable | Sujet âgé, femme, HTA, diabète, obésité, FA |
 
 ![Ventricule gauche normal, dilaté à paroi fine, ou épaissi à cavité petite](images/remodelage.svg)
+
+Les mêmes ventricules, en mouvement : le VG dilaté bouge à peine (FEVG réduite), le VG épais se vide bien mais se remplit mal (FEVG préservée).
+
+![Animation : trois ventricules qui battent, normal, à FEVG réduite et à FEVG préservée](images/fevg-comparaison.svg)
 
 > 🔎 **Pour le TIM** : la FEVG conditionne l'**extension du code** en CIM-10 FR. Attention, les seuils ATIH ne sont pas exactement ceux de l'ESC (voir [codage](02-codage-pmsi.md#24-lextension-fevg)).
 

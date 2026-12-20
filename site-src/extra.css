@@ -114,11 +114,26 @@
 .tim-code__parts li.s1 b { color: #fff; } .tim-code__parts li.s2 b { color: var(--tim-bleu); } .tim-code__parts li.s3 b { color: #FF8A66; }
 .tim-code figcaption { margin-top: .9rem; font-size: .72rem; color: rgba(255,255,255,.7); }
 
+/* Exemples du bandeau : figures superposées, une seule visible à la fois */
+.tim-exemples { display: grid; }
+.tim-exemples > .tim-code { grid-area: 1 / 1; }
+.tim-exemples > .tim-code:not(.est-visible) { visibility: hidden; }
+.tim-code__source { display: block; margin-top: .25rem; }
+.tim-code figcaption a { color: #fff; text-decoration: underline; text-underline-offset: 2px; }
+.tim-exemples__points { grid-area: 2 / 1; display: flex; gap: .5rem; margin-top: 1rem; }
+.tim-exemples__points button {
+  width: .6rem; height: .6rem; padding: 0; border-radius: 50%; cursor: pointer;
+  border: 1.5px solid rgba(255,255,255,.7); background: transparent;
+}
+.tim-exemples__points button[aria-current="true"] { background: #fff; border-color: #fff; }
+.tim-exemples__points button:focus-visible { outline: 3px solid var(--tim-bleu); outline-offset: 2px; }
+
 @media (prefers-reduced-motion: no-preference) {
-  .tim-code__code span { animation: tim-souligne .5s ease-out both; }
-  .tim-code__code .s2 { animation-delay: .35s; } .tim-code__code .s3 { animation-delay: .7s; }
-  .tim-code__parts li { animation: tim-apparait .4s ease-out both; }
-  .tim-code__parts .s1 { animation-delay: .2s; } .tim-code__parts .s2 { animation-delay: .55s; } .tim-code__parts .s3 { animation-delay: .9s; }
+  .tim-code.est-visible { animation: tim-apparait .4s ease-out both; }
+  .est-visible .tim-code__code span { animation: tim-souligne .5s ease-out both; }
+  .est-visible .tim-code__code .s2 { animation-delay: .35s; } .est-visible .tim-code__code .s3 { animation-delay: .7s; }
+  .est-visible .tim-code__parts li { animation: tim-apparait .4s ease-out both; }
+  .est-visible .tim-code__parts .s1 { animation-delay: .2s; } .est-visible .tim-code__parts .s2 { animation-delay: .55s; } .est-visible .tim-code__parts .s3 { animation-delay: .9s; }
 }
 @keyframes tim-souligne { from { border-bottom-color: transparent; } }
 @keyframes tim-apparait { from { opacity: 0; } }

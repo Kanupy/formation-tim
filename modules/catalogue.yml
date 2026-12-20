@@ -8,6 +8,9 @@
 #   dossier  : nom du dossier dans modules/ ; absent = module « à venir »
 #   duree    : durée estimée (facultatif)
 #   etat     : texte libre affiché sur la carte (ex. « Version 1, à relire »)
+#   exemple  : (facultatif) code décomposé, affiché à tour de rôle dans le bandeau de l'accueil
+#              code    : le code coupé en 2 ou 3 morceaux (catégorie, sous-catégorie, extension)
+#              parties : une explication par morceau
 #
 # Les modules et les domaines s'affichent dans l'ordre de ce fichier.
 
@@ -18,6 +21,12 @@
   dossier: 01-insuffisance-cardiaque
   duree: 3 h
   etat: Version 1, à relire
+  exemple:
+    code: ["I50", ".1", "2"]
+    parties:
+      - "catégorie : insuffisance cardiaque"
+      - "sous-catégorie : insuffisance ventriculaire gauche"
+      - "extension FEVG : moins de 40 %"
 
 - numero: "02"
   titre: Troubles du rythme et de la conduction
@@ -26,6 +35,11 @@
   dossier: 02-troubles-du-rythme
   duree: 3 h 30
   etat: Version 1, à relire
+  exemple:
+    code: ["I48", ".1"]
+    parties:
+      - "catégorie : fibrillation et flutter auriculaires"
+      - "sous-catégorie : FA persistante (réduite par cardioversion)"
 
 - titre: États de choc
   domaine: Réanimation et urgences

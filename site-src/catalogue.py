@@ -3,6 +3,7 @@
 Appelé par preparer.sh, depuis la racine du dépôt, une fois build-docs/ rempli :
 - remplace la section « ## Modules » de build-docs/index.md par des cartes : modules publiés
   groupés par domaine, puis modules à venir (« En préparation ») ;
+- passe au bandeau (front matter) le nombre de modules publiés et leurs exemples de codes ;
 - écrit mkdocs-site.yml (mkdocs.yml + menu généré), utilisé par `mkdocs build -f mkdocs-site.yml`.
 """
 import html
@@ -116,8 +117,18 @@ def main():
     s, n = re.subn(r"^## Modules\n.*?(?=^## )", lambda _: section_modules(modules), s, count=1, flags=re.M | re.S)
     if n != 1:
         erreur("section « ## Modules » introuvable dans README.md")
-    publies = sum(1 for m in modules if m.get("dossier"))
-    s = s.replace("template: home.html\n", f"template: home.html\nmodules_publies: {publies}\n", 1)
+    publies = [m for m in modules if m.get("dossier")]
+    exemples = []
+    for m in publies:
+        ex = m.get("exemple")
+        if not ex:
+            continue
+        if len(ex.get("code", [])) != len(ex.get("parties", [])) or not 2 <= len(ex["code"]) <= 3:
+            erreur(f"exemple du module {m['numero']} : 2 ou 3 morceaux de code, autant de parties")
+        exemples.append({"module": f"Module {m['numero']} : {m['titre']}", "lien": f"modules/{m['dossier']}/",
+                         "morceaux": [{"code": c, "texte": t} for c, t in zip(ex["code"], ex["parties"])]})
+    entete = yaml.safe_dump({"modules_publies": len(publies), "exemples": exemples}, allow_unicode=True, sort_keys=False)
+    s = s.replace("template: home.html\n", "template: home.html\n" + entete, 1)
     INDEX.write_text(s, encoding="utf-8")
 
     (RACINE / "mkdocs-site.yml").write_text(

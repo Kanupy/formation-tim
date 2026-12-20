@@ -127,3 +127,7 @@
   .tim-hero__inner { grid-template-columns: 1fr; gap: 2rem; padding: 2rem 1rem 2.4rem; }
   .tim-hero h1 { font-size: 1.8rem; }
 }
+
+/* Date de dernière mise à jour (ajoutée automatiquement par preparer.sh) */
+.md-typeset .tim-maj { font-size: .75rem; color: var(--md-default-fg-color--light); margin: -.4rem 0 1.4rem; }
+.md-typeset .tim-maj--page { margin: 2.5rem 0 0; padding-top: .6rem; border-top: 1px solid var(--md-default-fg-color--lightest); }

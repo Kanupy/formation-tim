@@ -21,6 +21,9 @@ Chaque module associe :
 |----|-------|------|
 | 01 | [Insuffisance cardiaque](modules/01-insuffisance-cardiaque/) | Version 1, à relire |
 | 02 | [Troubles du rythme et de la conduction (focus FA)](modules/02-troubles-du-rythme/) | Version 1, à relire |
+| – | États de choc | À venir |
+| – | Insuffisance rénale aiguë et chronique | À venir |
+| – | Anémies | À venir |
 
 ## Utilisation
 
@@ -30,7 +33,11 @@ Chaque module associe :
 
 ## Créer un nouveau module
 
-Copier le dossier [`modules/_modele/`](modules/_modele/) et le renommer `NN-theme` (ex. `03-bpco`), puis l'ajouter au menu (`nav`) de `mkdocs.yml`. La date de dernière mise à jour s'affiche automatiquement sur le site, d'après l'historique git.
+1. Copier le dossier [`modules/_modele/`](modules/_modele/) et le renommer `NN-theme` (ex. `03-bpco`).
+2. Déclarer le module dans [`modules/catalogue.yml`](modules/catalogue.yml) (titre, domaine, résumé, dossier). Pour un module déjà annoncé « à venir », il suffit de compléter son entrée avec `numero`, `dossier`, `duree` et `etat`.
+3. Ajouter sa ligne au tableau ci-dessus.
+
+Sur le site, la carte de l'accueil et le menu sont générés depuis le catalogue ; la date de dernière mise à jour est tirée de l'historique git.
 
 ## Référentiels
 

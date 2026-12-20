@@ -1,0 +1,40 @@
+# Catalogue des modules : source unique de la page d'accueil et du menu du site.
+#
+# Ajouter un module = ajouter une entrée ici (le site se met à jour tout seul).
+#   numero   : deux chiffres (modules publiés ; facultatif pour un module à venir)
+#   titre    : titre court (carte d'accueil et menu)
+#   domaine  : regroupement sur l'accueil (Cardiologie, Néphrologie...)
+#   resume   : une phrase, ce que le TIM saura faire
+#   dossier  : nom du dossier dans modules/ ; absent = module « à venir »
+#   duree    : durée estimée (facultatif)
+#   etat     : texte libre affiché sur la carte (ex. « Version 1, à relire »)
+#
+# Les modules et les domaines s'affichent dans l'ordre de ce fichier.
+
+- numero: "01"
+  titre: Insuffisance cardiaque
+  domaine: Cardiologie
+  resume: Comprendre la FEVG et les décompensations, choisir le bon code I50 et le bon DP.
+  dossier: 01-insuffisance-cardiaque
+  duree: 3 h
+  etat: Version 1, à relire
+
+- numero: "02"
+  titre: Troubles du rythme et de la conduction
+  domaine: Cardiologie
+  resume: Reconnaître la fibrillation atriale et ses types, coder ses complications et ses traitements.
+  dossier: 02-troubles-du-rythme
+  duree: 3 h 30
+  etat: Version 1, à relire
+
+- titre: États de choc
+  domaine: Réanimation et urgences
+  resume: Distinguer les types de choc et coder défaillances d'organes et actes de réanimation.
+
+- titre: Insuffisance rénale aiguë et chronique
+  domaine: Néphrologie
+  resume: Lire créatinine et DFG, coder les stades de l'IRC et l'insuffisance rénale aiguë.
+
+- titre: Anémies
+  domaine: Hématologie
+  resume: Reconnaître les mécanismes d'anémie et coder anémie aiguë, carentielle ou chronique.

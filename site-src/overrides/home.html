@@ -6,7 +6,8 @@
     <div class="tim-hero__texte">
       <h1 id="tim-hero-titre">Comprendre la maladie, puis la coder.</h1>
       <p>Des modules de formation pour les techniciens de l'information médicale : la physiopathologie pour lire le dossier, les règles du PMSI MCO pour choisir le bon code.</p>
-      <a class="tim-hero__bouton" href="modules/01-insuffisance-cardiaque/">Commencer le module 01 : insuffisance cardiaque</a>
+      {% set n = page.meta.modules_publies | default(0) %}
+      <a class="tim-hero__bouton" href="#modules">{% if n > 1 %}Parcourir les {{ n }} modules{% else %}Voir les modules{% endif %}</a>
     </div>
     <figure class="tim-code" aria-label="Lecture du code I50.12">
       <div class="tim-code__code" aria-hidden="true"><span class="s1">I50</span><span class="s2">.1</span><span class="s3">2</span></div>

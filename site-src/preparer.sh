@@ -19,6 +19,32 @@ s = re.sub(r'^# .*\n', "# Présentation\n", s, count=1, flags=re.M)
 s = s.replace("(Mermaid, affichés directement par GitHub)", "(Mermaid)")
 open(p, "w", encoding="utf-8").write("---\ntemplate: home.html\ntitle: Accueil\n---\n\n" + s)
 PY
+# Date de dernière mise à jour, tirée de l'historique git (automatique pour tout module) :
+# - sous le titre du README de chaque module : dernier commit touchant le dossier du module ;
+# - en bas de chaque page : dernier commit touchant le fichier source.
+python3 - <<'PY'
+import datetime, pathlib, re, subprocess
+MOIS = ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août",
+        "septembre", "octobre", "novembre", "décembre"]
+def date_git(chemin):
+    d = subprocess.run(["git", "log", "-1", "--format=%cs", "--", str(chemin)],
+                       capture_output=True, text=True).stdout.strip()
+    j = datetime.date.fromisoformat(d) if d else datetime.date.today()
+    return f"{'1er' if j.day == 1 else j.day} {MOIS[j.month - 1]} {j.year}"
+for module in sorted(pathlib.Path("modules").iterdir()):
+    if not module.is_dir() or module.name.startswith("_"):
+        continue
+    for source in sorted(module.glob("*.md")):
+        cible = pathlib.Path("build-docs") / source
+        s = cible.read_text(encoding="utf-8")
+        if source.name == "README.md":
+            ligne = f'<p class="tim-maj">Dernière mise à jour du module : <strong>{date_git(module)}</strong></p>'
+            s = re.sub(r"^(# .*\n)", lambda m: m.group(1) + "\n" + ligne + "\n", s, count=1, flags=re.M)
+        else:
+            ligne = f'<p class="tim-maj tim-maj--page">Page mise à jour le {date_git(source)}</p>'
+            s = s.rstrip("\n") + "\n\n" + ligne + "\n"
+        cible.write_text(s, encoding="utf-8")
+PY
 # Le modèle de module n'est pas publié sur le site.
 rm -rf build-docs/modules/_modele
 sed -i 's#\[`modules/_modele/`\](modules/_modele/)#[`modules/_modele/`](https://github.com/Kanupy/formation-tim/tree/main/modules/_modele)#' build-docs/index.md

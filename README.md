@@ -29,7 +29,7 @@ Chaque module associe :
 
 ## Créer un nouveau module
 
-Copier le dossier [`modules/_modele/`](modules/_modele/) et le renommer `NN-theme` (ex. `02-bpco`).
+Copier le dossier [`modules/_modele/`](modules/_modele/) et le renommer `NN-theme` (ex. `02-bpco`), puis l'ajouter au menu (`nav`) de `mkdocs.yml`. La date de dernière mise à jour s'affiche automatiquement sur le site, d'après l'historique git.
 
 ## Référentiels
 

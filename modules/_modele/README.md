@@ -1,5 +1,8 @@
 # Module NN : Thème
 
+<!-- La date de dernière mise à jour est ajoutée automatiquement sur le site
+     (sous ce titre et en bas de chaque page), d'après l'historique git : ne pas l'écrire à la main. -->
+
 **Public** : TIM débutants à confirmés · **Durée estimée** : X h · **Prérequis** : …
 
 ## Objectifs pédagogiques

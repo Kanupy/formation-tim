@@ -1,22 +1,35 @@
 {% extends "main.html" %}
 
 {% block hero %}
+{% set n = page.meta.modules_publies | default(0) %}
+{% set exemples = page.meta.exemples | default([]) %}
 <section class="tim-hero" aria-labelledby="tim-hero-titre">
   <div class="tim-hero__inner">
     <div class="tim-hero__texte">
       <h1 id="tim-hero-titre">Comprendre la maladie, puis la coder.</h1>
       <p>Des modules de formation pour les techniciens de l'information médicale : la physiopathologie pour lire le dossier, les règles du PMSI MCO pour choisir le bon code.</p>
-      <a class="tim-hero__bouton" href="modules/01-insuffisance-cardiaque/">Commencer le module 01 : insuffisance cardiaque</a>
+      <a class="tim-hero__bouton" href="#modules">{% if n > 1 %}Parcourir les {{ n }} modules{% else %}Voir les modules{% endif %}</a>
     </div>
-    <figure class="tim-code" aria-label="Lecture du code I50.12">
-      <div class="tim-code__code" aria-hidden="true"><span class="s1">I50</span><span class="s2">.1</span><span class="s3">2</span></div>
-      <ol class="tim-code__parts">
-        <li class="s1"><b>I50</b> catégorie : insuffisance cardiaque</li>
-        <li class="s2"><b>.1</b> sous-catégorie : insuffisance ventriculaire gauche</li>
-        <li class="s3"><b>2</b> extension FEVG : moins de 40 %</li>
-      </ol>
-      <figcaption>Chaque caractère du code traduit une information du dossier.</figcaption>
-    </figure>
+    {% if exemples %}
+    <div class="tim-exemples" data-tim-exemples>
+      {% for ex in exemples %}
+      {% set code = ex.morceaux | map(attribute="code") | join("") %}
+      <figure class="tim-code{% if loop.first %} est-visible{% endif %}" aria-label="Lecture du code {{ code }}"{% if not loop.first %} aria-hidden="true"{% endif %}>
+        <div class="tim-code__code" aria-hidden="true">{% for m in ex.morceaux %}<span class="s{{ loop.index }}">{{ m.code }}</span>{% endfor %}</div>
+        <ol class="tim-code__parts">
+          {% for m in ex.morceaux %}<li class="s{{ loop.index }}"><b>{{ m.code }}</b> {{ m.texte }}</li>
+          {% endfor %}
+        </ol>
+        <figcaption>Chaque caractère du code traduit une information du dossier.<span class="tim-code__source">Exemple tiré du <a href="{{ ex.lien }}">{{ ex.module }}</a></span></figcaption>
+      </figure>
+      {% endfor %}
+      {% if exemples | length > 1 %}
+      <div class="tim-exemples__points" role="group" aria-label="Choisir un exemple">
+        {% for ex in exemples %}<button type="button" aria-label="Exemple {{ loop.index }} : {{ ex.module }}"{% if loop.first %} aria-current="true"{% endif %}></button>{% endfor %}
+      </div>
+      {% endif %}
+    </div>
+    {% endif %}
   </div>
 </section>
 {% endblock %}

@@ -19,6 +19,8 @@ s = re.sub(r'^# .*\n', "# Présentation\n", s, count=1, flags=re.M)
 s = s.replace("(Mermaid, affichés directement par GitHub)", "(Mermaid)")
 open(p, "w", encoding="utf-8").write("---\ntemplate: home.html\ntitle: Accueil\n---\n\n" + s)
 PY
+# Accueil et menu générés depuis modules/catalogue.yml (cartes des modules, mkdocs-site.yml).
+python3 site-src/catalogue.py
 # Date de dernière mise à jour, tirée de l'historique git (automatique pour tout module) :
 # - sous le titre du README de chaque module : dernier commit touchant le dossier du module ;
 # - en bas de chaque page : dernier commit touchant le fichier source.

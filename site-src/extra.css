@@ -114,11 +114,26 @@
 .tim-code__parts li.s1 b { color: #fff; } .tim-code__parts li.s2 b { color: var(--tim-bleu); } .tim-code__parts li.s3 b { color: #FF8A66; }
 .tim-code figcaption { margin-top: .9rem; font-size: .72rem; color: rgba(255,255,255,.7); }
 
+/* Exemples du bandeau : figures superposées, une seule visible à la fois */
+.tim-exemples { display: grid; }
+.tim-exemples > .tim-code { grid-area: 1 / 1; }
+.tim-exemples > .tim-code:not(.est-visible) { visibility: hidden; }
+.tim-code__source { display: block; margin-top: .25rem; }
+.tim-code figcaption a { color: #fff; text-decoration: underline; text-underline-offset: 2px; }
+.tim-exemples__points { grid-area: 2 / 1; display: flex; gap: .5rem; margin-top: 1rem; }
+.tim-exemples__points button {
+  width: .6rem; height: .6rem; padding: 0; border-radius: 50%; cursor: pointer;
+  border: 1.5px solid rgba(255,255,255,.7); background: transparent;
+}
+.tim-exemples__points button[aria-current="true"] { background: #fff; border-color: #fff; }
+.tim-exemples__points button:focus-visible { outline: 3px solid var(--tim-bleu); outline-offset: 2px; }
+
 @media (prefers-reduced-motion: no-preference) {
-  .tim-code__code span { animation: tim-souligne .5s ease-out both; }
-  .tim-code__code .s2 { animation-delay: .35s; } .tim-code__code .s3 { animation-delay: .7s; }
-  .tim-code__parts li { animation: tim-apparait .4s ease-out both; }
-  .tim-code__parts .s1 { animation-delay: .2s; } .tim-code__parts .s2 { animation-delay: .55s; } .tim-code__parts .s3 { animation-delay: .9s; }
+  .tim-code.est-visible { animation: tim-apparait .4s ease-out both; }
+  .est-visible .tim-code__code span { animation: tim-souligne .5s ease-out both; }
+  .est-visible .tim-code__code .s2 { animation-delay: .35s; } .est-visible .tim-code__code .s3 { animation-delay: .7s; }
+  .est-visible .tim-code__parts li { animation: tim-apparait .4s ease-out both; }
+  .est-visible .tim-code__parts .s1 { animation-delay: .2s; } .est-visible .tim-code__parts .s2 { animation-delay: .55s; } .est-visible .tim-code__parts .s3 { animation-delay: .9s; }
 }
 @keyframes tim-souligne { from { border-bottom-color: transparent; } }
 @keyframes tim-apparait { from { opacity: 0; } }
@@ -131,3 +146,36 @@
 /* Date de dernière mise à jour (ajoutée automatiquement par preparer.sh) */
 .md-typeset .tim-maj { font-size: .75rem; color: var(--md-default-fg-color--light); margin: -.4rem 0 1.4rem; }
 .md-typeset .tim-maj--page { margin: 2.5rem 0 0; padding-top: .6rem; border-top: 1px solid var(--md-default-fg-color--lightest); }
+
+/* Accueil : catalogue des modules (cartes générées depuis modules/catalogue.yml) */
+.md-typeset h3:has(+ .tim-cartes) {
+  font-size: .72rem; font-weight: 700; text-transform: uppercase; letter-spacing: .08em;
+  color: var(--md-default-fg-color--light); margin: 1.8em 0 .7em;
+}
+.tim-cartes { display: grid; grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr)); gap: .8rem; }
+.md-typeset .tim-carte {
+  display: flex; flex-direction: column; gap: .35rem; padding: .9rem 1rem 1rem;
+  background: #fff; color: var(--md-typeset-color); border-radius: 6px;
+  border: 1px solid var(--tim-puce-fond); border-top: 4px solid var(--tim-sarcelle);
+  transition: border-color .15s, box-shadow .15s, transform .15s;
+}
+[data-md-color-scheme="slate"] .md-typeset .tim-carte { background: #14303A; border-color: rgba(156, 207, 216, .14); border-top-color: var(--tim-bleu); }
+.md-typeset a.tim-carte:hover, .md-typeset a.tim-carte:focus-visible {
+  color: var(--md-typeset-color); border-top-color: var(--tim-orange);
+  box-shadow: 0 .3rem 1rem rgba(14, 94, 111, .14);
+}
+.md-typeset a.tim-carte:focus-visible { outline: 3px solid var(--tim-orange); outline-offset: 2px; }
+@media (prefers-reduced-motion: no-preference) { .md-typeset a.tim-carte:hover { transform: translateY(-2px); } }
+.tim-carte__num { font-family: var(--md-code-font), ui-monospace, monospace; font-size: .68rem; font-weight: 700; letter-spacing: .04em; color: var(--tim-orange); }
+[data-md-color-scheme="slate"] .tim-carte__num { color: #F0805F; }
+.tim-carte__titre { font-size: .95rem; font-weight: 700; line-height: 1.3; }
+.tim-carte__resume { font-size: .76rem; line-height: 1.5; color: var(--md-default-fg-color--light); }
+.tim-carte__meta { margin-top: auto; padding-top: .45rem; font-size: .68rem; color: var(--tim-puce-texte); font-weight: 700; }
+.md-typeset .tim-carte--avenir { background: transparent; border-style: dashed; border-top-style: solid; border-top-color: var(--tim-bleu); }
+[data-md-color-scheme="slate"] .md-typeset .tim-carte--avenir { background: transparent; border-top-color: rgba(156, 207, 216, .4); }
+.tim-carte--avenir .tim-carte__num { color: var(--md-default-fg-color--light); text-transform: uppercase; font-family: var(--md-text-font), sans-serif; letter-spacing: .06em; }
+.tim-carte--avenir .tim-carte__titre { color: var(--md-default-fg-color--light); }
+.tim-cartes--avenir { grid-template-columns: repeat(auto-fill, minmax(12rem, 1fr)); gap: .6rem; }
+.tim-cartes--avenir .tim-carte { padding: .7rem .85rem .8rem; }
+.tim-cartes--avenir .tim-carte__titre { font-size: .82rem; }
+.tim-cartes--avenir .tim-carte__resume { font-size: .7rem; }

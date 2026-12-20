@@ -73,3 +73,10 @@ nav:
       - Arbres de décision: modules/01-insuffisance-cardiaque/03-arbres-decision.md
       - Cas pratiques: modules/01-insuffisance-cardiaque/04-cas-pratiques.md
       - Références et glossaire: modules/01-insuffisance-cardiaque/05-references.md
+  - "Module 02 : Troubles du rythme":
+      - modules/02-troubles-du-rythme/README.md
+      - Physiopathologie: modules/02-troubles-du-rythme/01-physiopathologie.md
+      - Codage PMSI: modules/02-troubles-du-rythme/02-codage-pmsi.md
+      - Arbres de décision: modules/02-troubles-du-rythme/03-arbres-decision.md
+      - Cas pratiques: modules/02-troubles-du-rythme/04-cas-pratiques.md
+      - Références et glossaire: modules/02-troubles-du-rythme/05-references.md

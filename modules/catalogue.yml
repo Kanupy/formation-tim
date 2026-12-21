@@ -41,9 +41,18 @@
       - "catégorie : fibrillation et flutter auriculaires"
       - "sous-catégorie : FA persistante (réduite par cardioversion)"
 
-- titre: États de choc
+- numero: "03"
+  titre: États de choc
   domaine: Réanimation et urgences
   resume: Distinguer les types de choc et coder défaillances d'organes et actes de réanimation.
+  dossier: 03-etats-de-choc
+  duree: 3 h 30
+  etat: Version 1, à relire
+  exemple:
+    code: ["R57", ".1"]
+    parties:
+      - "catégorie : choc, non classé ailleurs"
+      - "sous-catégorie : choc hypovolémique (dont hémorragique)"
 
 - titre: Insuffisance rénale aiguë et chronique
   domaine: Néphrologie

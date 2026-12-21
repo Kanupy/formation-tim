@@ -21,7 +21,7 @@ Chaque module associe :
 |----|-------|------|
 | 01 | [Insuffisance cardiaque](modules/01-insuffisance-cardiaque/) | Version 1, à relire |
 | 02 | [Troubles du rythme et de la conduction (focus FA)](modules/02-troubles-du-rythme/) | Version 1, à relire |
-| – | États de choc | À venir |
+| 03 | [États de choc](modules/03-etats-de-choc/) | Version 1, à relire |
 | – | Insuffisance rénale aiguë et chronique | À venir |
 | – | Anémies | À venir |
 
@@ -43,7 +43,8 @@ Sur le site, la carte de l'accueil et le menu sont générés depuis le catalogu
 
 - CIM-10 FR à usage PMSI (ATIH, édition de l'année en cours)
 - Guide méthodologique de production des informations relatives à l'activité médicale et à sa facturation en MCO (ATIH, BO santé)
-- Manuel des GHM, volume 2 (CMD 05 pour la cardiologie)
-- Recommandations de la Société européenne de cardiologie (ESC) pour la physiopathologie et la prise en charge
+- Manuel des GHM, volumes 1 (CMA et listes d'exclusion) et 2 (racines de GHM)
+- CCAM descriptive à usage PMSI (ATIH), pour les actes
+- Recommandations des sociétés savantes (ESC, SRLF, SFAR…) pour la physiopathologie et la prise en charge
 
 > Support pédagogique : il ne remplace pas les référentiels officiels, qui font foi.

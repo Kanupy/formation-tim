@@ -13,18 +13,20 @@ flowchart TD
     AL -- "Sérum" --> T805["T80.5"]
     AL -- "Piqûre d'hyménoptère,<br/>autre ou inconnue" --> T782["T78.2<br/>(+ T63.4 + X23.- si piqûre)"]
     C -- "Anesthésie" --> T882["T88.2 + Y48.-"]
-    C -- "Pendant ou après<br/>une intervention" --> T811["T81.1<br/>(⚠️ choc hémorragique :<br/>voir AGORA 140467)"]
+    C -- "Pendant ou après<br/>une intervention" --> PO{"Mécanisme écrit ?"}
+    PO -- "Oui" --> M
+    PO -- "Non précisé" --> T811["T81.1"]
     C -- "Travail, accouchement" --> O751["O75.1"]
     C -- "Infection" --> SEP{"Toxine ?"}
     SEP -- "Syndrome du choc toxique" --> A483["A48.3"]
     SEP -- "Sepsis" --> R572["R57.2 + code du sepsis<br/>(module sepsis)"]
     C -- "Traumatisme" --> TR{"Mécanisme écrit ?"}
-    TR -- "Hémorragique" --> R571
+    TR -- "Oui" --> M
     TR -- "Non précisé" --> T794["T79.4"]
     C -- "Aucun de ces contextes" --> M{"Mécanisme ?"}
     M -- "Cardiogénique" --> R570["R57.0"]
     M -- "Hypovolémique,<br/>hémorragique" --> R571["R57.1"]
-    M -- "Obstructif, neurogénique,<br/>endotoxique" --> R578["R57.8<br/>(⚠️ à valider avec le DIM)"]
+    M -- "Obstructif, neurogénique,<br/>endotoxique" --> R578["R57.8<br/>(règle de l'établissement)"]
     M -- "Non précisé" --> Q{"Le médecin peut-il<br/>préciser ?"}
     Q -- "Oui" --> M
     Q -- "Non" --> R579["R57.9"]
@@ -40,12 +42,12 @@ flowchart TD
     A -- "Non : il survient pendant<br/>le séjour" --> DAS["DP = le motif d'admission<br/>DAS = code du choc<br/>+ défaillances"]
     A -- "Oui" --> B{"Une cause a-t-elle<br/>été trouvée ?"}
     B -- "Non : décès précoce<br/>ou cause inconnue" --> DPC["DP = le choc<br/>(règle D2, exemple du guide)"]
-    B -- "Oui" --> T{"Le code du choc contient-il<br/>sa cause ? (T78.-, T88.6,<br/>T80.5, T88.2, T81.1, O75.1)"}
+    B -- "Oui" --> T{"Le code du choc contient-il<br/>sa cause ? (T78.-, T88.6,<br/>T80.5, T88.2, T81.1, T79.4, O75.1)"}
     T -- "Oui" --> DPT["DP = ce code"]
-    T -- "Non" --> U{"Unité de réanimation<br/>après mutation ?"}
+    T -- "Non" --> U{"RUM de réanimation ?"}
     U -- "Non" --> DPE["DP = la cause<br/>(règle D1, ou D7 si maladie<br/>chronique connue)<br/>DAS = R57.-"]
     U -- "Oui, choc septique" --> R572["DP du RUM de réa = R57.2<br/>(consigne ATIH reprise par CoCoA)"]
-    U -- "Oui, autre choc" --> V["⚠️ À vérifier avec le DIM :<br/>choc ou cause en DP<br/>du RUM de réanimation"]
+    U -- "Oui, autre choc" --> V["DP du RUM de réa = le choc R57.x<br/>(règle de l'établissement)<br/>DAS = la cause"]
 ```
 
 ## 3.3 Ne rien oublier dans un séjour de choc

@@ -6,15 +6,16 @@ Pour chaque cas : proposer **DP, DAS**, les **actes** principaux et, quand c'est
 
 ## Cas 1 : hématémèse et choc
 
-Homme de 67 ans, sous anti-inflammatoires pour une arthrose, admis aux urgences pour hématémèse et méléna. PA 75/40, FC 125/min, marbrures, lactates à 5 mmol/L. Hémoglobine 6,2 g/dL. Remplissage, 4 culots globulaires, noradrénaline pendant 2 jours (mardi et mercredi). Fibroscopie : **ulcère duodénal** creusant, hémostase endoscopique. Le compte rendu de réanimation conclut : « choc hémorragique sur ulcère duodénal ». Sortie de réanimation à J4.
+Homme de 67 ans, sous anti-inflammatoires pour une arthrose, amené aux urgences pour hématémèse et méléna, puis admis directement en **réanimation**. PA 75/40, FC 125/min, marbrures, lactates à 5 mmol/L. Hémoglobine 6,2 g/dL. Remplissage, 4 culots globulaires, noradrénaline pendant 2 jours (mardi et mercredi). Fibroscopie : **ulcère duodénal** creusant, hémostase endoscopique. Le compte rendu de réanimation conclut : « choc hémorragique sur ulcère duodénal ». Sortie de réanimation à J4.
 
 <details>
 <summary>Corrigé</summary>
 
-- **DP : K26.4** ulcère du duodénum, chronique ou sans précision, avec hémorragie : la cause du choc a été trouvée (règle D1).
-- **DAS : R57.1** choc hypovolémique (le choc hémorragique est une inclusion CoCoA de R57.1) ; **D62** anémie posthémorragique aiguë (transfusée) ; l'effet indésirable des anti-inflammatoires si le médecin le retient (code **Y** correspondant).
+- **DP : R57.1** choc hypovolémique (le choc hémorragique est une inclusion CoCoA de R57.1) : le choc est le motif d'admission en réanimation (règle de l'établissement, voir le chapitre codage, 2.4).
+- **DAS : K26.4** ulcère du duodénum, chronique ou sans précision, avec hémorragie ; **D62** anémie posthémorragique aiguë (transfusée) ; l'effet indésirable des anti-inflammatoires si le médecin le retient (code **Y** correspondant).
 - **Actes** : fibroscopie avec hémostase ; **FELF011** transfusion de CGR (moins d'une demi-masse sanguine) ; **EQLF003** × 2 (noradrénaline, un acte par jour civil).
-- **CMA** : R57.1 (niveau 3) n'est pas exclu par un DP K26.4 : il compte.
+- **CMA** : K26.4 en DAS est une CMA de niveau 4.
+- Discussion : si le patient avait été hospitalisé en **hépato-gastroentérologie** (hors réanimation), la règle D1 du guide s'appliquerait : DP **K26.4** (la cause trouvée), DAS **R57.1**.
 
 </details>
 
@@ -103,15 +104,16 @@ Homme de 28 ans, accident de moto. À l'arrivée : choc, FAST-écho positive. Sc
 
 ## Cas 7 : embolie pulmonaire grave
 
-Femme de 64 ans, opérée d'une prothèse de genou trois semaines plus tôt, admise pour dyspnée brutale et malaise. PA 78/50, lactates 3,9 mmol/L. Angioscanner : embolie pulmonaire bilatérale proximale, ventricule droit dilaté. Conclusion : « **EP grave avec choc obstructif** ». Thrombolyse intraveineuse, noradrénaline 1 jour, puis anticoagulation. Sortie de réanimation à J3.
+Femme de 64 ans, opérée d'une prothèse de genou trois semaines plus tôt, admise pour dyspnée brutale et malaise. PA 78/50, lactates 3,9 mmol/L. Angioscanner : embolie pulmonaire bilatérale proximale, ventricule droit dilaté. Conclusion : « **EP grave avec choc obstructif** ». Thrombolyse intraveineuse, noradrénaline 1 jour, puis anticoagulation, en **unité de soins intensifs de cardiologie**. Sortie à J5.
 
 <details>
 <summary>Corrigé</summary>
 
 - **DP : I26.0** embolie pulmonaire, avec mention de cœur pulmonaire aigu (ventricule droit dilaté).
-- **DAS : R57.8** autres chocs (⚠️ choc obstructif : aucune consigne, lecture la plus logique, à valider avec le DIM) ; la présence de la prothèse de genou.
+- **DAS : R57.8** autres chocs (choc obstructif : règle de l'établissement, aucune consigne nationale) ; la présence de la prothèse de genou.
 - **Actes** : **EQLF003** × 1. La thrombolyse **intraveineuse** n'est pas la fibrinolyse in situ de l'artère pulmonaire (DFNF001), qui se fait par cathéter.
-- Discussion : coder R57.9 à la place ferait passer la CMA du niveau 4 au niveau 3. C'est précisément pour cela que la règle doit être écrite et partagée dans l'établissement.
+- Discussion : coder R57.9 à la place ferait passer la CMA du niveau 4 au niveau 3. C'est pour cela que la règle est écrite et partagée dans l'établissement, et que le compte rendu doit nommer le mécanisme.
+- Et si la patiente avait été admise en **réanimation** ? Le choc serait le motif d'admission dans l'unité : DP **R57.8**, DAS **I26.0** (règle de l'établissement).
 
 </details>
 
@@ -125,7 +127,7 @@ Homme de 59 ans, **cirrhose alcoolique connue**, admis en hépato-gastroentérol
 <summary>Corrigé</summary>
 
 - **RUM d'hépato-gastroentérologie** : DP **I85.0** varices œsophagiennes hémorragiques (règle D7 : complication d'une maladie chronique connue) ; DAS **K70.3** cirrhose alcoolique du foie, les troubles liés à l'alcool selon le dossier, **R57.1** si le choc a été pris en charge dans l'unité avant le transfert.
-- **RUM de réanimation** : ⚠️ choc ou cause en DP selon la règle de l'établissement (voir le chapitre codage, 2.4) ; dans les deux cas, coder en DAS **R57.1**, **I85.0**, **K70.3**, **D62**, **N17.0** nécrose tubulaire aiguë (niveau 4, et non N17.9), **K72.0** insuffisance hépatique aiguë (foie de choc), **J96.0-** si l'insuffisance respiratoire est retenue.
+- **RUM de réanimation** : DP **R57.1** choc hémorragique, motif de la mutation en réanimation (règle de l'établissement, voir le chapitre codage, 2.4) ; DAS **I85.0**, **K70.3**, **D62**, **N17.0** nécrose tubulaire aiguë (niveau 4, et non N17.9), **K72.0** insuffisance hépatique aiguë (foie de choc), **J96.0-** si l'insuffisance respiratoire est retenue.
 - **Actes de réanimation** : **FELF011** ; **EQLF003** × 3 ; **GELD004** ; **GLLD008** × 4 (PEP > 6) ; **JVJF005** × 3 ; pose de cathéter de dialyse et de cathéter artériel selon le dossier.
 - Discussion : c'est typiquement le séjour où le **supplément de réanimation**, les **défaillances** et le **nombre de jours d'actes** pèsent plus que le choix du DP.
 

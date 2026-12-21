@@ -23,15 +23,15 @@ La catégorie **R57 Choc, non classé ailleurs** (chapitre XVIII) ne sert que po
 | anaphylactique dû à un **médicament** approprié et correctement administré | **T88.6** | + code **Y** du médicament |
 | anaphylactique dû au **sérum** | **T80.5** | |
 | **anesthésique** (substance appropriée et correctement administrée) | **T88.2** | |
-| **postopératoire**, ou pendant ou après un acte à visée diagnostique ou thérapeutique | **T81.1** | Inclut choc « hypovolémique » ou « endotoxique » pendant ou après un acte ; R57.2 en plus si choc septique |
-| **traumatique** | **T79.4** | Choc (immédiat) (retardé) faisant suite à un traumatisme |
+| **postopératoire**, ou pendant ou après un acte à visée diagnostique ou thérapeutique | **T81.1** | Inclut choc « hypovolémique » ou « endotoxique » pendant ou après un acte ; R57.2 en plus si choc septique. **Règle de l'établissement : seulement si le mécanisme n'est pas connu** (voir 2.2) |
+| **traumatique** | **T79.4** | Choc (immédiat) (retardé) faisant suite à un traumatisme. **Règle de l'établissement : seulement si le mécanisme n'est pas connu** (voir 2.2) |
 | **obstétrical**, pendant ou après le travail et l'accouchement | **O75.1** | |
 | compliquant un avortement, une grossesse extra-utérine ou molaire | **O00-O07, O08.3** | |
 | **syndrome du choc toxique** | **A48.3** | À ne pas confondre avec le choc septique R57.2 (CoCoA) |
 | électrique, foudre | T75.4, T75.0 | Accidents, pas des états de choc circulatoire |
 | psychique | F43.0 | Réaction aiguë à un facteur de stress |
 
-> 💡 **Réflexe** : devant « choc » dans un dossier, se demander d'abord **dans quel contexte** il survient (allergie, traumatisme, intervention, anesthésie, accouchement), **avant** de chercher le mécanisme.
+> 💡 **Réflexe** : devant « choc » dans un dossier, se demander **dans quel contexte** il survient (allergie, traumatisme, intervention, anesthésie, accouchement) **et** si le médecin en précise le **mécanisme**. Après un traumatisme ou une intervention, un mécanisme connu fait préférer le code R57.x (règle de l'établissement, voir 2.2).
 
 ## 2.2 Choisir le code selon la situation
 
@@ -45,17 +45,22 @@ La catégorie **R57 Choc, non classé ailleurs** (chapitre XVIII) ne sert que po
 | Choc anaphylactique au **produit de contraste iodé** | **T88.6** | **Y57.5** (produit de contraste utilisé en radiologie) | CoCoA, AGORA n° 227038 |
 | Choc anaphylactique à un **antibiotique**, un **curare** correctement administrés | **T88.6** | Code **Y** du médicament (Y40.0 pénicillines…) | CIM-10 FR, guide (effets indésirables) |
 | Choc anaphylactique **alimentaire** (arachide…) | **T78.0** | | CIM-10 FR |
-| Choc **postopératoire** | **T81.1** | La complication en cause si elle est connue | CIM-10 FR |
+| Choc **postopératoire** dont le mécanisme est connu (hémorragique, cardiogénique…) | **R57.x** du mécanisme (ex. R57.1) | La complication en cause (ex. T81.0 hémorragie compliquant un acte) | Règle de l'établissement, en cohérence avec AGORA n° 140467 |
+| Choc **postopératoire** sans mécanisme précisé | **T81.1** | La complication en cause si elle est connue | CIM-10 FR |
 | Choc pendant l'**anesthésie** | **T88.2** | **Y48.-** (anesthésiques) | CIM-10 FR |
 | Choc **obstétrical** (hémorragie de la délivrance…) | **O75.1** | La cause obstétricale (O72.-…) | CIM-10 FR |
-| Choc **obstructif** : embolie pulmonaire, tamponnade, pneumothorax compressif | **R57.8** (⚠️ voir ci-dessous) | **I26.0** embolie pulmonaire avec cœur pulmonaire aigu ; **I31.9** (inclusion « tamponnade cardiaque ») ; **J93.0** pneumothorax spontané avec pression positive ou **S27.0** pneumothorax traumatique | |
-| Choc **neurogénique** (lésion de la moelle cervicale) | **R57.8** (⚠️) | **S14.1** lésion de la moelle cervicale | |
+| Choc **obstructif** : embolie pulmonaire, tamponnade, pneumothorax compressif | **R57.8** (règle de l'établissement, voir ci-dessous) | **I26.0** embolie pulmonaire avec cœur pulmonaire aigu ; **I31.9** (inclusion « tamponnade cardiaque ») ; **J93.0** pneumothorax spontané avec pression positive ou **S27.0** pneumothorax traumatique | |
+| Choc **neurogénique** (lésion de la moelle cervicale) | **R57.8** (règle de l'établissement) | **S14.1** lésion de la moelle cervicale | |
 | Choc **sans type précisé** par le médecin | **R57.9** | Interroger le médecin : le type change le niveau de CMA | CIM-10 FR |
 | « Collapsus », « hypotension » | **R57.9** si collapsus cardiovasculaire ; sinon **I95.-** (hypotension) ou **R03.1** (simple chiffre bas) | | CIM-10 FR |
 
-> ⚠️ **À vérifier : chocs obstructif et neurogénique.** Aucune catégorie de la CIM-10 ne les nomme, et aucune consigne ATIH ni AGORA ne les tranche. **R57.8 Autres chocs** est la lecture la plus logique (choc précisé, qui n'est ni cardiogénique, ni hypovolémique, ni septique). Attention : R57.8 est une CMA de **niveau 4**, contre 3 pour R57.9. Formaliser la règle avec le DIM.
+> 📌 **Règle de l'établissement : chocs obstructif et neurogénique en R57.8.** Aucune catégorie de la CIM-10 ne les nomme, et aucune consigne ATIH ni AGORA ne les tranche. La règle retenue est **R57.8 Autres chocs** : c'est un choc précisé, qui n'est ni cardiogénique, ni hypovolémique, ni septique. À savoir : R57.8 est une CMA de **niveau 4**, contre 3 pour R57.9 ; un contrôleur peut discuter ce choix, d'où l'intérêt d'un compte rendu qui nomme clairement le mécanisme.
 
-> ⚠️ **À vérifier : choc hémorragique après une intervention.** La CIM-10 range le « choc hypovolémique pendant ou après un acte » en **T81.1** (non CMA). La consigne AGORA n° 140467 portait précisément sur un hémopéritoine postopératoire et conseille pourtant la catégorie **R57** (CMA de niveau 3), le code T79.4 étant jugé imprécis. Les deux lectures coexistent : l'écart de valorisation est important et ce type de séjour est souvent contrôlé. Documenter le choix avec le DIM.
+> 📌 **Règle de l'établissement : quand le mécanisme du choc est connu, privilégier le code R57.x le plus précis.** Les codes **T79.4** (choc traumatique) et **T81.1** (choc postopératoire) ne disent rien du mécanisme. Dès que le médecin le précise (hémorragique, cardiogénique, obstructif…), on code le **R57.x** correspondant : c'est aussi le sens de la consigne AGORA n° 140467, qui portait sur un hémopéritoine postopératoire et jugeait T79.4 « imprécis quant au mécanisme du choc ». T79.4 et T81.1 restent réservés aux chocs traumatiques ou postopératoires **sans mécanisme précisé**.
+>
+> Cette règle ne s'applique pas aux chocs **anaphylactiques** (T78.-, T80.5, T88.6), qui n'ont pas d'équivalent en R57, ni au choc **obstétrical** (O75.1), le chapitre XV restant prioritaire pendant la grossesse et l'accouchement.
+>
+> À savoir : la CIM-10 range littéralement le « choc hypovolémique pendant ou après un acte » en T81.1 (non CMA), alors que R57.1 est une CMA de niveau 3. L'écart de valorisation est important et ces séjours sont souvent contrôlés : le compte rendu doit nommer le mécanisme.
 
 > 💡 Le guide méthodologique prend justement **T80.5 Choc anaphylactique dû au sérum** comme exemple de code du groupe T80-T88 qui contient à la fois la **manifestation** (le choc) et son **étiologie** : on n'ajoute donc pas de code R57.
 
@@ -85,13 +90,15 @@ Chaque défaillance **prise en charge** (définition du DAS : prise en charge di
 
 Rappel : le DP est le problème de santé qui a **motivé l'admission** dans l'unité médicale, déterminé **à la sortie** de l'unité. Le choc est presque toujours la **manifestation** d'une cause.
 
-| Situation | DP | DAS |
+Le tableau ci-dessous vaut **hors réanimation**. En réanimation, voir la règle de l'établissement plus bas : le choc motif d'admission y est le DP.
+
+| Situation (hors réanimation) | DP | DAS |
 |---|---|---|
 | Choc hémorragique révélant un ulcère duodénal | **K26.4** ulcère du duodénum chronique ou SAI, avec hémorragie (règle D1 : la cause trouvée est le DP) | **R57.1**, D62 |
 | Choc cardiogénique compliquant un infarctus aigu | **I21.-** (avec l'extension de prise en charge, ex. I21.000) | **R57.0**, défaillances |
 | Choc anaphylactique à une piqûre de guêpe | **T78.2** | T63.4, X23.- |
 | Choc anaphylactique au produit de contraste iodé, pendant le séjour pour autre chose | DP de l'affection qui a motivé l'admission | **T88.6** + Y57.5 |
-| Embolie pulmonaire grave avec choc | **I26.0** | R57.8 (⚠️ voir 2.2) |
+| Embolie pulmonaire grave avec choc | **I26.0** | R57.8 (règle de l'établissement, voir 2.2) |
 | **État de choc, décès précoce sans diagnostic étiologique** | **R57.-** (le choc) | Défaillances |
 | Choc chez un patient dont la maladie chronique connue s'est compliquée (cirrhose connue, rupture de varices œsophagiennes) | **La complication** : I85.0 varices œsophagiennes hémorragiques (règle D7) | **R57.1**, la cirrhose |
 
@@ -103,7 +110,7 @@ Rappel : le DP est le problème de santé qui a **motivé l'admission** dans l'u
 
 Chaque unité médicale produit son propre RUM, avec son propre DP. Pour le **choc septique**, CoCoA reprend la consigne ATIH : « en cas d'admission en soins critiques, le choc septique est codé en diagnostic principal du séjour de soins critiques s'il s'agit du motif d'admission » (exemple : diverticulite perforée en chirurgie, puis mutation en réanimation pour choc septique : DP du RUM de réanimation **R57.2**).
 
-> ⚠️ **À vérifier** : cette consigne ne vise que le choc septique. Pour les autres chocs, aucun texte ne dit explicitement si le RUM de réanimation prend le choc ou sa cause en DP. Par analogie, beaucoup d'établissements codent le choc en DP du RUM de réanimation quand il est le **motif du transfert** et que la cause est déjà prise en charge ailleurs. Fixer la règle avec le DIM.
+> 📌 **Règle de l'établissement : le choc en DP du RUM de réanimation.** La consigne ATIH ne vise que le choc septique. Par analogie, pour **tous les chocs**, quand le choc est le **motif d'admission en réanimation** (admission directe ou mutation depuis une autre unité), on code **le choc en DP** du RUM de réanimation ; la cause passe en DAS. Hors réanimation, les règles D1 et D7 du guide s'appliquent : la cause est le DP. Exemple : rupture de varices œsophagiennes en hépato-gastroentérologie (DP I85.0), puis mutation en réanimation pour choc hémorragique : DP du RUM de réanimation **R57.1**, DAS I85.0.
 
 Le DP du **RSS** (séjour multi-unités) n'est pas choisi par le TIM : la fonction groupage le sélectionne parmi les RUM selon l'algorithme décrit dans le manuel des GHM (volume 1).
 
@@ -196,9 +203,9 @@ La racine **05M09** regroupe les insuffisances cardiaques et les états de choc.
 | Ajouter R57.- à un code de choc anaphylactique | Inutile et exclu : le code T contient le choc |
 | Piqûre de guêpe : T78.2 seul | **T78.2 + T63.4 + X23.-** (AGORA n° 257813) |
 | Produit de contraste : T78.2 | **T88.6 + Y57.5** (AGORA n° 227038) |
-| Choc hémorragique traumatique codé T79.4 | **R57.1** (AGORA n° 140467) |
+| Choc hémorragique traumatique codé T79.4, ou choc hémorragique postopératoire codé T81.1 | **R57.1** : mécanisme connu, code le plus précis (règle de l'établissement, AGORA n° 140467) |
 | Choc septique et syndrome du choc toxique confondus | Choc septique **R57.2** ; syndrome du choc toxique **A48.3** |
-| Choc en DP alors que la cause a été trouvée | DP = **la cause** (règle D1) ; le choc en DAS |
+| Hors réanimation, choc en DP alors que la cause a été trouvée | DP = **la cause** (règle D1) ; le choc en DAS. En réanimation, le choc motif d'admission reste en DP (règle de l'établissement) |
 | R57.9 alors que le type est écrit ou se déduit du compte rendu | R57.0, R57.1… : le niveau CMA et les exclusions changent |
 | « Choc électrique », « cardioversion » codés en état de choc | Ce ne sont pas des chocs circulatoires |
 | Défaillances d'organes oubliées | Coder IRA (N17.-), IRA respiratoire (J96.0-), CIVD (D65), foie de choc (K72.0)… |

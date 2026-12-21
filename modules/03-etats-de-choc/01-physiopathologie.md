@@ -127,7 +127,7 @@ Chacun de ces traitements correspond à un **acte CCAM**, souvent décrit « par
 |---|---|
 | Conclusion du médecin : « choc hémorragique », « choc cardiogénique »… | Le **type** de choc, donc le code |
 | La **cause** : ulcère, infarctus, piqûre de guêpe, embolie pulmonaire | Le code **étiologique**, souvent le DP |
-| Contexte : traumatisme, suites d'une intervention, anesthésie, accouchement, produit de contraste | Bascule vers un code **hors R57** (T79.4, T81.1, T88.2, O75.1, T88.6) |
+| Contexte : traumatisme, suites d'une intervention, anesthésie, accouchement, produit de contraste | Peut faire basculer vers un code **hors R57** (T78.2, T88.6, T88.2, O75.1 ; T79.4 ou T81.1 seulement si le mécanisme n'est pas précisé) |
 | Lactates, noradrénaline, remplissage | Confirment le choc ; les traitements se codent en **actes** |
 | Créatinine, dialyse, intubation, CIVD | Les **défaillances d'organes** à coder en DAS |
 | Feuilles de surveillance de réanimation, prescriptions journalières | Le **nombre de jours** de chaque acte « par 24 heures » |

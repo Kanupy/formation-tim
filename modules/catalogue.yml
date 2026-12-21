@@ -58,6 +58,15 @@
   domaine: Néphrologie
   resume: Lire créatinine et DFG, coder les stades de l'IRC et l'insuffisance rénale aiguë.
 
-- titre: Anémies
+- numero: "05"
+  titre: Anémies
   domaine: Hématologie
   resume: Reconnaître les mécanismes d'anémie et coder anémie aiguë, carentielle ou chronique.
+  dossier: 05-anemies
+  duree: 3 h
+  etat: Version 1, à relire
+  exemple:
+    code: ["D50", ".0"]
+    parties:
+      - "catégorie : anémie par carence en fer"
+      - "sous-catégorie : secondaire à une perte de sang chronique"

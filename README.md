@@ -23,7 +23,7 @@ Chaque module associe :
 | 02 | [Troubles du rythme et de la conduction (focus FA)](modules/02-troubles-du-rythme/) | Version 1, à relire |
 | 03 | [États de choc](modules/03-etats-de-choc/) | Version 1, à relire |
 | – | Insuffisance rénale aiguë et chronique | À venir |
-| – | Anémies | À venir |
+| 05 | [Anémies](modules/05-anemies/) | Version 1, à relire |
 
 ## Utilisation
 

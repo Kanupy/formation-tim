@@ -1,0 +1,248 @@
+# 2. Codage PMSI MCO de l'insuffisance rénale
+
+> 📚 Vérifié sur les référentiels **2026** : CIM-10 FR à usage PMSI 2026, **guide méthodologique MCO 2026** (version définitive, BO du 29 avril 2026), **manuel des GHM 2026** (volume 1 : annexe des CMA et listes d'exclusion ; volume 2 : CMD 11 et 28), **CCAM descriptive à usage PMSI 2026** et **CoCoA 2026** (Solimed) pour les notes d'inclusion et d'exclusion et les consignes AGORA. Les points marqués **⚠️** ne sont tranchés par aucun de ces documents : ils seront alignés sur la **fiche de codage interne** de l'établissement.
+
+## 2.1 Le groupe N17-N19 et ses exclusions
+
+Le groupe **N17-N19 Insuffisance rénale** compte trois catégories :
+
+| Code | Libellé (CIM-10 FR) | Contenu |
+|---|---|---|
+| **N17.-** | Insuffisance rénale aiguë | Réservée aux IRA **avec atteinte organique** du rein (guide méthodologique) |
+| **N18.-** | Maladie rénale chronique | Un code par **stade** (N18.1 à N18.5), N18.9 sans précision |
+| **N19** | Défaillance rénale, sans précision | Insuffisance rénale SAI, urémie SAI : **à éviter**, faire préciser aiguë ou chronique |
+
+La **note d'exclusion** du groupe envoie de nombreuses insuffisances rénales vers d'autres codes : c'est la première chose à vérifier.
+
+| L'insuffisance rénale est… | Code | Remarque |
+|---|---|---|
+| **fonctionnelle** (prérénale, extrarénale) | **R39.2** Urémie extrarénale | Consigne du guide méthodologique (voir 2.2) |
+| survenue **après un acte** à visée diagnostique ou thérapeutique | **N99.0** | Code imprécis : l'établissement peut lui préférer N17.- ou N18.- (voir 2.2) |
+| due à un **médicament** ou à un métal lourd (atteinte tubulo-interstitielle) | **N14.-** | N14.1 autres médicaments (dont produit de contraste), N14.2 médicament SAI ; + code **Y** du produit |
+| **du postpartum**, survenant après le travail et l'accouchement | **O90.4** | |
+| compliquant un avortement, une grossesse extra-utérine ou molaire | O00-O07, O08.4 | |
+| liée à une **cirrhose** (syndrome hépatorénal) | **K76.7** | CMA de niveau 4 |
+| **syndrome hémolytique et urémique** | **D59.3** | |
+| **congénitale**, urémie du nouveau-né | P96.0 | |
+| **due à l'hypertension** | **I12.0** (exclusion de N19 ; voir 2.4) | |
+
+Après un **écrasement** de membre (*crush syndrome*), l'anurie traumatique se code **T79.5** (CMA de niveau 3).
+
+## 2.2 Coder l'insuffisance rénale aiguë
+
+### Choisir le code selon le mécanisme
+
+| Ce que conclut le médecin | Code | Source |
+|---|---|---|
+| IRA **fonctionnelle**, prérénale, extrarénale | **R39.2** Urémie extrarénale | Guide méthodologique 2026, « Insuffisance rénale fonctionnelle » ; repris par CoCoA |
+| IRA avec **nécrose tubulaire aiguë** (NTA) | **N17.0** | CIM-10 FR |
+| IRA avec nécrose corticale / médullaire (papillaire) | **N17.1** / **N17.2** | CIM-10 FR |
+| IRA organique d'un autre type précisé (néphrite interstitielle, glomérulonéphrite rapidement progressive…) | **N17.8**, avec le code de la néphropathie quand il existe | CIM-10 FR |
+| IRA dont le mécanisme (fonctionnel ou organique) est **incertain** ou non précisé | **N17.9** | Guide méthodologique 2026 |
+| IRA **médicamenteuse** (anti-inflammatoire, aminoside, produit de contraste) | **N14.1** ou **N14.2** + code **Y** du produit (ex. **Y57.5** produit de contraste) ; **N17.-** en plus si une IRA organique est décrite | CIM-10 FR ; CoCoA (AUNIS) : « les codes du groupe N17-N19 peuvent être associés à ceux de la catégorie N14 » ⚠️ |
+| IRA **obstructive** (obstacle sur les voies urinaires) | Code de l'**obstacle** (N13.-, N20.-, N40…) + **N17.9** | ⚠️ Aucun texte ne tranche ; proposition à valider |
+| IRA **après une intervention** | **N17.-** (code le plus précis) ou **N99.0** | CoCoA, AGORA n° 19862 et 105687 : « le choix est laissé à l'établissement […] il convient d'employer le code plus précis » ⚠️ |
+| IRA sur **rhabdomyolyse** | **N17.0** (ou N17.9) + **M62.8-0** rhabdomyolyse (5ᵉ caractère : siège ; M62.890 siège non précisé) | CIM-10 FR, CoCoA |
+| IRA du **postpartum** | **O90.4** | CIM-10 FR |
+
+> 📖 **Guide méthodologique 2026, « Insuffisance rénale fonctionnelle »** : « conformément à la note d'exclusion placée dans le volume 1 de la CIM-10 sous le titre du groupe N17-N19 Insuffisance rénale, l'insuffisance rénale fonctionnelle doit donc être codée **R39.2** Urémie extrarénale. L'absence de lésion du parenchyme rénal invalide la consigne jusqu'ici donnée de la coder N17.8 […]. La catégorie N17 doit être réservée au codage des insuffisances rénales aiguës avec atteinte organique du tissu rénal. En cas d'insuffisance rénale aiguë dont la cause, extrarénale ou par atteinte organique, est incertaine, on emploie le code **N17.9**. »
+
+> ⚠️ **Enjeu de valorisation et de contrôle** : R39.2 n'est **pas une CMA**, alors que N17.9 est une CMA de **niveau 3** et N17.0 de **niveau 4**. Une « IRA » corrigée en 48 heures par une simple réhydratation est très souvent fonctionnelle : si le compte rendu ne dit rien du mécanisme, **interroger le médecin** plutôt que de choisir N17.9 par défaut. C'est un point classique des contrôles de l'Assurance maladie.
+
+### Ne pas ajouter
+
+- **R34 Anurie et oligurie** : symptôme de l'IRA, inutile quand l'IRA est codée.
+- **E86 Hypovolémie** est la cause d'une IRA fonctionnelle : on peut la coder (voir le DP en 2.6), mais elle ne remplace pas R39.2.
+
+## 2.3 Coder la maladie rénale chronique : le stade
+
+| Stade écrit | DFG (mL/min/1,73 m²) | Code |
+|---|---|---|
+| MRC stade 1 | ≥ 90 avec marqueurs d'atteinte rénale | **N18.1** |
+| MRC stade 2 | 60 à 89 avec marqueurs | **N18.2** |
+| MRC stade 3, 3a ou 3b ; « IRC modérée » | 30 à 59 | **N18.3** |
+| MRC stade 4 ; « IRC sévère » | 15 à 29 | **N18.4** |
+| MRC stade 5 ; « IRC terminale », « IRCT », « insuffisance rénale terminale », dialysée ou non, ou après échec de greffe | < 15 | **N18.5** |
+| MRC, IRC sans stade ; « urémie chronique » | | **N18.9** |
+
+La catégorie N18 demande d'**ajouter au besoin** un code pour l'**affection causale** et un code pour la **présence d'une hypertension** (voir 2.4).
+
+> ⚠️ **Le stade sans le mot « stade »** : quand le médecin écrit « IRC » sans stade mais que le dossier contient un DFG **stable** (hors épisode aigu), peut-on en déduire le stade ? Aucun texte ATIH ne le dit. Proposition prudente : coder le stade **écrit par le médecin** ; à défaut, lui demander de le préciser au vu du DFG plutôt que de le déduire soi-même. **À aligner sur la fiche interne.**
+
+> 💡 **Les codes N18.- ne sont pas des CMA** (aucun, même N18.5). Le niveau de sévérité d'un séjour de patient en MRC repose sur les **complications** codées (anémie, hyperkaliémie, surcharge…) et sur une éventuelle **IRA** associée.
+
+## 2.4 La cause de la maladie rénale chronique
+
+### Hypertension : I12 et I13
+
+La catégorie **I12 Néphropathie hypertensive** comprend « tout état classé en N00-N07, N18.-, N19.- ou N26.- **dû à l'hypertension** », la néphrosclérose et la néphroangiosclérose.
+
+| Situation | Codes |
+|---|---|
+| Néphroangiosclérose, néphropathie hypertensive **avec** insuffisance rénale | **I12.0** + **N18.-** (le stade) |
+| Néphropathie hypertensive **sans** insuffisance rénale | **I12.9** |
+| HTA + néphropathie hypertensive + **cardiopathie** hypertensive sans insuffisance cardiaque | **I13.1** (avec insuffisance rénale) + N18.- |
+| HTA + néphropathie hypertensive + **insuffisance cardiaque** | **I13.2-** (avec insuffisance cardiaque et rénale ; 5ᵉ caractère selon la FEVG, voir le [module 01](../01-insuffisance-cardiaque/02-codage-pmsi.md)) + N18.- |
+| HTA chez un patient en MRC d'une **autre cause** (diabète, polykystose) | **I10** (ou I15.- si l'HTA est secondaire à la néphropathie) + le code de la cause + N18.- |
+
+> 📖 Comme pour l'insuffisance cardiaque (module 01), le mot clé est **« dû à »** : il faut que le lien entre l'hypertension et la maladie rénale figure dans le dossier.
+
+### Diabète : le double codage dague-astérisque
+
+La néphropathie diabétique se code avec le **4ᵉ caractère .2** (avec complications rénales) du diabète, qui porte une **dague** †, associé à **N08.3*** (glomérulopathie au cours du diabète), qui porte un **astérisque** :
+
+| Diabète | Code dague | + astérisque | + stade |
+|---|---|---|---|
+| Type 1 | **E10.2†** | **N08.3*** | N18.- |
+| Type 2 **insulinotraité au long cours** | **E11.20†** | **N08.3*** | N18.- |
+| Type 2 non insulinotraité ou sans précision | **E11.28†** | **N08.3*** | N18.- |
+
+> 📖 **Guide méthodologique** : dans le double codage dague-astérisque, « les deux codes doivent être enregistrés dans le RUM ». Si l'un des deux est en position de DP, on y place « celui qui correspond le plus précisément à la prise en charge », l'autre en DAS.
+
+> 💡 L'extension **E11.20** (insulinotraité) est réservée au diabète traité par insuline **au long cours**, pas à une insuline ponctuelle pendant le séjour (guide méthodologique).
+
+## 2.5 Les complications à coder en DAS
+
+Chaque complication **prise en charge** (définition du DAS) se code en plus de l'insuffisance rénale.
+
+| Complication | Code | Niveau CMA 2026 |
+|---|---|---|
+| **Anémie** de la MRC (stade 3 ou plus) | **D63.8*** Anémie au cours d'autres maladies chroniques classées ailleurs, avec **N18.3 à N18.9** comme code dague | 2 |
+| **Hyperkaliémie** supérieure à 6,5 mmol/L | **E87.50** | 2 |
+| Hyperkaliémie, autre ou sans précision | **E87.58** (le code père E87.5 est interdit) | 2 |
+| **Acidose** métabolique | **E87.2** | 2 |
+| Hyponatrémie inférieure à 120 mmol/L / autre | **E87.10** / **E87.18** | 3 / 2 |
+| **Œdème pulmonaire de surcharge** de l'insuffisance rénale | **J81** (et non I50.1, réservé à l'œdème d'origine cardiaque : guide méthodologique) | 3 |
+| **Hyperparathyroïdie secondaire** d'origine rénale | **N25.8** | 2 |
+| Ostéodystrophie rénale | **N25.0** | non CMA |
+| Péricardite urémique | **N18.5†** + **I32.8*** | I32.8 : 2 |
+| Neuropathie, encéphalopathie urémique | **N18.5†** + G63.8*, G99.8* | |
+
+> 💡 Ne pas confondre **J81** (surcharge chez un insuffisant rénal) et **I50.1** (œdème pulmonaire cardiogénique) : le guide méthodologique classe expressément « l'œdème pulmonaire de surcharge observé au cours de l'insuffisance rénale » en J81.
+
+## 2.6 Le diagnostic principal (DP)
+
+Rappel : le DP est le problème de santé qui a **motivé l'admission** dans l'unité médicale, déterminé **à la sortie** de l'unité.
+
+| Situation | DP | DAS |
+|---|---|---|
+| Hospitalisation pour **IRA organique** (NTA après sepsis traité ailleurs, néphrite interstitielle) | **N17.-** | La cause si elle est prise en charge, les complications |
+| Hospitalisation pour **IRA médicamenteuse** | **N14.1** ou N14.2 (+ Y) ⚠️ | N17.- si IRA organique décrite (voir 2.2), complications |
+| **Déshydratation** avec insuffisance rénale **fonctionnelle**, réhydratation | **E86** Hypovolémie (le diagnostic qui explique le symptôme R39.2, règle D1) ⚠️ | **R39.2**, la cause de la déshydratation si elle est prise en charge |
+| IRA **obstructive** sur adénome de prostate, sondage | L'**obstacle** (N40…) ⚠️ | N17.9 |
+| IRA survenant **pendant** un séjour pour autre chose (insuffisance cardiaque, pneumopathie) | Le motif d'admission | **N17.-** ou **R39.2** |
+| **IRA sur MRC** : aggravation brutale d'une MRC connue | **N17.-** (l'épisode aigu qui motive l'admission) ⚠️ | **N18.-** (le stade **de base**), la cause, les complications |
+| Hospitalisation pour **bilan ou adaptation thérapeutique** d'une MRC (hors dialyse) | **N18.-**, ou **I12.0** / **E1x.2†-N08.3*** selon la prise en charge ⚠️ | Les autres codes de la chaîne (cause ↔ stade), complications |
+| **Complication** d'une MRC connue motivant l'admission (hyperkaliémie menaçante, OAP de surcharge) | **La complication** (E87.50, J81…), règle D7 | **N18.-**, cause |
+
+> ⚠️ **IRA sur MRC** : aucun texte ne fixe l'ordre. La proposition ci-dessus (épisode aigu en DP) suit la définition du DP ; elle a aussi l'intérêt de garder la CMA de l'IRA si le DP était N18 (voir 2.9). **À aligner sur la fiche interne**, comme la règle « cause ou stade en DP » d'une MRC.
+
+> 📖 **Règle D7** (guide méthodologique) : quand une maladie chronique **connue** se complique, la complication qui motive l'admission est le DP.
+
+## 2.7 La dialyse
+
+### Les codes Z49 et Z99.2
+
+| Situation | Code | Position | Source |
+|---|---|---|---|
+| **Séance d'hémodialyse** (patient en MRC) | **Z49.1** Dialyse extracorporelle | **DP** du RSS-séance ; la maladie rénale en **DR** | Guide méthodologique, séances et règle T1 |
+| Séance d'**entraînement à la dialyse péritonéale** automatisée / continue ambulatoire | **Z49.20** / **Z49.21** | DP | Guide méthodologique |
+| Séjour pour **création d'une fistule artérioveineuse**, pose d'un cathéter de dialyse | **Z49.0** Soins préparatoires en vue d'une dialyse (et **non** Z45.2) | DP | Guide méthodologique (catégorie Z49, règle T2) |
+| Patient **dialysé chronique** hospitalisé pour autre chose | **Z99.2+0** (hémodialyse), **Z99.2+1** (dialyse péritonéale), Z99.2+8 (autre) | DAS, avec **N18.5** | CIM-10 FR |
+| Patient dialysé pour une **IRA** | **Pas de Z99.2** | | Guide méthodologique (catégorie Z99) |
+
+> 📖 **Guide méthodologique, catégorie Z99** : « Z99.2 Dépendance envers une dialyse rénale ne peut pas être employé pour les séjours des patients dialysés pour insuffisance rénale aiguë. » La dépendance suppose un traitement « régulier et durable ».
+
+> 📖 **Règle T1** : dans le traitement répétitif, le DP est un code Z et l'affection traitée est le **DR**. Exemples du guide : « hospitalisations pour hémodialyse d'un insuffisant rénal chronique ; DP : Z49.1 » ; « patient insuffisant rénal chronique en vacances, de passage dans un établissement de santé pour hémodialyse ; DP : Z49.1 ».
+
+> ⚠️ **Réforme de la dialyse au 1er janvier 2027** : CoCoA 2026 annonce trois nouveaux codes, **Z49.3** Prise en charge forfaitisée de dialyse, **Z49.4** Dialyse en situation de repli et **Z49.5** Dialyse en situation de transition, « utilisable[s] à compter du 01/01/2027 pour l'application de la réforme du recueil de l'activité de dialyse ». Ils ne figurent pas dans la CIM-10 FR 2026 : à mettre à jour avec la CIM-10 FR et le guide méthodologique **2027**.
+
+### Les actes CCAM de dialyse
+
+| Situation | Code CCAM | Libellé (abrégé) |
+|---|---|---|
+| Séance d'hémodialyse pour **MRC** | **JVJF004** | Séance d'épuration extrarénale par hémodialyse pour insuffisance rénale chronique |
+| Séance d'hémodiafiltration pour MRC | **JVJF008** | Séance d'épuration extrarénale par hémodiafiltration, hémofiltration ou biofiltration sans acétate pour insuffisance rénale chronique |
+| Séance de dialyse péritonéale pour MRC | **JVJB001** | Séance d'épuration extrarénale par dialyse péritonéale pour insuffisance rénale chronique |
+| Épuration extrarénale **discontinue** pour **IRA** | **JVJF002** | … par hémodialyse, hémodiafiltration ou hémofiltration discontinue pour insuffisance rénale aiguë, **par 24 heures** |
+| Épuration extrarénale **continue** pour IRA (réanimation) | **JVJF005** | … continue pour insuffisance rénale aiguë, **par 24 heures** |
+| Dialyse péritonéale pour IRA | **JVJB002** | … par dialyse péritonéale pour insuffisance rénale aiguë, par 24 heures |
+| Entraînement à l'hémodialyse / à la DPA / à la DPCA | **JVRP004** / **JVRP007** / **JVRP008** | Séance d'entraînement |
+| **Création d'une fistule** artérioveineuse (sujet de plus de 20 kg), sans / avec superficialisation veineuse | **EZMA001** / **EZMA003** | Création d'une fistule artérioveineuse pour accès vasculaire par abord direct… |
+| Cathéter d'hémodialyse **non tunnellisé** / **tunnellisé** | **EPLF005** / **EPLF003** | Pose d'un cathéter veineux central (non) tunnellisé pour circulation extracorporelle, par voie transcutanée |
+| Cathéter de dialyse péritonéale | **HPLB004**, HPLC035, HPLA005 | Pose d'un cathéter intrapéritonéal pour dialyse péritonéale (transcutanée, cœlioscopie, laparotomie) |
+| **Biopsie rénale** échoguidée (une cible) | **JAHJ006** | Biopsie du rein sur une cible, par voie transcutanée avec guidage échographique |
+
+> 💡 **IRA ou MRC : l'acte n'est pas le même.** JVJF002 et JVJF005 sont réservés à l'**IRA** et se codent **une fois par jour civil** (« par 24 heures ») ; JVJF004 et JVJF008 sont des **séances** pour **MRC**. Un patient en IRCT dialysé pendant une hospitalisation reçoit JVJF004, pas JVJF002.
+
+## 2.8 La greffe rénale
+
+| Situation | Code |
+|---|---|
+| Patient porteur d'un greffon rénal (surveillance, ou information en DAS) | **Z94.0** Greffe de rein |
+| **Rejet** ou échec de la greffe | **T86.1** Échec et rejet d'une greffe de rein (exemple cité par le guide méthodologique) |
+| MRC terminale après échec de greffe | **N18.5** (inclusion « stade terminal […] après échec de greffe du rein ») |
+| Transplantation | Acte **JAEA003** Transplantation du rein |
+
+Le séjour de **surveillance négative** d'un greffé rénal (aucune anomalie) a pour DP **Z94.0** et oriente vers la racine **11M17** Surveillances de greffes de rein.
+
+## 2.9 Niveaux de sévérité (CMA) en 2026
+
+Source : annexe des CMA du manuel des GHM 2026, volume 1 (concordant avec CoCoA 2026).
+
+| Code | Niveau CMA | Commentaire |
+|---|---|---|
+| **N17.0, N17.1, N17.2** IRA avec nécrose | **4** | Liste d'exclusion n° 814 |
+| **N17.8, N17.9** autres IRA, IRA SAI | **3** | Liste n° 908 |
+| **K76.7** syndrome hépatorénal | **4** | |
+| **T79.5** anurie traumatique | **3** | |
+| **J81** œdème pulmonaire | **3** | |
+| N99.0 IR après un acte ; N14.1, N14.2 néphropathies médicamenteuses | **2** | N99.0 et N14 sont moins bien valorisés que N17.- |
+| I13.1, I13.2- cardionéphropathie hypertensive | **2** | Liste n° 285 : exclue si le DP est I10-I25, I50, **N18-N19**… |
+| E10.2, E11.20, E11.28 ; N08.3 | **2** | |
+| D63.8 anémie des maladies chroniques | **2** | |
+| E87.50, E87.58 hyperkaliémie ; E87.2 acidose | **2** | |
+| T86.1 rejet de greffe rénale ; M62.8-0 rhabdomyolyse | **2** | |
+| **N18.1 à N18.9**, **N19**, **I12.0**, **R39.2**, **Z99.2**, Z94.0, O90.4 | **non CMA** | |
+
+> ⚠️ **Ce que disent les listes d'exclusion.**
+>
+> - Les listes n° 814 et 908 des codes **N17** contiennent les DP de néphropathies **N00-N15** (dont les néphropathies médicamenteuses **N14** et les uropathies obstructives N13), **N17**, **N19**, N99.0, l'hyperkaliémie **E87.5**, le syndrome hépatorénal, T86.1 et les séances **Z49** : une IRA en DAS ne compte pas si le DP est déjà une néphropathie, une hyperkaliémie ou une dialyse.
+> - En revanche, ces listes ne contiennent **ni N18 ni E86, ni I50** : une **IRA en DAS** d'une **MRC**, d'une **déshydratation** ou d'une **insuffisance cardiaque** compte bien comme CMA.
+> - La liste n° 285 de **I13.1 / I13.2-** contient **N18-N19** : une cardionéphropathie hypertensive en DAS d'un DP N18.- ne compte pas.
+
+## 2.10 Orientation dans la classification des GHM
+
+| DP (et acte) | Racine |
+|---|---|
+| Insuffisance rénale (liste D-1103 : I12.0, **N17.-**, **N18.-**, N19, N99.0, T79.5, Z49.0-Z49.2) **sans** dialyse | **11M06** Insuffisance rénale, sans dialyse |
+| Même liste, **avec** un acte de dialyse (liste A-143 : JVJF002, JVJF004, JVJF005, JVJB001…) | **11K02** Insuffisance rénale, avec dialyse (dont GHM **J** ambulatoire) |
+| Z49.0 avec création de fistule artérioveineuse | **11C09** Créations et réfections de fistules artérioveineuses pour affections de la CMD 11 |
+| **Séance** d'hémodialyse : DP Z49.1 | **28Z04Z** Hémodialyse, en séances |
+| Séance d'entraînement à l'hémodialyse / à la DPA / à la DPCA | **28Z03Z** / **28Z01Z** / **28Z02Z** |
+| R39.2, Z99.2 (liste D-1109) | **11M19** Autres symptômes et recours aux soins de la CMD 11 |
+| Z94.0 | **11M17** Surveillances de greffes de rein |
+
+> 💡 **R39.2 en DP** ne classe pas dans la racine de l'insuffisance rénale (11M06) mais dans **11M19** : c'est la conséquence directe de la consigne du guide sur l'insuffisance rénale fonctionnelle.
+
+## 2.11 Erreurs fréquentes
+
+| Erreur | Correction |
+|---|---|
+| Insuffisance rénale **fonctionnelle** codée N17.8 ou N17.9 | **R39.2** (guide méthodologique) ; N17.9 seulement si le mécanisme est **incertain** |
+| « IRA » corrigée en 48 h par réhydratation codée N17.9 sans question au médecin | Demander le mécanisme : fonctionnel (R39.2, non CMA) ou organique (N17, CMA 3 ou 4) |
+| **N19** alors que le dossier dit aiguë ou chronique | N17.- ou N18.- ; N19 est un code de dernier recours |
+| NTA écrite, codée N17.9 | **N17.0** (niveau 4) |
+| IRA sur MRC : un seul des deux codes | **N17.- et N18.-** |
+| Stade de MRC donné à partir d'un DFG calculé **pendant l'IRA** | Le DFG n'est valable qu'en situation stable : prendre le stade de base écrit par le néphrologue |
+| Croire que N18.4 ou N18.5 « rapportent » | **Aucun code N18 n'est une CMA** ; coder les complications prises en charge |
+| Néphroangiosclérose codée I10 + N18.- | **I12.0** + N18.- |
+| Néphropathie diabétique : E11.2- seul | **E11.2-† + N08.3*** (+ N18.-) |
+| OAP de surcharge du dialysé codé I50.1 | **J81** (guide méthodologique) |
+| **Z99.2** chez un patient dialysé pour IRA | Interdit : Z99.2 est réservé à la dialyse chronique |
+| Création de fistule : DP Z45.2 | **Z49.0** (guide méthodologique) |
+| Séance d'hémodialyse : DP N18.5 | DP **Z49.1**, DR **N18.5** |
+| Patient en IRCT dialysé pendant un séjour : acte JVJF002 | **JVJF004** (séance pour MRC) ; JVJF002 et JVJF005 sont réservés à l'IRA |
+| JVJF005 codé une fois pour 4 jours d'hémofiltration | **Un acte par jour civil** |
+
+➡️ Suite : [Arbres de décision](03-arbres-decision.md)

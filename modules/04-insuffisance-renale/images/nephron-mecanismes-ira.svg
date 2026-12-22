@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 640" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Le néphron et les trois mécanismes de l'insuffisance rénale aiguë</title>
+<desc id="d">Schéma simplifié d'un néphron. À gauche, le sang arrive par l'artère jusqu'au glomérule, qui le filtre. Le tubule récupère l'eau et le sel utiles, puis l'urine rejoint l'uretère et la vessie. Trois zones encadrées : avant le rein, l'insuffisance rénale fonctionnelle (trop peu de sang arrive, code R39.2) ; dans le rein, l'insuffisance rénale organique (le filtre ou le tube est abîmé, codes N17) ; après le rein, l'insuffisance rénale obstructive (l'urine ne s'écoule plus : code de l'obstacle et N17.9, à valider).</desc>
+<defs>
+<marker id="fl" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0E5E6F"/></marker>
+<marker id="fr" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#C0392B"/></marker>
+<marker id="fy" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B8860B"/></marker>
+</defs>
+<rect width="1000" height="640" rx="18" fill="#FFFFFF"/>
+<text x="500" y="40" text-anchor="middle" font-size="24" font-weight="bold" fill="#0E5E6F">Le néphron et les trois mécanismes de l'IRA</text>
+<text x="500" y="66" text-anchor="middle" font-size="15" fill="#555">Avant le rein, dans le rein, après le rein : le mécanisme change le code</text>
+
+<!-- Zones -->
+<rect x="30" y="88" width="250" height="330" rx="14" fill="#9CCFD8" fill-opacity="0.18" stroke="#0E5E6F" stroke-width="2" stroke-dasharray="8 6"/>
+<rect x="295" y="88" width="390" height="330" rx="14" fill="#E4572E" fill-opacity="0.07" stroke="#E4572E" stroke-width="2" stroke-dasharray="8 6"/>
+<rect x="700" y="88" width="270" height="330" rx="14" fill="#F2C14E" fill-opacity="0.15" stroke="#B8860B" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="155" y="114" text-anchor="middle" font-size="16" font-weight="bold" fill="#0E5E6F">AVANT le rein</text>
+<text x="490" y="114" text-anchor="middle" font-size="16" font-weight="bold" fill="#E4572E">DANS le rein</text>
+<text x="835" y="114" text-anchor="middle" font-size="16" font-weight="bold" fill="#B8860B">APRÈS le rein</text>
+
+<!-- Coeur et artère -->
+<path d="M95 190 C70 160 40 185 60 215 L95 255 L130 215 C150 185 120 160 95 190 Z" fill="#C0392B"/>
+<text x="95" y="285" text-anchor="middle" font-size="13" fill="#333">cœur, volume</text>
+<text x="95" y="301" text-anchor="middle" font-size="13" fill="#333">sanguin</text>
+<path d="M135 220 L 330 220" stroke="#C0392B" stroke-width="14" stroke-linecap="round"/>
+<path d="M150 220 L 300 220" stroke="#FFFFFF" stroke-width="2" stroke-dasharray="10 10" marker-end="url(#fr)"/>
+<text x="215" y="200" text-anchor="middle" font-size="13" fill="#333">sang qui arrive</text>
+
+<!-- Glomérule dans sa capsule -->
+<path d="M330 160 A62 62 0 1 0 330 282" fill="none" stroke="#0E5E6F" stroke-width="5"/>
+<g fill="#C0392B" fill-opacity="0.85">
+<circle cx="350" cy="205" r="13"/><circle cx="372" cy="222" r="13"/><circle cx="352" cy="238" r="13"/>
+<circle cx="333" cy="222" r="11"/><circle cx="372" cy="196" r="10"/><circle cx="370" cy="246" r="10"/>
+</g>
+<text x="360" y="315" text-anchor="middle" font-size="14" font-weight="bold" fill="#0E5E6F">glomérule</text>
+<text x="360" y="333" text-anchor="middle" font-size="13" fill="#333">le filtre</text>
+
+<!-- Tubule -->
+<path d="M330 160 C 360 130 420 130 440 160 C 460 195 420 215 450 245 C 480 275 530 140 560 170 L 560 300 C 560 340 600 340 600 300 L 600 200 C 600 175 640 175 640 200 L 640 250 L 740 250" fill="none" stroke="#0E5E6F" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" opacity="0.85"/>
+<text x="580" y="372" text-anchor="middle" font-size="14" font-weight="bold" fill="#0E5E6F">tubule</text>
+<text x="580" y="390" text-anchor="middle" font-size="13" fill="#333">récupère eau et sel</text>
+
+<!-- Voies excrétrices -->
+<path d="M740 250 L 790 250 C 810 250 815 265 815 285 L 815 320" fill="none" stroke="#B8860B" stroke-width="10" stroke-linecap="round"/>
+<path d="M790 322 L 900 322 L 905 380 C 905 400 790 400 790 380 Z" fill="#F2C14E" fill-opacity="0.6" stroke="#B8860B" stroke-width="3"/>
+<text x="848" y="366" text-anchor="middle" font-size="13" fill="#333">vessie</text>
+<text x="880" y="245" text-anchor="middle" font-size="13" fill="#333">uretère</text>
+<text x="880" y="262" text-anchor="middle" font-size="13" fill="#333">(urine)</text>
+<!-- Obstacle -->
+<rect x="799" y="282" width="32" height="12" rx="4" fill="#333"/>
+<text x="760" y="300" text-anchor="end" font-size="12" fill="#333">obstacle</text>
+
+<!-- Encadrés mécanismes -->
+<rect x="30" y="440" width="300" height="180" rx="12" fill="#0E5E6F"/>
+<text x="180" y="470" text-anchor="middle" font-size="17" font-weight="bold" fill="#FFFFFF">1. Fonctionnelle</text>
+<text x="180" y="492" text-anchor="middle" font-size="13" fill="#E6F2F4">prérénale, extrarénale</text>
+<text x="180" y="520" text-anchor="middle" font-size="14" fill="#FFFFFF">Trop peu de sang arrive :</text>
+<text x="180" y="540" text-anchor="middle" font-size="14" fill="#FFFFFF">déshydratation, hémorragie,</text>
+<text x="180" y="560" text-anchor="middle" font-size="14" fill="#FFFFFF">diurétiques, IEC, AINS</text>
+<text x="180" y="600" text-anchor="middle" font-size="20" font-weight="bold" fill="#9CCFD8">R39.2</text>
+
+<rect x="350" y="440" width="300" height="180" rx="12" fill="#E4572E"/>
+<text x="500" y="470" text-anchor="middle" font-size="17" font-weight="bold" fill="#FFFFFF">2. Organique</text>
+<text x="500" y="492" text-anchor="middle" font-size="13" fill="#FDE7E0">rénale, parenchymateuse</text>
+<text x="500" y="520" text-anchor="middle" font-size="14" fill="#FFFFFF">Le rein est abîmé : nécrose</text>
+<text x="500" y="540" text-anchor="middle" font-size="14" fill="#FFFFFF">tubulaire (choc, toxiques,</text>
+<text x="500" y="560" text-anchor="middle" font-size="14" fill="#FFFFFF">rhabdomyolyse), néphrite</text>
+<text x="500" y="600" text-anchor="middle" font-size="20" font-weight="bold" fill="#FFFFFF">N17.0 à N17.9</text>
+
+<rect x="670" y="440" width="300" height="180" rx="12" fill="#B8860B"/>
+<text x="820" y="470" text-anchor="middle" font-size="17" font-weight="bold" fill="#FFFFFF">3. Obstructive</text>
+<text x="820" y="492" text-anchor="middle" font-size="13" fill="#FFF5DA">post-rénale</text>
+<text x="820" y="520" text-anchor="middle" font-size="14" fill="#FFFFFF">L'urine ne s'écoule plus :</text>
+<text x="820" y="540" text-anchor="middle" font-size="14" fill="#FFFFFF">prostate, calculs,</text>
+<text x="820" y="560" text-anchor="middle" font-size="14" fill="#FFFFFF">tumeur du pelvis</text>
+<text x="820" y="600" text-anchor="middle" font-size="17" font-weight="bold" fill="#FFFFFF">obstacle + N17.9 (à valider)</text>
+</svg>

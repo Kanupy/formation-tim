@@ -1,6 +1,6 @@
 # 4. Cas pratiques
 
-Pour chaque cas : proposer **DP, DAS**, les **actes** principaux et, quand c'est demandé, la **racine de GHM** attendue. Les corrigés sont repliés. Les réponses qui dépendent d'un point marqué ⚠️ seront ajustées à la fiche de codage interne.
+Pour chaque cas : proposer **DP, DAS**, les **actes** principaux et, quand c'est demandé, la **racine de GHM** attendue. Les corrigés sont repliés. Les corrigés appliquent les règles de l'établissement (fiche de codage interne) là où les textes laissent le choix.
 
 ---
 
@@ -11,8 +11,8 @@ Femme de 86 ans, adressée par son EHPAD pour asthénie et confusion après 4 jo
 <details>
 <summary>Corrigé</summary>
 
-- **DP : E86** Hypovolémie (la déshydratation, qui explique l'insuffisance rénale fonctionnelle et a été traitée) ⚠️.
-- **DAS : R39.2** Urémie extrarénale (insuffisance rénale fonctionnelle : consigne du guide méthodologique) ; **A09.-** gastroentérite selon ce qu'en dit le dossier ; la confusion si elle a fait l'objet d'une prise en charge propre.
+- **DP : E86** Hypovolémie : la déshydratation est l'affection causale de l'insuffisance rénale fonctionnelle (règle D1, AGORA n° 168587).
+- **DAS : R39.2** Urémie extrarénale (insuffisance rénale fonctionnelle : consigne du guide méthodologique ; DAS car prise en charge : arrêt des traitements néphrotoxiques, surveillance de la créatinine) ; **A09.-** gastroentérite selon ce qu'en dit le dossier ; la confusion si elle a fait l'objet d'une prise en charge propre.
 - **Pas de N17** : le mécanisme est écrit (fonctionnel), la créatinine est revenue à la normale en 72 heures.
 - Discussion : si le compte rendu avait seulement dit « IRA », sans mécanisme, la question au médecin s'imposait : N17.9 (CMA de niveau 3) n'est justifié que si le mécanisme reste **incertain**.
 
@@ -45,11 +45,11 @@ Homme de 74 ans, suivi pour une **néphroangiosclérose** avec une MRC **stade 3
 <details>
 <summary>Corrigé</summary>
 
-- **DP : N17.9** insuffisance rénale aiguë sans précision (mécanisme incertain : consigne du guide méthodologique) ; l'épisode aigu motive l'admission ⚠️.
+- **DP : N17.9** insuffisance rénale aiguë sans précision (mécanisme incertain : consigne du guide méthodologique) ; l'épisode aigu motive l'admission (règle de l'établissement : IRA sur MRC, DP N17.-).
 - **DAS : I12.0** néphropathie hypertensive avec insuffisance rénale ; **N18.3** maladie rénale chronique stade 3 (le **stade de base**, pas celui que donnerait la créatinine de l'épisode aigu).
 - **Racine : 11M06** Insuffisance rénale, sans dialyse.
 - **CMA** : ni I12.0 ni N18.3 ne sont des CMA.
-- Discussion : si la fiche interne place la MRC en DP (N18.3), le séjour reste en 11M06 et **N17.9 en DAS compte comme CMA de niveau 3** : la liste d'exclusion n° 908 ne contient pas N18. L'ordre des codes change donc le niveau de sévérité, d'où l'importance d'une règle écrite.
+- Discussion : avec N18.3 en DP, le séjour resterait en 11M06 et **N17.9 en DAS compterait comme CMA de niveau 3** (la liste d'exclusion n° 908 ne contient pas N18). L'ordre des codes change donc le niveau de sévérité : c'est pourquoi la règle de l'établissement est écrite, et elle retient le motif d'hospitalisation, l'épisode aigu.
 
 </details>
 
@@ -79,8 +79,9 @@ Homme de 62 ans hospitalisé en pneumologie pour bilan d'un **nodule pulmonaire*
 <summary>Corrigé</summary>
 
 - **DP : C34.-** tumeur maligne des bronches et du poumon, selon la localisation (motif d'admission, diagnostic posé pendant le séjour).
-- **DAS : N14.1** néphropathie due à d'autres médicaments et substances biologiques + **Y57.5** produit de contraste utilisé en radiologie. N14 est exclu du groupe N17-N19.
-- ⚠️ **Faut-il ajouter N17.-?** CoCoA (citant l'AUNIS) admet l'association N14 + N17-N19. Si la fiche interne la retient, ajouter **N17.9** (ou N17.0 si une nécrose tubulaire est écrite) : CMA de niveau 3, contre 2 pour N14.1.
+- **DAS : N14.1** néphropathie due à d'autres médicaments et substances biologiques + **Y57.5** produit de contraste utilisé en radiologie + **N17.9** insuffisance rénale aiguë sans précision (ou **N17.0** si une nécrose tubulaire est écrite), pour préciser le type d'IRA.
+- N14 est exclu du groupe N17-N19, mais l'ATIH admet l'association : « exclusion facultative du monocodage étiologique » (AGORA n° 225776, et n° 209956).
+- **CMA** : N17.9 est de niveau 3, N14.1 de niveau 2 : le séjour peut atteindre le niveau 3 selon sa durée.
 
 </details>
 

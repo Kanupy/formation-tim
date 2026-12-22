@@ -33,4 +33,4 @@ flowchart LR
 
 > 📚 Codes et règles vérifiés sur les référentiels 2026 : CIM-10 FR à usage PMSI, guide méthodologique MCO (BO du 29 avril 2026), manuel des GHM (volumes 1 et 2), CCAM descriptive à usage PMSI 2026 et CoCoA 2026. Vérifier l'édition en vigueur avant chaque session de formation.
 
-> 🗂️ Les passages marqués **⚠️** ne sont tranchés par aucun de ces textes : ils seront alignés sur la **fiche de codage interne** de l'établissement.
+> 📌 Là où les textes laissent le choix, le module applique la **fiche de codage interne** de l'établissement (encadrés « Règle de l'établissement ») ; les rares points encore marqués **⚠️** restent à trancher.

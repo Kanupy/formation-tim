@@ -1,6 +1,6 @@
 # 2. Codage PMSI MCO de l'insuffisance rénale
 
-> 📚 Vérifié sur les référentiels **2026** : CIM-10 FR à usage PMSI 2026, **guide méthodologique MCO 2026** (version définitive, BO du 29 avril 2026), **manuel des GHM 2026** (volume 1 : annexe des CMA et listes d'exclusion ; volume 2 : CMD 11 et 28), **CCAM descriptive à usage PMSI 2026** et **CoCoA 2026** (Solimed) pour les notes d'inclusion et d'exclusion et les consignes AGORA. Les points marqués **⚠️** ne sont tranchés par aucun de ces documents : ils seront alignés sur la **fiche de codage interne** de l'établissement.
+> 📚 Vérifié sur les référentiels **2026** : CIM-10 FR à usage PMSI 2026, **guide méthodologique MCO 2026** (version définitive, BO du 29 avril 2026), **manuel des GHM 2026** (volume 1 : annexe des CMA et listes d'exclusion ; volume 2 : CMD 11 et 28), **CCAM descriptive à usage PMSI 2026** et **CoCoA 2026** (Solimed) pour les notes d'inclusion et d'exclusion et les consignes AGORA. Les encadrés **📌 Règle de l'établissement** reprennent la **fiche de codage interne** là où les textes laissent le choix ; les points encore marqués **⚠️** restent à trancher.
 
 ## 2.1 Le groupe N17-N19 et ses exclusions
 
@@ -17,7 +17,7 @@ La **note d'exclusion** du groupe envoie de nombreuses insuffisances rénales ve
 | L'insuffisance rénale est… | Code | Remarque |
 |---|---|---|
 | **fonctionnelle** (prérénale, extrarénale) | **R39.2** Urémie extrarénale | Consigne du guide méthodologique (voir 2.2) |
-| survenue **après un acte** à visée diagnostique ou thérapeutique | **N99.0** | Code imprécis : l'établissement peut lui préférer N17.- ou N18.- (voir 2.2) |
+| survenue **après un acte** à visée diagnostique ou thérapeutique | **N99.0** | Code imprécis : **règle de l'établissement**, code précis **+** N99.0 (voir 2.2) |
 | due à un **médicament** ou à un métal lourd (atteinte tubulo-interstitielle) | **N14.-** | N14.1 autres médicaments (dont produit de contraste), N14.2 médicament SAI ; + code **Y** du produit |
 | **du postpartum**, survenant après le travail et l'accouchement | **O90.4** | |
 | compliquant un avortement, une grossesse extra-utérine ou molaire | O00-O07, O08.4 | |
@@ -39,15 +39,26 @@ Après un **écrasement** de membre (*crush syndrome*), l'anurie traumatique se 
 | IRA avec nécrose corticale / médullaire (papillaire) | **N17.1** / **N17.2** | CIM-10 FR |
 | IRA organique d'un autre type précisé (néphrite interstitielle, glomérulonéphrite rapidement progressive…) | **N17.8**, avec le code de la néphropathie quand il existe | CIM-10 FR |
 | IRA dont le mécanisme (fonctionnel ou organique) est **incertain** ou non précisé | **N17.9** | Guide méthodologique 2026 |
-| IRA **médicamenteuse** (anti-inflammatoire, aminoside, produit de contraste) | **N14.1** ou **N14.2** + code **Y** du produit (ex. **Y57.5** produit de contraste) ; **N17.-** en plus si une IRA organique est décrite | CIM-10 FR ; CoCoA (AUNIS) : « les codes du groupe N17-N19 peuvent être associés à ceux de la catégorie N14 » ⚠️ |
-| IRA **obstructive** (obstacle sur les voies urinaires) | Code de l'**obstacle** (N13.-, N20.-, N40…) + **N17.9** | ⚠️ Aucun texte ne tranche ; proposition à valider |
-| IRA **après une intervention** | **N17.-** (code le plus précis) ou **N99.0** | CoCoA, AGORA n° 19862 et 105687 : « le choix est laissé à l'établissement […] il convient d'employer le code plus précis » ⚠️ |
+| IRA **médicamenteuse** (anti-inflammatoire, aminoside, produit de contraste) | **N14.1** ou **N14.2** + code **Y** du produit (ex. **Y57.5** produit de contraste) **+ N17.-** pour préciser le type d'IRA | AGORA n° 209956 et 225776 (voir ci-dessous) |
+| IRA **obstructive** (obstacle sur les voies urinaires) | **N13.-** uropathie obstructive + **N17.8** | Règle de l'établissement |
+| IRA **après un acte**, inhabituelle et retenue par le clinicien | Le code **précis** (R39.2, N17.-, N18.-) **+ N99.0** | Règle de l'établissement, sur la base des AGORA n° 19862 et 105687 (voir ci-dessous) |
 | IRA sur **rhabdomyolyse** | **N17.0** (ou N17.9) + **M62.8-0** rhabdomyolyse (5ᵉ caractère : siège ; M62.890 siège non précisé) | CIM-10 FR, CoCoA |
 | IRA du **postpartum** | **O90.4** | CIM-10 FR |
 
 > 📖 **Guide méthodologique 2026, « Insuffisance rénale fonctionnelle »** : « conformément à la note d'exclusion placée dans le volume 1 de la CIM-10 sous le titre du groupe N17-N19 Insuffisance rénale, l'insuffisance rénale fonctionnelle doit donc être codée **R39.2** Urémie extrarénale. L'absence de lésion du parenchyme rénal invalide la consigne jusqu'ici donnée de la coder N17.8 […]. La catégorie N17 doit être réservée au codage des insuffisances rénales aiguës avec atteinte organique du tissu rénal. En cas d'insuffisance rénale aiguë dont la cause, extrarénale ou par atteinte organique, est incertaine, on emploie le code **N17.9**. »
 
-> ⚠️ **Enjeu de valorisation et de contrôle** : R39.2 n'est **pas une CMA**, alors que N17.9 est une CMA de **niveau 3** et N17.0 de **niveau 4**. Une « IRA » corrigée en 48 heures par une simple réhydratation est très souvent fonctionnelle : si le compte rendu ne dit rien du mécanisme, **interroger le médecin** plutôt que de choisir N17.9 par défaut. C'est un point classique des contrôles de l'Assurance maladie.
+> 📌 **Règle de l'établissement : insuffisance rénale après un acte.** CoCoA reprend la position de l'ATIH (AGORA n° 19862 du 19 octobre 2009 et n° 105687 du 8 septembre 2014) : N99.0 est « imprécis quant à la forme aiguë ou chronique de cette affection mais aussi quant à la forme organique ou fonctionnelle. En conséquence le choix est laissé à l'établissement d'employer ce code ou un code des catégories N17 ou N18. Il convient d'employer le code plus précis de l'insuffisance rénale. » La règle retenue associe **les deux** : le code précis **et** N99.0.
+>
+> - IRA **fonctionnelle** après un acte : **R39.2** (non CMA) **+ N99.0** (niveau 2) ;
+> - IRA **sur obstacle** après un acte : **N17.8** (niveau 3) **+ N99.0** (niveau 2).
+>
+> Deux conditions : le lien avec l'acte doit être **mentionné dans le courrier de sortie**, et ce codage ne vaut que pour les insuffisances rénales **inhabituelles** après un acte, pas pour toute variation « simple » de la créatinine : c'est au **clinicien** d'en juger.
+
+> 📌 **Règle de l'établissement : N14 + N17.** La catégorie N14 est exclue du groupe N17-N19, mais l'association est admise : « il n'y a pas d'interdiction d'associer le codage de N14.1 ou N14.2 aux N17 pour préciser le type de l'IRA observée dans cette atteinte rénale iatrogène » (AGORA n° 209956) ; « il s'agit d'une exclusion facultative du monocodage étiologique. N17 apporte plus de précision sur la manifestation aiguë de la néphropathie due aux médicaments » (AGORA n° 225776).
+
+> 📌 **Règle de l'établissement : IRA obstructive** = **N13.-** (uropathie obstructive) **+ N17.8** (autre insuffisance rénale aiguë précisée).
+
+> 💡 **Enjeu de valorisation et de contrôle** : R39.2 n'est **pas une CMA**, alors que N17.9 est une CMA de **niveau 3** et N17.0 de **niveau 4**. Une « IRA » corrigée en 48 heures par une simple réhydratation est très souvent fonctionnelle : si le compte rendu ne dit rien du mécanisme, **interroger le médecin** plutôt que de choisir N17.9 par défaut. C'est un point classique des contrôles de l'Assurance maladie.
 
 ### Ne pas ajouter
 
@@ -67,7 +78,7 @@ Après un **écrasement** de membre (*crush syndrome*), l'anurie traumatique se 
 
 La catégorie N18 demande d'**ajouter au besoin** un code pour l'**affection causale** et un code pour la **présence d'une hypertension** (voir 2.4).
 
-> ⚠️ **Le stade sans le mot « stade »** : quand le médecin écrit « IRC » sans stade mais que le dossier contient un DFG **stable** (hors épisode aigu), peut-on en déduire le stade ? Aucun texte ATIH ne le dit. Proposition prudente : coder le stade **écrit par le médecin** ; à défaut, lui demander de le préciser au vu du DFG plutôt que de le déduire soi-même. **À aligner sur la fiche interne.**
+> 📌 **Règle de l'établissement : le stade se déduit du DFG.** Les libellés mêmes des codes N18.1 à N18.4 définissent chaque stade par une plage de filtration glomérulaire (CIM-10 FR, CoCoA) : quand le médecin écrit « IRC » ou « MRC » sans stade, le TIM **déduit le stade du DFG** figurant au dossier. Seule précaution : prendre le DFG d'un patient **stable**, pas celui calculé pendant un épisode aigu (voir le chapitre physiopathologie, 1.2). Sans DFG exploitable : **N18.9**.
 
 > 💡 **Les codes N18.- ne sont pas des CMA** (aucun, même N18.5). Le niveau de sévérité d'un séjour de patient en MRC repose sur les **complications** codées (anémie, hyperkaliémie, surcharge…) et sur une éventuelle **IRA** associée.
 
@@ -127,15 +138,19 @@ Rappel : le DP est le problème de santé qui a **motivé l'admission** dans l'u
 | Situation | DP | DAS |
 |---|---|---|
 | Hospitalisation pour **IRA organique** (NTA après sepsis traité ailleurs, néphrite interstitielle) | **N17.-** | La cause si elle est prise en charge, les complications |
-| Hospitalisation pour **IRA médicamenteuse** | **N14.1** ou N14.2 (+ Y) ⚠️ | N17.- si IRA organique décrite (voir 2.2), complications |
-| **Déshydratation** avec insuffisance rénale **fonctionnelle**, réhydratation | **E86** Hypovolémie (le diagnostic qui explique le symptôme R39.2, règle D1) ⚠️ | **R39.2**, la cause de la déshydratation si elle est prise en charge |
-| IRA **obstructive** sur adénome de prostate, sondage | L'**obstacle** (N40…) ⚠️ | N17.9 |
+| Hospitalisation pour **IRA médicamenteuse** | **N14.1** ou N14.2 (+ Y) | **N17.-** (type d'IRA, voir 2.2), complications |
+| **Déshydratation** avec insuffisance rénale **fonctionnelle**, réhydratation | **E86** Hypovolémie (règle D1, AGORA n° 168587) | **R39.2** s'il respecte la définition du DAS, la cause de la déshydratation si elle est prise en charge |
+| IRA **obstructive** sur adénome de prostate, sondage | **N13.-** uropathie obstructive (règle D1, par analogie avec E86) ⚠️ | **N17.8**, N40 |
 | IRA survenant **pendant** un séjour pour autre chose (insuffisance cardiaque, pneumopathie) | Le motif d'admission | **N17.-** ou **R39.2** |
-| **IRA sur MRC** : aggravation brutale d'une MRC connue | **N17.-** (l'épisode aigu qui motive l'admission) ⚠️ | **N18.-** (le stade **de base**), la cause, les complications |
+| **IRA sur MRC** : aggravation brutale d'une MRC connue | **N17.-** (règle de l'établissement) | **N18.-** (le stade **de base**), la cause, les complications |
 | Hospitalisation pour **bilan ou adaptation thérapeutique** d'une MRC (hors dialyse) | **N18.-**, ou **I12.0** / **E1x.2†-N08.3*** selon la prise en charge ⚠️ | Les autres codes de la chaîne (cause ↔ stade), complications |
 | **Complication** d'une MRC connue motivant l'admission (hyperkaliémie menaçante, OAP de surcharge) | **La complication** (E87.50, J81…), règle D7 | **N18.-**, cause |
 
-> ⚠️ **IRA sur MRC** : aucun texte ne fixe l'ordre. La proposition ci-dessus (épisode aigu en DP) suit la définition du DP ; elle a aussi l'intérêt de garder la CMA de l'IRA si le DP était N18 (voir 2.9). **À aligner sur la fiche interne**, comme la règle « cause ou stade en DP » d'une MRC.
+> 📖 **Déshydratation et IRA fonctionnelle : DP E86** (AGORA n° 168587, patient hospitalisé pour une insuffisance rénale fonctionnelle découverte au bilan, due à une déshydratation) : « le résultat biologique anormal motif d'hospitalisation, le trouble de la fonction rénale, est le symptôme d'une déshydratation, qui en est l'affection étiologique. La déshydratation, E86, est donc le DP. L'insuffisance rénale fonctionnelle, R39.2, est un DAS si elle en respecte la définition. » C'est l'application de la règle D1 : quand le séjour a permis le diagnostic de l'affection causale, elle est le DP.
+
+> 📌 **Règle de l'établissement : IRA sur MRC, DP = N17.-** (l'épisode aigu qui motive l'admission), le stade de base N18.- en DAS. À savoir : si N18 était en DP, N17 en DAS compterait comme CMA (voir 2.9) ; l'ordre retenu est celui qui décrit le motif d'hospitalisation.
+
+> ⚠️ **Reste à trancher** : le DP d'un séjour de bilan ou d'adaptation thérapeutique d'une MRC (stade N18.- ou cause I12.0 / E1x.2†-N08.3*), et la position de N13 ou de la cause de l'obstacle (N40, N20…) en DP d'une IRA obstructive.
 
 > 📖 **Règle D7** (guide méthodologique) : quand une maladie chronique **connue** se complique, la complication qui motive l'admission est le DP.
 
@@ -205,7 +220,7 @@ Source : annexe des CMA du manuel des GHM 2026, volume 1 (concordant avec CoCoA 
 | T86.1 rejet de greffe rénale ; M62.8-0 rhabdomyolyse | **2** | |
 | **N18.1 à N18.9**, **N19**, **I12.0**, **R39.2**, **Z99.2**, Z94.0, O90.4 | **non CMA** | |
 
-> ⚠️ **Ce que disent les listes d'exclusion.**
+> 💡 **Ce que disent les listes d'exclusion.**
 >
 > - Les listes n° 814 et 908 des codes **N17** contiennent les DP de néphropathies **N00-N15** (dont les néphropathies médicamenteuses **N14** et les uropathies obstructives N13), **N17**, **N19**, N99.0, l'hyperkaliémie **E87.5**, le syndrome hépatorénal, T86.1 et les séances **Z49** : une IRA en DAS ne compte pas si le DP est déjà une néphropathie, une hyperkaliémie ou une dialyse.
 > - En revanche, ces listes ne contiennent **ni N18 ni E86, ni I50** : une **IRA en DAS** d'une **MRC**, d'une **déshydratation** ou d'une **insuffisance cardiaque** compte bien comme CMA.
@@ -233,7 +248,9 @@ Source : annexe des CMA du manuel des GHM 2026, volume 1 (concordant avec CoCoA 
 | « IRA » corrigée en 48 h par réhydratation codée N17.9 sans question au médecin | Demander le mécanisme : fonctionnel (R39.2, non CMA) ou organique (N17, CMA 3 ou 4) |
 | **N19** alors que le dossier dit aiguë ou chronique | N17.- ou N18.- ; N19 est un code de dernier recours |
 | NTA écrite, codée N17.9 | **N17.0** (niveau 4) |
-| IRA sur MRC : un seul des deux codes | **N17.- et N18.-** |
+| IRA sur MRC : un seul des deux codes | **N17.- (DP) et N18.-** |
+| IRA médicamenteuse : N14.- seul | **N14.- + N17.-** pour préciser le type d'IRA (AGORA n° 209956 et 225776) |
+| N99.0 seul pour une IRA après un acte | Code précis **+ N99.0**, et seulement si l'IRA est inhabituelle, retenue par le clinicien et mentionnée dans le courrier de sortie |
 | Stade de MRC donné à partir d'un DFG calculé **pendant l'IRA** | Le DFG n'est valable qu'en situation stable : prendre le stade de base écrit par le néphrologue |
 | Croire que N18.4 ou N18.5 « rapportent » | **Aucun code N18 n'est une CMA** ; coder les complications prises en charge |
 | Néphroangiosclérose codée I10 + N18.- | **I12.0** + N18.- |

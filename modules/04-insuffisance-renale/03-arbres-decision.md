@@ -1,6 +1,6 @@
 # 3. Arbres de décision
 
-Ces arbres résument le raisonnement du [chapitre codage](02-codage-pmsi.md). Ils sont à utiliser **dossier en main**. Les branches marquées ⚠️ seront alignées sur la fiche de codage interne.
+Ces arbres résument le raisonnement du [chapitre codage](02-codage-pmsi.md). Ils sont à utiliser **dossier en main**. Les branches « règle de l'établissement » suivent la fiche de codage interne ; celles marquées ⚠️ restent à trancher.
 
 ## 3.1 Choisir le code d'une insuffisance rénale
 
@@ -10,8 +10,8 @@ flowchart TD
     CTX -- "Après l'accouchement" --> O904["O90.4"]
     CTX -- "Cirrhose<br/>(syndrome hépatorénal)" --> K767["K76.7"]
     CTX -- "Syndrome hémolytique<br/>et urémique" --> D593["D59.3"]
-    CTX -- "Médicament,<br/>produit de contraste" --> N14["N14.1 / N14.2 + code Y<br/>(+ N17.- si IRA organique ⚠️)"]
-    CTX -- "Après un acte" --> N990["N17.- le plus précis<br/>ou N99.0 ⚠️"]
+    CTX -- "Médicament,<br/>produit de contraste" --> N14["N14.1 / N14.2 + code Y<br/>+ N17.- (type d'IRA)"]
+    CTX -- "Après un acte, inhabituelle<br/>(jugée par le clinicien)" --> N990["Code précis (R39.2, N17.-)<br/>+ N99.0"]
     CTX -- "Aucun" --> AC{"Aiguë ou chronique ?"}
     AC -- "Aiguë" --> IRA
     AC -- "Chronique" --> MRC["N18.- selon le stade<br/>(voir 3.2)"]
@@ -24,7 +24,7 @@ flowchart TD
     IRA -- "Nécrose tubulaire" --> N170["N17.0"]
     IRA -- "Nécrose corticale<br/>ou médullaire" --> N171["N17.1 / N17.2"]
     IRA -- "Autre atteinte<br/>organique précisée" --> N178["N17.8"]
-    IRA -- "Obstructive" --> OBS["Code de l'obstacle<br/>+ N17.9 ⚠️"]
+    IRA -- "Obstructive" --> OBS["N13.- + N17.8<br/>(règle de l'établissement)"]
     IRA -- "Incertain" --> N179["N17.9"]
 ```
 
@@ -42,7 +42,8 @@ flowchart TD
     ST -- "4" --> N184["N18.4"]
     ST -- "5, terminale,<br/>dialysée" --> N185["N18.5"]
     S -- "Non" --> D{"DFG stable au dossier ?"}
-    D -- "Oui" --> Q["Demander au médecin<br/>de préciser le stade ⚠️"]
+    D -- "Oui" --> Q["Stade déduit du DFG<br/>(règle de l'établissement)"]
+    Q --> ST
     D -- "Non" --> N189["N18.9"]
     N181 & N182 & N183 & N184 & N185 & N189 --> C{"Cause écrite ?"}
     C -- "Hypertension" --> HTA["I12.0<br/>(I13.1 / I13.2- si cardiopathie)"]
@@ -67,8 +68,8 @@ flowchart TD
     MOT -- "Non : elle survient<br/>pendant le séjour" --> DAS["DP = le motif d'admission<br/>DAS = N17.- ou R39.2"]
     MOT -- "Oui" --> TYP{"Quel tableau ?"}
     TYP -- "IRA organique" --> DPN17["DP N17.-"]
-    TYP -- "IRA fonctionnelle<br/>sur déshydratation" --> DPE86["DP E86, DAS R39.2 ⚠️"]
-    TYP -- "IRA sur MRC" --> DPIRC["DP N17.-, DAS N18.- ⚠️"]
+    TYP -- "IRA fonctionnelle<br/>sur déshydratation" --> DPE86["DP E86, DAS R39.2<br/>(AGORA n° 168587)"]
+    TYP -- "IRA sur MRC" --> DPIRC["DP N17.-, DAS N18.-<br/>(règle de l'établissement)"]
     TYP -- "Complication d'une MRC<br/>(hyperkaliémie, OAP)" --> DPCOMP["DP = la complication<br/>(règle D7), DAS N18.-"]
     TYP -- "Bilan ou adaptation<br/>du traitement d'une MRC" --> DPMRC["DP N18.- ou la cause<br/>(I12.0, E1x.2†-N08.3*) ⚠️"]
 ```

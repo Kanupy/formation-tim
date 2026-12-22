@@ -33,7 +33,7 @@ Le **DFG** est le volume de sang filtré par les reins en une minute. Normal : e
 | MDRD | Ancienne formule, encore rencontrée | « MDRD » |
 | **Cockcroft et Gault** | Adapter la dose des médicaments | « clairance de la créatinine », « Cockcroft » |
 
-> ⚠️ Le DFG estimé **n'est valable qu'en situation stable**. Pendant une insuffisance rénale aiguë, la créatinine bouge d'heure en heure : le DFG calculé n'a pas de sens et **ne permet pas de donner un stade de maladie rénale chronique**.
+> 💡 Le DFG estimé **n'est valable qu'en situation stable**. Pendant une insuffisance rénale aiguë, la créatinine bouge d'heure en heure : le DFG calculé n'a pas de sens et **ne permet pas de donner un stade de maladie rénale chronique**.
 
 ### Les autres repères biologiques
 

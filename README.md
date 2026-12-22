@@ -13,31 +13,26 @@ Chaque module associe :
 1. une partie **physiopathologie**, pour comprendre la maladie et savoir lire un dossier médical ;
 2. une partie **codage PMSI MCO** (CIM-10 FR, règles du guide méthodologique, impact sur le groupage) ;
 3. des **schémas anatomiques** (SVG originaux) et des **arbres de décision** (Mermaid, affichés directement par GitHub) ;
-4. des **cas pratiques** avec corrigés.
+4. des **cas pratiques** avec corrigés ;
+5. une **fiche mémo** d'une page, à imprimer.
+
+> 📌 **À lire si vous travaillez dans un autre établissement.** Quand les textes nationaux laissent le choix, les modules appliquent les règles d'**un** établissement, signalées par « 📌 Règle de l'établissement ». Ce ne sont pas des règles nationales : vérifiez avec votre DIM avant de les appliquer.
 
 ## Modules
 
-| N° | Thème | État |
-|----|-------|------|
-| 01 | [Insuffisance cardiaque](modules/01-insuffisance-cardiaque/) | Version 1, à relire |
-| 02 | [Troubles du rythme et de la conduction (focus FA)](modules/02-troubles-du-rythme/) | Version 1, à relire |
-| 03 | [États de choc](modules/03-etats-de-choc/) | Version 1, à relire |
-| 04 | [Insuffisance rénale aiguë et chronique](modules/04-insuffisance-renale/) | Version 1, à relire |
-| 05 | [Anémies](modules/05-anemies/) | Version 1, à relire |
+| N° | Thème | Référentiels |
+|----|-------|--------------|
+| 01 | [Insuffisance cardiaque](modules/01-insuffisance-cardiaque/) | 2026 |
+| 02 | [Troubles du rythme et de la conduction (focus FA)](modules/02-troubles-du-rythme/) | 2026 |
+| 03 | [États de choc](modules/03-etats-de-choc/) | 2026 |
+| 04 | [Insuffisance rénale aiguë et chronique](modules/04-insuffisance-renale/) | 2026 (dialyse : 2027) |
+| 05 | [Anémies](modules/05-anemies/) | 2026 |
 
 ## Utilisation
 
-- Lire les fichiers dans l'ordre de numérotation de chaque module.
+- Suivre les parties de chaque module dans l'ordre, puis garder la **fiche mémo** à portée de main.
 - Les corrigés des exercices sont repliés (cliquer sur « Corrigé ») pour permettre l'auto-évaluation.
-- Les passages marqués **⚠️ À vérifier** doivent être confrontés à la version en vigueur des référentiels ATIH (CIM-10 FR, guide méthodologique MCO, manuel des GHM) avant diffusion.
-
-## Créer un nouveau module
-
-1. Copier le dossier [`modules/_modele/`](modules/_modele/) et le renommer `NN-theme` (ex. `03-bpco`).
-2. Déclarer le module dans [`modules/catalogue.yml`](modules/catalogue.yml) (titre, domaine, résumé, dossier). Pour un module déjà annoncé « à venir », il suffit de compléter son entrée avec `numero`, `dossier`, `duree` et `etat`.
-3. Ajouter sa ligne au tableau ci-dessus.
-
-Sur le site, la carte de l'accueil et le menu sont générés depuis le catalogue ; la date de dernière mise à jour est tirée de l'historique git.
+- Vérifier l'édition en vigueur des référentiels avant chaque session de formation.
 
 ## Référentiels
 
@@ -48,3 +43,8 @@ Sur le site, la carte de l'accueil et le menu sont générés depuis le catalogu
 - Recommandations des sociétés savantes (ESC, SRLF, SFAR…) pour la physiopathologie et la prise en charge
 
 > Support pédagogique : il ne remplace pas les référentiels officiels, qui font foi.
+
+<!-- depot -->
+## Contribuer
+
+Pour ajouter ou modifier un module, voir [CONTRIBUTING.md](CONTRIBUTING.md).

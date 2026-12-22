@@ -9,9 +9,9 @@
 - expliquer à quoi sert le rein et ce que mesurent la **créatinine** et le **débit de filtration glomérulaire (DFG)** ;
 - distinguer dans un dossier l'**insuffisance rénale aiguë** (IRA), avec ses trois mécanismes (fonctionnelle, organique, obstructive), et la **maladie rénale chronique** (MRC, ancienne « IRC ») avec ses cinq stades ;
 - choisir le bon code : **N17.-** (IRA organique), **R39.2** (insuffisance rénale fonctionnelle), **N18.-** (stade de la MRC), **N19** (insuffisance rénale sans précision), et les codes « hors N17-N19 » (N99.0, N14.-, O90.4, K76.7…) ;
-- coder la cause (diabète, hypertension), les **complications** (anémie, hyperkaliémie, acidose, surcharge) et la **dialyse** : séances (Z49.1), préparation (Z49.0), dépendance (Z99.2) ;
-- déterminer le **DP** d'un séjour pour IRA, pour IRA sur MRC, pour création de fistule ou pour une séance ;
-- connaître les racines **11M06**, **11K02**, **11C09** et **28Z04**, et les niveaux de CMA des codes rénaux (dont le piège : **les codes N18.- ne sont pas des CMA**).
+- coder la cause (diabète, hypertension), les **complications** (anémie, hyperkaliémie, acidose, surcharge) et la **dialyse** : séquence hebdomadaire (Z49.3, à partir du 1er janvier 2027), préparation (Z49.0), dépendance (Z99.2) ;
+- déterminer le **DP** d'un séjour pour IRA, pour IRA sur MRC, pour création de fistule ou pour une dialyse chronique ;
+- connaître les racines **11M06**, **11K02**, **11C09** et la **CMD 29** (dialyse chronique, 2027), et les niveaux de CMA des codes rénaux (dont le piège : **les codes N18.- ne sont pas des CMA**).
 
 ## Plan
 
@@ -20,6 +20,7 @@
 3. [Arbres de décision](03-arbres-decision.md)
 4. [Cas pratiques](04-cas-pratiques.md)
 5. [Références et glossaire](05-references.md)
+6. [Fiche mémo](06-fiche-memo.md) : une page à imprimer
 
 ## Carte du module
 
@@ -31,6 +32,6 @@ flowchart LR
     D --> E["Vérifier<br/>DP, CMA, racine"]
 ```
 
-> 📚 Codes et règles vérifiés sur les référentiels 2026 : CIM-10 FR à usage PMSI, guide méthodologique MCO (BO du 29 avril 2026), manuel des GHM (volumes 1 et 2), CCAM descriptive à usage PMSI 2026 et CoCoA 2026. Vérifier l'édition en vigueur avant chaque session de formation.
+> 📚 Codes et règles vérifiés sur les référentiels 2026 : CIM-10 FR à usage PMSI, guide méthodologique MCO (BO du 29 avril 2026), manuel des GHM (volumes 1 et 2), CCAM descriptive à usage PMSI 2026 et CoCoA 2026. La partie **dialyse** suit les documents **2027** de l'ATIH (guide méthodologique provisoire du 10 décembre 2026, CIM-10 FR 2027). Vérifier l'édition en vigueur avant chaque session de formation.
 
-> 📌 Là où les textes laissent le choix, le module applique la **fiche de codage interne** de l'établissement (encadrés « Règle de l'établissement ») ; les rares points encore marqués **⚠️** restent à trancher.
+> 📌 Là où les textes laissent le choix, le module applique la **fiche de codage interne** de l'établissement (encadrés « Règle de l'établissement »).

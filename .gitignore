@@ -1,3 +1,4 @@
 build-docs/
 site/
 mkdocs-site.yml
+.cache/

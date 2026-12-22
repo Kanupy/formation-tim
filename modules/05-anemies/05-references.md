@@ -42,3 +42,5 @@ Les schémas du dossier `images/` sont des dessins originaux réalisés pour ce 
 | Pancytopénie | Baisse des globules rouges, des globules blancs et des plaquettes |
 | SAI | Sans autre indication |
 | VGM | Volume globulaire moyen |
+
+➡️ Suite : [Fiche mémo](06-fiche-memo.md)

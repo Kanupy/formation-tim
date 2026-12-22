@@ -124,7 +124,8 @@ Femme de 88 ans, FA permanente traitée par digoxine et apixaban depuis plusieur
 <summary>Corrigé</summary>
 
 - **DP : R00.1** bradycardie, avec **Y52.0** (glucosides cardiotoniques) : effet indésirable d'un médicament pris selon la prescription. C'est l'exemple même du guide méthodologique (règle D7).
-- **DAS : I48.2** FA permanente ; **N17.9** insuffisance rénale aiguë (prise en charge) ; **Z92.1** anticoagulant au long cours ; la déshydratation (**E86**) si elle est prise en charge en tant que telle.
+- **DAS : I48.2** FA permanente ; **R39.2** urémie extrarénale : l'insuffisance rénale est écrite **fonctionnelle** ; **E86** la déshydratation, réhydratée ; **Z92.1** anticoagulant au long cours.
+- **Pas de N17.9** : le guide méthodologique réserve N17 aux atteintes organiques du rein (voir le [module 04](../04-insuffisance-renale/02-codage-pmsi.md#22-coder-linsuffisance-renale-aigue)). L'enjeu est réel : N17.9 est une CMA de niveau 3, R39.2 n'en est pas une.
 - Pas de T46.0 : la prescription a été respectée.
 - Discussion : si la patiente avait pris par erreur deux fois sa dose, on coderait une intoxication **T46.0** (avec la bradycardie en DAS).
 

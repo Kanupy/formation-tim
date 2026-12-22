@@ -45,3 +45,5 @@ Les schémas du dossier `images/` sont des dessins originaux réalisés pour ce 
 | TSV | Tachycardie supraventriculaire |
 | TV | Tachycardie ventriculaire |
 | WPW | Syndrome de Wolff-Parkinson-White |
+
+➡️ Suite : [Fiche mémo](06-fiche-memo.md)

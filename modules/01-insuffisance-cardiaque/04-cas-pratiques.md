@@ -22,7 +22,7 @@ Femme de 78 ans, admise aux urgences pour dyspnée brutale nocturne, orthopnée,
 
 ## Cas 2 : décompensation globale
 
-Homme de 71 ans, cardiopathie ischémique (infarctus il y a 6 ans, stent), IC connue à FEVG 30 %. Admis pour prise de 6 kg, œdèmes des membres inférieurs jusqu'aux genoux, dyspnée de repos, turgescence jugulaire. Il avoue avoir arrêté son traitement depuis 3 semaines. Créatinine à l'entrée 180 µmol/L (base 110), normalisée sous adaptation des diurétiques avec surveillance quotidienne. Natrémie 133 mmol/L, non traitée, non surveillée spécifiquement. Sortie à J9.
+Homme de 71 ans, cardiopathie ischémique (infarctus il y a 6 ans, stent), IC connue à FEVG 30 %. Admis pour prise de 6 kg, œdèmes des membres inférieurs jusqu'aux genoux, dyspnée de repos, turgescence jugulaire. Il avoue avoir arrêté son traitement depuis 3 semaines. Créatinine à l'entrée 180 µmol/L (base 110), normalisée sous adaptation des diurétiques avec surveillance quotidienne ; le compte rendu parle d'« insuffisance rénale aiguë », sans mécanisme. Interrogé, le cardiologue répond que le mécanisme reste incertain. Natrémie 133 mmol/L, non traitée, non surveillée spécifiquement. Sortie à J9.
 
 <details>
 <summary>Corrigé</summary>
@@ -30,10 +30,11 @@ Homme de 71 ans, cardiopathie ischémique (infarctus il y a 6 ans, stent), IC co
 - **DP : I50.02** (IC congestive : signes gauches + droits, FEVG < 40 %).
 - **DAS** :
   - **I25.5** cardiomyopathie ischémique (étiologie) ; **I25.2** infarctus ancien ;
-  - **N17.9** insuffisance rénale aiguë (prise en charge : adaptation thérapeutique et surveillance) ;
+  - **N17.9** insuffisance rénale aiguë : diagnostic écrit par le médecin, prise en charge (adaptation thérapeutique et surveillance), mécanisme **incertain** (consigne du guide méthodologique) ;
   - **Z91.1** non-observance du traitement (facteur déclenchant documenté) ;
   - **Z95.5** présence d'implant coronaire.
 - **Pas d'E87.18** : hyponatrémie ni traitée, ni explorée, ni surveillée spécifiquement.
+- Discussion : une créatinine élevée ne suffit pas à coder, il faut la conclusion du médecin. S'il avait répondu « **fonctionnelle** », le code serait **R39.2**, qui n'est pas une CMA (voir le [module 04](../04-insuffisance-renale/02-codage-pmsi.md#22-coder-linsuffisance-renale-aigue)).
 - Racine **05M09**. N17.9 est une CMA de niveau **3** : avec une durée de séjour suffisante, le séjour peut monter en niveau 3.
 
 </details>
@@ -49,7 +50,8 @@ Femme de 82 ans, admise pour palpitations et dyspnée. ECG : FA à 150/min, déc
 
 - **DP : I48.-** (FA, 4ᵉ caractère selon le type documenté) : affection qui a mobilisé l'essentiel des soins.
 - **DAS : I50.11** (IVG, FEVG 40-49 %) ou **I50.01** si signes droits associés.
-- Racine attendue : celle des **troubles du rythme et de la conduction** de la CMD 05 (numéro à vérifier dans le manuel des GHM), **pas** 05M09.
+- Racine : **05M08** Arythmies et troubles de la conduction cardiaque, **pas** 05M09.
+- **CMA** : I50.- en DAS ne compte pas avec un DP I48 (liste d'exclusion n° 540).
 - Discussion : si l'IC avait nécessité l'essentiel des soins (diurétiques IV, O2, VNI), le DP aurait été I50.-.
 
 </details>
@@ -58,13 +60,14 @@ Femme de 82 ans, admise pour palpitations et dyspnée. ECG : FA à 150/min, déc
 
 ## Cas 4 : choc cardiogénique sur infarctus
 
-Homme de 64 ans, douleur thoracique, sus-décalage ST antérieur. Coronarographie et angioplastie de l'IVA en urgence. Évolution vers un choc cardiogénique (PA 75/40, lactates 5 mmol/L) traité par dobutamine et noradrénaline en réanimation. ETT : FEVG 25 %. Décès à J3.
+Homme de 64 ans, douleur thoracique depuis 2 heures, sus-décalage ST antérieur. Admis en **cardiologie** : coronarographie et angioplastie de l'IVA en urgence. Évolution vers un choc cardiogénique (PA 75/40, lactates 5 mmol/L), qui motive la mutation en **réanimation** : dobutamine et noradrénaline. ETT : FEVG 25 %. Décès à J3.
 
 <details>
 <summary>Corrigé</summary>
 
-- **DP : I21.0-** (infarctus transmural de la paroi antérieure, extension selon la CIM-10 FR en vigueur).
-- **DAS : R57.0** choc cardiogénique (CMA de niveau 3) ; **I50.12** IVG à FEVG < 40 % (si l'IC est mentionnée par le médecin).
+- **RUM de cardiologie** : DP **I21.000** infarctus transmural aigu de la paroi antérieure, prise en charge initiale, 24 heures ou moins ; DAS **R57.0** si le choc a été pris en charge dans l'unité avant la mutation.
+- **RUM de réanimation** : DP **R57.0** choc cardiogénique, motif d'admission dans l'unité (règle de l'établissement, voir le [module 03](../03-etats-de-choc/02-codage-pmsi.md#le-rum-de-reanimation)) ; DAS **I21.000** ; **I50.12** IVG à FEVG < 40 % si l'IC est mentionnée par le médecin.
+- **CMA** : R57.0 est de niveau 3, et sa liste d'exclusion ne contient pas I21.
 - Actes CCAM : coronarographie, angioplastie (acte classant) : racine interventionnelle de la CMD 05, **pas** 05M09.
 - Mode de sortie : décès.
 

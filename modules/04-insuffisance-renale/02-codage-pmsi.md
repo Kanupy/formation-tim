@@ -1,6 +1,6 @@
 # 2. Codage PMSI MCO de l'insuffisance rénale
 
-> 📚 Vérifié sur les référentiels **2026** : CIM-10 FR à usage PMSI 2026, **guide méthodologique MCO 2026** (version définitive, BO du 29 avril 2026), **manuel des GHM 2026** (volume 1 : annexe des CMA et listes d'exclusion ; volume 2 : CMD 11 et 28), **CCAM descriptive à usage PMSI 2026** et **CoCoA 2026** (Solimed) pour les notes d'inclusion et d'exclusion et les consignes AGORA. Les encadrés **📌 Règle de l'établissement** reprennent la **fiche de codage interne** là où les textes laissent le choix ; les points encore marqués **⚠️** restent à trancher.
+> 📚 Vérifié sur les référentiels **2026** : CIM-10 FR à usage PMSI 2026, **guide méthodologique MCO 2026** (version définitive, BO du 29 avril 2026), **manuel des GHM 2026** (volume 1 : annexe des CMA et listes d'exclusion ; volume 2 : CMD 11 et 28), **CCAM descriptive à usage PMSI 2026** et **CoCoA 2026** (Solimed) pour les notes d'inclusion et d'exclusion et les consignes AGORA. Les encadrés **📌 Règle de l'établissement** reprennent la **fiche de codage interne** là où les textes laissent le choix ; la partie **2.7 La dialyse** suit les documents **2027**.
 
 ## 2.1 Le groupe N17-N19 et ses exclusions
 
@@ -157,21 +157,48 @@ Rappel : le DP est le problème de santé qui a **motivé l'admission** dans l'u
 
 ## 2.7 La dialyse
 
-### Les codes Z49 et Z99.2
+> 🗓️ **Ce qui change au 1er janvier 2027.** La dialyse **chronique** ne se recueille plus à la séance mais à la **semaine**. Les GHM de séance 28Z01Z à 28Z04Z sont supprimés et remplacés par ceux de la nouvelle **CMD 29**. La dialyse pour **insuffisance rénale aiguë** n'est pas concernée : elle reste dans le RSS d'hospitalisation. Source : [guide MCO 2027 provisoire](https://www.atih.sante.fr/recueillir-les-donnees/guides-et-documentations/guide-methodologique-mco-2027) (chapitre VIII) et [documents de la réforme](https://www.atih.sante.fr/recueillir-les-donnees/guides-et-documentations/documentation-reformes-dialyse-2027). Le manuel des GHM 2027 n'était pas paru le 22 décembre 2026.
+
+### Avant et après la réforme
+
+| | Dialyse terminée **jusqu'au 31 décembre 2026** | Dialyse terminée **à partir du 1er janvier 2027** |
+|---|---|---|
+| Unité de recueil | Un RSS par **séance** | Un RSS par **semaine calendaire**, par patient et par établissement |
+| DP | **Z49.1** Dialyse extracorporelle | **Z49.3** Prise en charge forfaitisée de dialyse |
+| DR | La maladie rénale chronique (**N18.-**) | La maladie rénale chronique (**N18.-**) |
+| Actes | JVJF004 ou JVJF008 | Tous les actes de la semaine, un seul par jour, avec dates et (hors dialyse péritonéale) **horaires** de début et de fin |
+| Entraînement | Z49.1 (hémodialyse), Z49.20, Z49.21 (dialyse péritonéale) en DP | **Z49.3** en DP ; c'est l'**acte** d'entraînement qui oriente le groupage |
+| GHM | 28Z01Z à 28Z04Z | **CMD 29** (voir 2.10) |
+| Dialysé chronique hospitalisé | Actes de dialyse dans le RSS du séjour | **Deux RSS** : le séjour d'un côté, la dialyse de l'autre |
+
+### La séquence hebdomadaire (2027)
+
+- La semaine est **calendaire** : du lundi au dimanche. Un acte appartient à la semaine de sa **date de fin** (une dialyse commencée le dimanche soir et finie le lundi compte pour la semaine qui commence).
+- Un changement d'**unité médicale** pendant la semaine crée un nouveau **RUM** dans le même RSS.
+- Les **diagnostics associés** se codent selon les règles générales. Le guide autorise à reconduire d'une semaine à l'autre ceux qui décrivent la **complexité** du patient, tant que sa situation n'a pas changé et qu'ils sont tracés au dossier.
+- La séquence est **complète** ou **partielle** selon le nombre d'actes : au moins **3** hémodialyses en centre, en UDM ou en autodialyse, au moins **6** jours de dialyse péritonéale. L'hémodialyse à domicile a ses propres seuils (3 la nuit, 5 en journée ou en soirée).
+
+| Situation à signaler en diagnostic associé | Code | Conditions |
+|---|---|---|
+| **Repli** | **Z49.4** | Dialyse chronique **en centre** pendant une **hospitalisation complète d'au moins 2 nuitées** ; 8 semaines consécutives au maximum ; pas pour l'entraînement |
+| **Transition** | **Z49.5** | Changement **programmé** de technique, début de la dialyse, retour après greffe, avec accompagnement renforcé, en centre ou en UDM ; 6 semaines au maximum, non renouvelable |
+| Infirmier nécessaire pour la dialyse à domicile | **Z76.880** | |
+
+> ⚠️ **Z49.4 et Z49.5 ne se cumulent pas** dans une même séquence : la fonction groupage renvoie une erreur.
+
+> 📖 **Patient hospitalisé pour autre chose** : « les actes constitutifs de dialyse chronique sont portés par le RSS de séquence hebdomadaire de dialyse ; les autres actes et diagnostics sont rattachés au résumé auquel ils se rapportent » (guide 2027, chapitre VIII).
+
+> 📖 **Règle T1** : dans le traitement répétitif, le DP est un code Z et l'affection traitée est le **DR**. Le principe ne change pas. À savoir : la version provisoire du guide 2027 cite encore Z49.1 dans les exemples de cette règle, alors que le chapitre VIII et le commentaire de la catégorie Z49 demandent **Z49.3** pour la séquence.
+
+### Les autres codes : Z49.0 et Z99.2
 
 | Situation | Code | Position | Source |
 |---|---|---|---|
-| **Séance d'hémodialyse** (patient en MRC) | **Z49.1** Dialyse extracorporelle | **DP** du RSS-séance ; la maladie rénale en **DR** | Guide méthodologique, séances et règle T1 |
-| Séance d'**entraînement à la dialyse péritonéale** automatisée / continue ambulatoire | **Z49.20** / **Z49.21** | DP | Guide méthodologique |
-| Séjour pour **création d'une fistule artérioveineuse**, pose d'un cathéter de dialyse | **Z49.0** Soins préparatoires en vue d'une dialyse (et **non** Z45.2) | DP | Guide méthodologique (catégorie Z49, règle T2) |
+| Séjour pour **création d'une fistule artérioveineuse**, pose d'un cathéter de dialyse | **Z49.0** Soins préparatoires en vue d'une dialyse (et **non** Z45.2) | DP | Guide méthodologique (catégorie Z49) |
 | Patient **dialysé chronique** hospitalisé pour autre chose | **Z99.2+0** (hémodialyse), **Z99.2+1** (dialyse péritonéale), Z99.2+8 (autre) | DAS, avec **N18.5** | CIM-10 FR |
 | Patient dialysé pour une **IRA** | **Pas de Z99.2** | | Guide méthodologique (catégorie Z99) |
 
 > 📖 **Guide méthodologique, catégorie Z99** : « Z99.2 Dépendance envers une dialyse rénale ne peut pas être employé pour les séjours des patients dialysés pour insuffisance rénale aiguë. » La dépendance suppose un traitement « régulier et durable ».
-
-> 📖 **Règle T1** : dans le traitement répétitif, le DP est un code Z et l'affection traitée est le **DR**. Exemples du guide : « hospitalisations pour hémodialyse d'un insuffisant rénal chronique ; DP : Z49.1 » ; « patient insuffisant rénal chronique en vacances, de passage dans un établissement de santé pour hémodialyse ; DP : Z49.1 ».
-
-> ⚠️ **Réforme de la dialyse au 1er janvier 2027** : CoCoA 2026 annonce trois nouveaux codes, **Z49.3** Prise en charge forfaitisée de dialyse, **Z49.4** Dialyse en situation de repli et **Z49.5** Dialyse en situation de transition, « utilisable[s] à compter du 01/01/2027 pour l'application de la réforme du recueil de l'activité de dialyse ». Ils ne figurent pas dans la CIM-10 FR 2026 : à mettre à jour avec la CIM-10 FR et le guide méthodologique **2027**.
 
 ### Les actes CCAM de dialyse
 
@@ -179,7 +206,8 @@ Rappel : le DP est le problème de santé qui a **motivé l'admission** dans l'u
 |---|---|---|
 | Séance d'hémodialyse pour **MRC** | **JVJF004** | Séance d'épuration extrarénale par hémodialyse pour insuffisance rénale chronique |
 | Séance d'hémodiafiltration pour MRC | **JVJF008** | Séance d'épuration extrarénale par hémodiafiltration, hémofiltration ou biofiltration sans acétate pour insuffisance rénale chronique |
-| Séance de dialyse péritonéale pour MRC | **JVJB001** | Séance d'épuration extrarénale par dialyse péritonéale pour insuffisance rénale chronique |
+| Séance de dialyse péritonéale pour MRC, jusqu'au 31 décembre 2026 | **JVJB001** | Séance d'épuration extrarénale par dialyse péritonéale pour insuffisance rénale chronique |
+| Dialyse péritonéale pour MRC dans la séquence 2027 : automatisée / continue ambulatoire | **JVJB866-01** / **JVJB835-01** | Séance d'épuration extrarénale par dialyse péritonéale automatisée / continue ambulatoire pour insuffisance rénale chronique |
 | Épuration extrarénale **discontinue** pour **IRA** | **JVJF002** | … par hémodialyse, hémodiafiltration ou hémofiltration discontinue pour insuffisance rénale aiguë, **par 24 heures** |
 | Épuration extrarénale **continue** pour IRA (réanimation) | **JVJF005** | … continue pour insuffisance rénale aiguë, **par 24 heures** |
 | Dialyse péritonéale pour IRA | **JVJB002** | … par dialyse péritonéale pour insuffisance rénale aiguë, par 24 heures |
@@ -189,7 +217,7 @@ Rappel : le DP est le problème de santé qui a **motivé l'admission** dans l'u
 | Cathéter de dialyse péritonéale | **HPLB004**, HPLC035, HPLA005 | Pose d'un cathéter intrapéritonéal pour dialyse péritonéale (transcutanée, cœlioscopie, laparotomie) |
 | **Biopsie rénale** échoguidée (une cible) | **JAHJ006** | Biopsie du rein sur une cible, par voie transcutanée avec guidage échographique |
 
-> 💡 **IRA ou MRC : l'acte n'est pas le même.** JVJF002 et JVJF005 sont réservés à l'**IRA** et se codent **une fois par jour civil** (« par 24 heures ») ; JVJF004 et JVJF008 sont des **séances** pour **MRC**. Un patient en IRCT dialysé pendant une hospitalisation reçoit JVJF004, pas JVJF002.
+> 💡 **IRA ou MRC : l'acte n'est pas le même.** JVJF002 et JVJF005 sont réservés à l'**IRA** et se codent **une fois par jour civil** (« par 24 heures ») ; JVJF004 et JVJF008 sont des **séances** pour **MRC**. Un patient en IRCT dialysé pendant une hospitalisation reçoit JVJF004, pas JVJF002 ; depuis 2027, cet acte va dans le RSS de **séquence hebdomadaire**, pas dans celui du séjour.
 
 ## 2.8 La greffe rénale
 
@@ -229,13 +257,16 @@ Source : annexe des CMA du manuel des GHM 2026, volume 1 (concordant avec CoCoA 
 
 ## 2.10 Orientation dans la classification des GHM
 
+Racines du manuel des GHM **2026**, sauf la CMD 29, tirée des documents ATIH de la réforme.
+
 | DP (et acte) | Racine |
 |---|---|
 | Insuffisance rénale (liste D-1103 : I12.0, **N17.-**, **N18.-**, N19, N99.0, T79.5, Z49.0-Z49.2) **sans** dialyse | **11M06** Insuffisance rénale, sans dialyse |
 | Même liste, **avec** un acte de dialyse (liste A-143 : JVJF002, JVJF004, JVJF005, JVJB001…) | **11K02** Insuffisance rénale, avec dialyse (dont GHM **J** ambulatoire) |
 | Z49.0 avec création de fistule artérioveineuse | **11C09** Créations et réfections de fistules artérioveineuses pour affections de la CMD 11 |
-| **Séance** d'hémodialyse : DP Z49.1 | **28Z04Z** Hémodialyse, en séances |
-| Séance d'entraînement à l'hémodialyse / à la DPA / à la DPCA | **28Z03Z** / **28Z01Z** / **28Z02Z** |
+| **Séquence hebdomadaire** de dialyse chronique (2027, DP Z49.3) : hémodialyse / DPA / DPCA | **29Z40Z** / **29Z41Z** / **29Z42Z** |
+| Séquence hebdomadaire d'**entraînement** (2027, DP Z49.3) : hémodialyse / DPA / DPCA | **29Z37Z** / **29Z38Z** / **29Z39Z** |
+| Jusqu'au 31 décembre 2026, en séances : hémodialyse / entraînement à l'hémodialyse, à la DPA, à la DPCA | **28Z04Z** / **28Z03Z**, **28Z01Z**, **28Z02Z** |
 | R39.2, Z99.2 (liste D-1109) | **11M19** Autres symptômes et recours aux soins de la CMD 11 |
 | Z94.0 | **11M17** Surveillances de greffes de rein |
 
@@ -260,7 +291,8 @@ Source : annexe des CMA du manuel des GHM 2026, volume 1 (concordant avec CoCoA 
 | **Z99.2** chez un patient dialysé pour IRA | Interdit : Z99.2 est réservé à la dialyse chronique |
 | Création de fistule : DP Z45.2 | **Z49.0** (guide méthodologique) |
 | Bilan d'une MRC connue, sans affection nouvelle : DP N18.- | DP **Z09.8**, DR **N18.-** (règle de l'établissement) ; bilan prégreffe : **Z04.802** |
-| Séance d'hémodialyse : DP N18.5 | DP **Z49.1**, DR **N18.5** |
+| Dialyse chronique : DP N18.5, ou DP Z49.1 après le 1er janvier 2027 | DP **Z49.3**, DR **N18.5**, un RSS par semaine |
+| Dialysé chronique hospitalisé (2027) : actes JVJF004 laissés dans le RSS du séjour | Les porter dans le **RSS de séquence**, avec **Z49.4** si le séjour dure au moins 2 nuits et que la dialyse est faite en centre |
 | Patient en IRCT dialysé pendant un séjour : acte JVJF002 | **JVJF004** (séance pour MRC) ; JVJF002 et JVJF005 sont réservés à l'IRA |
 | JVJF005 codé une fois pour 4 jours d'hémofiltration | **Un acte par jour civil** |
 

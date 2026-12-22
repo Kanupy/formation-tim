@@ -4,6 +4,9 @@ site_url: https://kanupy.github.io/formation-tim/
 repo_url: https://github.com/Kanupy/formation-tim
 repo_name: Kanupy/formation-tim
 edit_uri: ""
+copyright: >-
+  Support pédagogique : les référentiels de l'ATIH font foi. Les encadrés 📌 « Règle de l'établissement »
+  ne sont pas des règles nationales.
 docs_dir: build-docs
 site_dir: site
 
@@ -45,6 +48,7 @@ extra_css:
 
 extra_javascript:
   - javascripts/codes.js
+  - javascripts/schemas.js
 
 markdown_extensions:
   - admonition
@@ -57,7 +61,7 @@ markdown_extensions:
   - pymdownx.superfences:
       custom_fences:
         - name: mermaid
-          class: mermaid
+          class: tim-schema  # rendu par site-src/schemas.js, pas par le thème
           format: !!python/name:pymdownx.superfences.fence_code_format
 
 plugins:

@@ -45,3 +45,5 @@ Les schémas du dossier `images/` sont des dessins originaux réalisés pour ce 
 | SOFA | *Sequential Organ Failure Assessment*, score de défaillances d'organes |
 | USC | Unité de surveillance continue |
 | VVC | Voie veineuse centrale |
+
+➡️ Suite : [Fiche mémo](06-fiche-memo.md)

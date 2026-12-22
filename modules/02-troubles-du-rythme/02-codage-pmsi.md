@@ -1,6 +1,6 @@
 # 2. Codage PMSI MCO des troubles du rythme et de la conduction
 
-> 📚 Vérifié sur les référentiels **2026** : CIM-10 FR à usage PMSI 2026, **guide méthodologique MCO 2026** (version définitive, BO du 29 avril 2026), **manuel des GHM 2026** (volume 1 : annexe des CMA et listes d'exclusion ; volume 2 : CMD 05) et **CoCoA 2026** (Solimed) pour les notes d'inclusion et d'exclusion et les consignes AGORA. Les points marqués **⚠️ À vérifier** ne sont tranchés par aucun de ces documents.
+> 📚 Vérifié sur les référentiels **2026** : CIM-10 FR à usage PMSI 2026, **guide méthodologique MCO 2026** (version définitive, BO du 29 avril 2026), **manuel des GHM 2026** (volume 1 : annexe des CMA et listes d'exclusion ; volume 2 : CMD 05) et **CoCoA 2026** (Solimed) pour les notes d'inclusion et d'exclusion et les consignes AGORA.
 
 ## 2.1 Où se trouvent les troubles du rythme dans la CIM-10
 

@@ -111,11 +111,15 @@ Homme de 66 ans en **hémodialyse chronique** pour IRC terminale d'origine diab�
 <details>
 <summary>Corrigé</summary>
 
-- Pour **chaque séance** : **DP Z49.1** dialyse extracorporelle ; **DR N18.5** maladie rénale chronique stade 5 ; DAS **E11.20†** + **N08.3*** si ces informations sont jugées utiles et documentées.
-- **Acte : JVJF004** séance d'épuration extrarénale par hémodialyse pour insuffisance rénale chronique (ou **JVJF008** si hémodiafiltration).
-- **GHM : 28Z04Z** Hémodialyse, en séances.
-- 📖 C'est l'exemple même du guide méthodologique (règle T1) : « patient insuffisant rénal chronique en vacances, de passage dans un établissement de santé pour hémodialyse ; DP : Z49.1 ».
-- ⚠️ À partir du **1er janvier 2027**, la réforme du recueil de l'activité de dialyse introduit de nouveaux codes (Z49.3, Z49.4, Z49.5 selon CoCoA) : à revoir avec les référentiels 2027.
+Pour des dialyses faites **à partir du 1er janvier 2027** :
+
+- **Un RSS par semaine calendaire**, donc deux RSS pour deux semaines, et non six séances.
+- Dans chacun : **DP Z49.3** prise en charge forfaitisée de dialyse ; **DR N18.5** maladie rénale chronique, stade 5 ; DAS **E11.20†** + **N08.3*** s'ils sont documentés.
+- **Actes : JVJF004** × 3 par semaine (ou **JVJF008** si hémodiafiltration), chacun avec ses dates et horaires de début et de fin.
+- **GHM : 29Z40Z**. Trois actes dans la semaine : la séquence est **complète**.
+- Pas de **Z49.4** (le patient n'est pas hospitalisé) ni de **Z49.5** (il ne change pas de technique).
+- Discussion : s'il repart après deux dialyses, l'établissement produit une séquence **partielle** ; son centre habituel produit la sienne pour la même semaine.
+- 📖 Jusqu'au **31 décembre 2026** : un RSS par séance, DP **Z49.1**, DR **N18.5**, GHM **28Z04Z**.
 
 </details>
 
@@ -123,15 +127,26 @@ Homme de 66 ans en **hémodialyse chronique** pour IRC terminale d'origine diab�
 
 ## Cas 8 : dialysé essoufflé
 
-Femme de 71 ans en **hémodialyse chronique** (fistule humérale) pour IRCT sur néphroangiosclérose. Elle a manqué sa séance du vendredi. Admise le dimanche aux urgences puis en néphrologie : orthopnée, crépitants, prise de poids de 4 kg, kaliémie 6,7 mmol/L. Échographie cardiaque : FEVG normale. Hémodialyse en urgence le dimanche, puis lundi et mercredi. Conclusion : « **OAP de surcharge** par séance manquée, hyperkaliémie ». Sortie le jeudi.
+Femme de 71 ans en **hémodialyse chronique** (fistule humérale) pour IRCT sur néphroangiosclérose. Elle a manqué sa séance du vendredi. Admise le dimanche aux urgences puis en néphrologie : orthopnée, crépitants, prise de poids de 4 kg, kaliémie 6,7 mmol/L. Échographie cardiaque : FEVG normale. Hémodialyse **dans le centre de l'hôpital** en urgence le dimanche, puis lundi et mercredi. Conclusion : « **OAP de surcharge** par séance manquée, hyperkaliémie ». Sortie le jeudi.
 
 <details>
 <summary>Corrigé</summary>
 
+Pour un séjour de **2027**, il y a deux recueils : le séjour et la dialyse.
+
+**RSS du séjour**
+
 - **DP : J81** œdème pulmonaire : le guide méthodologique classe en J81 « l'œdème pulmonaire de surcharge observé au cours de l'insuffisance rénale » (et non I50.1, réservé à l'origine cardiaque ; la FEVG est d'ailleurs normale).
 - **DAS : E87.50** hyperkaliémie supérieure à 6,5 mmol/L ; **I12.0** + **N18.5** ; **Z99.2+0** dépendance envers une hémodialyse ; **Z91.1** antécédent personnel de non-observance d'un traitement si le médecin le retient comme ayant pesé sur la prise en charge.
-- **Actes : JVJF004** × 3 (séances pour insuffisance rénale chronique, **pas JVJF002**, réservé à l'IRA).
-- Discussion : le DP J81 n'appartient pas à la liste D-1103, le séjour ne va donc pas en 11K02 malgré les dialyses ; il est orienté par J81 dans la CMD 04.
+- **Pas d'acte de dialyse ici** : les JVJF004 vont dans le RSS de dialyse.
+- Racine : le séjour est orienté par J81 dans la CMD 04.
+
+**RSS de dialyse**
+
+- **Deux séquences**, car la semaine calendaire change dans la nuit du dimanche au lundi : une pour la semaine du dimanche, une pour celle du lundi et du mercredi. Chacune regroupe **toutes** les dialyses faites dans l'établissement cette semaine-là, y compris celles d'avant ou d'après l'hospitalisation.
+- **DP Z49.3**, **DR N18.5**, et **Z49.4** dialyse en situation de repli : hospitalisation complète de 4 nuits, dialyse en centre.
+- **Actes : JVJF004**, un par dialyse (**pas JVJF002**, réservé à l'IRA).
+- 📖 Jusqu'au **31 décembre 2026** : un seul RSS, avec **JVJF004** × 3 dans le séjour ; le DP J81 n'appartenant pas à la liste D-1103, il ne va pas en 11K02 malgré les dialyses.
 
 </details>
 
@@ -149,6 +164,7 @@ Femme de 71 ans en **hémodialyse chronique** (fistule humérale) pour IRCT sur 
 8. DP d'un séjour pour création de fistule artérioveineuse ?
 9. Greffé rénal hospitalisé pour rejet aigu : quel code ?
 10. DP R39.2 : dans quelle racine ?
+11. En 2027, trois hémodialyses chroniques dans la même semaine : combien de RSS, et quel DP ?
 
 <details>
 <summary>Réponses</summary>
@@ -163,6 +179,7 @@ Femme de 71 ans en **hémodialyse chronique** (fistule humérale) pour IRCT sur 
 8. **Z49.0** (et non Z45.2).
 9. **T86.1** Échec et rejet d'une greffe de rein.
 10. **11M19** Autres symptômes et recours aux soins de la CMD 11.
+11. **Un seul** RSS de séquence hebdomadaire, DP **Z49.3**, DR **N18.-**.
 
 </details>
 

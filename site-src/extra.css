@@ -179,3 +179,55 @@
 .tim-cartes--avenir .tim-carte { padding: .7rem .85rem .8rem; }
 .tim-cartes--avenir .tim-carte__titre { font-size: .82rem; }
 .tim-cartes--avenir .tim-carte__resume { font-size: .7rem; }
+
+/* Arbres et schémas (site-src/schemas.js) */
+.md-typeset .tim-schema-bloc { margin: 1.2em 0; }
+.md-typeset .tim-schema-cadre {
+  overflow-x: auto; padding: 1rem; background: #fff; border: 1px solid var(--tim-puce-fond); border-radius: 4px;
+  text-align: center;
+}
+[data-md-color-scheme="slate"] .md-typeset .tim-schema-cadre { background: #14303A; }
+.tim-schema-cadre svg { display: inline-block; vertical-align: top; }
+.est-rendu .tim-schema-cadre { cursor: zoom-in; }
+.deborde .tim-schema-cadre { text-align: left; }
+.tim-schema-cadre:focus-visible, .tim-zoom__zone:focus-visible { outline: 3px solid var(--tim-orange); outline-offset: -3px; }
+.md-typeset .tim-schema-bloc button, .tim-zoom__barre button {
+  font: inherit; font-size: .72rem; font-weight: 700; cursor: pointer; color: var(--tim-puce-texte);
+  background: var(--tim-puce-fond); border-radius: 4px; padding: .45em .9em;
+}
+.md-typeset .tim-schema-bloc button { margin-top: .4rem; }
+.deborde button::after { content: " (ou faire défiler)"; font-weight: 400; }
+.tim-schema-bloc button:focus-visible, .tim-zoom__barre button:focus-visible { outline: 3px solid var(--tim-orange); outline-offset: 2px; }
+.tim-zoom { width: 96vw; height: 94vh; max-width: none; max-height: none; padding: 0; border: 0; border-radius: 6px; background: #fff; color: var(--tim-encre); }
+[data-md-color-scheme="slate"] .tim-zoom { background: #14303A; }
+.tim-zoom[open] { display: flex; flex-direction: column; }
+.tim-zoom::backdrop { background: rgba(7, 52, 61, .7); }
+.tim-zoom__barre { display: flex; gap: .5rem; justify-content: flex-end; padding: .5rem .7rem; border-bottom: 1px solid var(--tim-puce-fond); }
+.tim-zoom__barre button { min-width: 2.4rem; min-height: 1.9rem; }
+.tim-zoom__zone { flex: 1; overflow: auto; padding: 1rem; }
+.tim-zoom__zone svg { display: block; margin: 0 auto; }
+
+/* Fiche mémo : une page A4 à l'impression */
+.md-typeset .tim-imprimer { cursor: pointer; margin-bottom: .6rem; }
+.tim-memo > h2:first-of-type + ol { padding: .8rem 1rem .8rem .4rem; border-left: 4px solid var(--tim-orange); background: var(--tim-puce-fond); border-radius: 0 4px 4px 0; }
+@media print {
+  .md-typeset .tim-schema-bloc button, .md-typeset .tim-imprimer, .md-top { display: none !important; }
+  .md-typeset .tim-schema-cadre { overflow: visible; border: 0; padding: 0; break-inside: avoid; }
+  .tim-schema-cadre svg { width: auto !important; max-width: 100% !important; max-height: 24cm; }
+  body:has(.tim-memo) .md-header, body:has(.tim-memo) .md-footer, body:has(.tim-memo) .md-sidebar, body:has(.tim-memo) .headerlink { display: none !important; }
+  body:has(.tim-memo) .md-main__inner, body:has(.tim-memo) .md-content__inner { margin: 0; padding: 0; }
+  body:has(.tim-memo) .md-content__inner::before { display: none; }
+  body:has(.tim-memo) .md-typeset { font-size: 11pt; line-height: 1.4; }
+  body:has(.tim-memo) .md-typeset h1 { font-size: 18pt; margin: 0 0 6pt; }
+  body:has(.tim-memo) .md-typeset .tim-memo h2 { font-size: 13pt; margin: 10pt 0 4pt; }
+  .md-typeset .tim-memo :is(p, ul, ol, blockquote) { margin-block: 3pt; max-width: none; }
+  .md-typeset .tim-memo li { margin-bottom: 2.5pt; }
+  .md-typeset .tim-memo table:not([class]) { font-size: 10pt; width: 100%; display: table; }
+  .md-typeset .tim-memo .md-typeset__scrollwrap, .md-typeset .tim-memo .md-typeset__table { margin: 0; padding: 0; display: block; }
+  .md-typeset .tim-memo table:not([class]) :is(th, td) { padding: 3pt 6pt; }
+  body:has(.tim-memo) .tim-maj--page { margin: 4pt 0 0; padding-top: 2pt; font-size: 7.5pt; }
+}
+@page { size: A4; margin: 12mm; }
+
+/* Accueil : avertissement sur les règles de l'établissement */
+.md-typeset .tim-avis { border-left: 4px solid var(--tim-orange); background: var(--tim-puce-fond); padding: .7em 1em; border-radius: 0 4px 4px 0; }

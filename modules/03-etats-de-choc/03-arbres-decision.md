@@ -4,32 +4,43 @@ Ces arbres résument le raisonnement du [chapitre codage](02-codage-pmsi.md). Il
 
 ## 3.1 Choisir le code d'un état de choc
 
+### Étape 1 : le contexte
+
 ```mermaid
 flowchart TD
     START(["Le médecin conclut<br/>à un état de choc"]) --> C{"Dans quel contexte ?"}
-    C -- "Allergie" --> AL{"Cause ?"}
-    AL -- "Médicament correctement<br/>administré, produit de contraste" --> T886["T88.6<br/>+ code Y du produit"]
-    AL -- "Aliment" --> T780["T78.0"]
-    AL -- "Sérum" --> T805["T80.5"]
-    AL -- "Piqûre d'hyménoptère,<br/>autre ou inconnue" --> T782["T78.2<br/>(+ T63.4 + X23.- si piqûre)"]
+    C -- "Allergie" --> AL["Voir « Choc<br/>anaphylactique »"]
+    C -- "Travail,<br/>accouchement" --> O751["O75.1"]
     C -- "Anesthésie" --> T882["T88.2 + Y48.-"]
-    C -- "Pendant ou après<br/>une intervention" --> PO{"Mécanisme écrit ?"}
-    PO -- "Oui" --> M
-    PO -- "Non précisé" --> T811["T81.1"]
-    C -- "Travail, accouchement" --> O751["O75.1"]
-    C -- "Infection" --> SEP{"Toxine ?"}
-    SEP -- "Syndrome du choc toxique" --> A483["A48.3"]
-    SEP -- "Sepsis" --> R572["R57.2 + code du sepsis<br/>(module sepsis)"]
-    C -- "Traumatisme" --> TR{"Mécanisme écrit ?"}
-    TR -- "Oui" --> M
-    TR -- "Non précisé" --> T794["T79.4"]
-    C -- "Aucun de ces contextes" --> M{"Mécanisme ?"}
+    C -- "Infection" --> SEP{"Laquelle ?"}
+    SEP -- "Syndrome du<br/>choc toxique" --> A483["A48.3"]
+    SEP -- "Sepsis" --> R572["R57.2 + code du sepsis"]
+    C -- "Traumatisme,<br/>intervention,<br/>autre" --> M["Voir l'étape 2 :<br/>le mécanisme"]
+```
+
+### Choc anaphylactique : la cause
+
+```mermaid
+flowchart TD
+    AL(["Choc anaphylactique"]) --> Q{"Cause ?"}
+    Q -- "Médicament correctement<br/>administré, produit de contraste" --> T886["T88.6<br/>+ code Y du produit"]
+    Q -- "Aliment" --> T780["T78.0"]
+    Q -- "Sérum" --> T805["T80.5"]
+    Q -- "Piqûre d'hyménoptère,<br/>autre ou inconnue" --> T782["T78.2<br/>(+ T63.4 + X23.- si piqûre)"]
+```
+
+### Étape 2 : le mécanisme
+
+```mermaid
+flowchart TD
+    M(["Le mécanisme est-il écrit,<br/>ou précisé par le médecin interrogé ?"])
     M -- "Cardiogénique" --> R570["R57.0"]
     M -- "Hypovolémique,<br/>hémorragique" --> R571["R57.1"]
     M -- "Obstructif, neurogénique,<br/>endotoxique" --> R578["R57.8<br/>(règle de l'établissement)"]
-    M -- "Non précisé" --> Q{"Le médecin peut-il<br/>préciser ?"}
-    Q -- "Oui" --> M
-    Q -- "Non" --> R579["R57.9"]
+    M -- "Non précisé" --> N{"Contexte ?"}
+    N -- "Traumatisme" --> T794["T79.4"]
+    N -- "Pendant ou après<br/>une intervention" --> T811["T81.1"]
+    N -- "Autre" --> R579["R57.9"]
 ```
 
 > Le choc anaphylactique (T78.-, T80.5, T88.6) contient déjà le choc : **pas de R57 en plus**.

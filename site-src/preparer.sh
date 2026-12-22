@@ -8,7 +8,26 @@ cp README.md build-docs/index.md
 cp -r assets build-docs/assets
 cp -r modules build-docs/modules
 cp site-src/extra.css build-docs/stylesheets/extra.css
-mkdir -p build-docs/javascripts && cp site-src/codes.js build-docs/javascripts/codes.js
+mkdir -p build-docs/javascripts && cp site-src/codes.js site-src/schemas.js build-docs/javascripts/
+# Mermaid est servi par le site, dans une version fixée et contrôlée : les réseaux qui bloquent
+# les serveurs extérieurs affichent quand même les arbres.
+python3 - <<'PY'
+import base64, hashlib, io, pathlib, sys, tarfile, urllib.request
+VERSION = "11.17.2"
+SHA512 = "V6K3C8EBdEsPFZXSKMJe6ppQOENxuHARr9GvHX4hh47lAbhMRD9qf4oEK7LoaRQxULMa80/qt5gHO73aCleBBg=="
+cache = pathlib.Path(".cache") / f"mermaid-{VERSION}.tgz"
+if not cache.is_file():
+    cache.parent.mkdir(exist_ok=True)
+    url = f"https://registry.npmjs.org/mermaid/-/mermaid-{VERSION}.tgz"
+    cache.write_bytes(urllib.request.urlopen(url, timeout=60).read())
+octets = cache.read_bytes()
+if base64.b64encode(hashlib.sha512(octets).digest()).decode() != SHA512:
+    cache.unlink()
+    sys.exit("mermaid : empreinte inattendue, archive refusée")
+with tarfile.open(fileobj=io.BytesIO(octets)) as t:
+    for source, cible in (("dist/mermaid.min.js", "mermaid.min.js"), ("LICENSE", "mermaid.LICENSE.txt")):
+        pathlib.Path("build-docs/javascripts", cible).write_bytes(t.extractfile("package/" + source).read())
+PY
 # Accueil : le bandeau (site-src/overrides/home.html) remplace le logo et le titre du README.
 python3 - <<'PY'
 import re
@@ -16,11 +35,29 @@ p = "build-docs/index.md"
 s = open(p, encoding="utf-8").read()
 s = re.sub(r'^<p align="center">.*?</p>\s*', "", s, flags=re.S)
 s = re.sub(r'^# .*\n', "# Présentation\n", s, count=1, flags=re.M)
-s = s.replace("(Mermaid, affichés directement par GitHub)", "(Mermaid)")
+s = s.replace(" (Mermaid, affichés directement par GitHub)", "").replace(" (SVG originaux)", "")
+s = s.split("<!-- depot -->")[0]  # la suite ne concerne que le dépôt, pas les TIM
+s = re.sub(r"^> (📌 .*)$", r'<p class="tim-avis" markdown="1">\1</p>', s, count=1, flags=re.M)
 open(p, "w", encoding="utf-8").write("---\ntemplate: home.html\ntitle: Accueil\n---\n\n" + s)
 PY
 # Accueil et menu générés depuis modules/catalogue.yml (cartes des modules, mkdocs-site.yml).
 python3 site-src/catalogue.py
+# Mise en page propre au site : arbres sur toute la largeur avec un sommaire en tête, fiches mémo imprimables.
+python3 - <<'PY'
+import pathlib, re
+from markdown.extensions.toc import slugify
+for p in pathlib.Path("build-docs/modules").glob("[0-9]*/*.md"):
+    s = p.read_text(encoding="utf-8")
+    if p.name.endswith("arbres-decision.md"):
+        titres = re.findall(r"^## (.+)$", s, flags=re.M)
+        sommaire = "".join(f"- [{t}](#{slugify(t, '-')})\n" for t in titres)
+        s = s.replace("\n## ", "\n" + sommaire + "\n## ", 1)
+        s = "---\nhide:\n  - toc\n---\n\n" + s
+    elif p.name.endswith("fiche-memo.md"):
+        titre, corps = s.split("\n", 1)
+        s = f'---\nhide:\n  - toc\n---\n\n{titre}\n\n<div class="tim-memo" markdown="1">\n{corps}\n</div>\n'
+    p.write_text(s, encoding="utf-8")
+PY
 # Date de dernière mise à jour, tirée de l'historique git (automatique pour tout module) :
 # - sous le titre du README de chaque module : dernier commit touchant le dossier du module ;
 # - en bas de chaque page : dernier commit touchant le fichier source.
@@ -49,7 +86,6 @@ for module in sorted(pathlib.Path("modules").iterdir()):
 PY
 # Le modèle de module n'est pas publié sur le site.
 rm -rf build-docs/modules/_modele
-sed -i 's#\[`modules/_modele/`\](modules/_modele/)#[`modules/_modele/`](https://github.com/Kanupy/formation-tim/tree/main/modules/_modele)#' build-docs/index.md
 # Liens vers des dossiers : pointer vers leur README pour MkDocs.
 sed -i -E 's#\]\((modules/[^)/]+)/\)#](\1/README.md)#g' build-docs/index.md
 # Corrigés repliés : laisser MkDocs interpréter le Markdown à l'intérieur.

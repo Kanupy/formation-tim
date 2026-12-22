@@ -43,3 +43,5 @@ Les schémas anatomiques du dossier `images/` sont des dessins originaux réalis
 | OMI | Œdèmes des membres inférieurs |
 | SRAA | Système rénine-angiotensine-aldostérone |
 | VNI | Ventilation non invasive |
+
+➡️ Suite : [Fiche mémo](06-fiche-memo.md)

@@ -1,31 +1,42 @@
 # 3. Arbres de décision
 
-Ces arbres résument le raisonnement du [chapitre codage](02-codage-pmsi.md). Ils sont à utiliser **dossier en main**. Les branches « règle de l'établissement » suivent la fiche de codage interne ; celles marquées ⚠️ restent à trancher.
+Ces arbres résument le raisonnement du [chapitre codage](02-codage-pmsi.md). Ils sont à utiliser **dossier en main**. Les branches « règle de l'établissement » suivent la fiche de codage interne.
 
 ## 3.1 Choisir le code d'une insuffisance rénale
+
+### Étape 1 : le contexte
 
 ```mermaid
 flowchart TD
     START(["Le médecin conclut à une<br/>insuffisance rénale"]) --> CTX{"Contexte particulier ?"}
-    CTX -- "Après l'accouchement" --> O904["O90.4"]
-    CTX -- "Cirrhose<br/>(syndrome hépatorénal)" --> K767["K76.7"]
-    CTX -- "Syndrome hémolytique<br/>et urémique" --> D593["D59.3"]
-    CTX -- "Médicament,<br/>produit de contraste" --> N14["N14.1 / N14.2 + code Y<br/>+ N17.- (type d'IRA)"]
-    CTX -- "Après un acte, inhabituelle<br/>(jugée par le clinicien)" --> N990["Code précis (R39.2, N17.-)<br/>+ N99.0"]
-    CTX -- "Aucun" --> AC{"Aiguë ou chronique ?"}
-    AC -- "Aiguë" --> IRA
+    CTX -- "Oui" --> P["Voir le tableau<br/>ci-dessous"]
+    CTX -- "Non" --> AC{"Aiguë ou chronique ?"}
+    AC -- "Aiguë" --> IRA["Voir l'étape 2"]
     AC -- "Chronique" --> MRC["N18.- selon le stade<br/>(voir 3.2)"]
-    AC -- "Aiguë sur chronique" --> BOTH["IRA (ci-dessous)<br/>+ N18.- du stade de base"]
-    BOTH --> IRA
-    AC -- "Non précisé" --> ASK{"Le médecin peut-il<br/>préciser ?"}
-    ASK -- "Oui" --> AC
-    ASK -- "Non" --> N19["N19"]
-    IRA{"Mécanisme de l'IRA ?"} -- "Fonctionnelle,<br/>prérénale" --> R392["R39.2<br/>(guide méthodologique)"]
-    IRA -- "Nécrose tubulaire" --> N170["N17.0"]
-    IRA -- "Nécrose corticale<br/>ou médullaire" --> N171["N17.1 / N17.2"]
-    IRA -- "Autre atteinte<br/>organique précisée" --> N178["N17.8"]
-    IRA -- "Obstructive" --> OBS["Étiologie de l'obstacle (DP)<br/>+ N13.- + N17.- selon l'atteinte"]
-    IRA -- "Incertain" --> N179["N17.9"]
+    AC -- "Aiguë sur chronique" --> BOTH["Code de l'étape 2<br/>+ N18.- du stade de base"]
+    AC -- "Non précisé, même après<br/>question au médecin" --> N19["N19"]
+```
+
+| Contexte particulier | Code |
+|---|---|
+| Après l'accouchement | **O90.4** |
+| Cirrhose (syndrome hépatorénal) | **K76.7** |
+| Syndrome hémolytique et urémique | **D59.3** |
+| Médicament, produit de contraste | **N14.1** ou **N14.2** + code Y **+ N17.-** (type d'IRA) |
+| Après un acte, inhabituelle (jugée par le clinicien) | Code précis (**R39.2**, **N17.-**) **+ N99.0** |
+
+### Étape 2 : le mécanisme de l'insuffisance rénale aiguë
+
+```mermaid
+flowchart TD
+    IRA(["Insuffisance rénale aiguë"]) --> Q{"Mécanisme ?"}
+    Q -- "Fonctionnelle,<br/>prérénale" --> R392["R39.2"]
+    Q -- "Obstructive" --> OBS["Étiologie de l'obstacle (DP)<br/>+ N13.- + N17.-"]
+    Q -- "Incertain" --> N179["N17.9"]
+    Q -- "Organique" --> O{"Atteinte ?"}
+    O -- "Nécrose tubulaire" --> N170["N17.0"]
+    O -- "Nécrose corticale<br/>ou médullaire" --> N171["N17.1 / N17.2"]
+    O -- "Autre, précisée" --> N178["N17.8"]
 ```
 
 > Une IRA « corrigée en 48 heures par la réhydratation » sans mécanisme écrit : **demander au médecin** avant de choisir N17.9.
@@ -57,21 +68,34 @@ flowchart TD
 
 ## 3.3 Déterminer le DP
 
+### Étape 1 : la dialyse ou sa préparation
+
 ```mermaid
 flowchart TD
-    S(["Séjour avec insuffisance rénale"]) --> SE{"Séance de dialyse ?"}
-    SE -- "Hémodialyse" --> Z491["DP Z49.1, DR N18.5<br/>(28Z04Z)"]
-    SE -- "Entraînement à la<br/>dialyse péritonéale" --> Z4920["DP Z49.20 / Z49.21"]
+    S(["Prise en charge avec<br/>insuffisance rénale"]) --> SE{"Dialyse chronique ?"}
+    SE -- "Oui (depuis le<br/>1er janvier 2027)" --> Z493["RSS de séquence hebdomadaire :<br/>DP Z49.3, DR N18.-<br/>(CMD 29)"]
+    Z493 --> H{"Patient hospitalisé<br/>en même temps ?"}
+    H -- "Oui, au moins 2 nuits,<br/>dialyse en centre" --> RE["Ajouter Z49.4<br/>+ un RSS pour le séjour<br/>(voir l'étape 2)"]
+    H -- "Non" --> FIN["Un seul RSS<br/>pour la semaine"]
     SE -- "Non" --> FAV{"Création de fistule,<br/>pose de cathéter de dialyse ?"}
     FAV -- "Oui" --> Z490["DP Z49.0<br/>(et non Z45.2)"]
-    FAV -- "Non" --> MOT{"L'insuffisance rénale est-elle<br/>le motif d'admission ?"}
+    FAV -- "Non" --> E2["Voir l'étape 2"]
+```
+
+### Étape 2 : le séjour
+
+```mermaid
+flowchart LR
+    MOT{"L'insuffisance rénale est-elle<br/>le motif d'admission ?"}
     MOT -- "Non : elle survient<br/>pendant le séjour" --> DAS["DP = le motif d'admission<br/>DAS = N17.- ou R39.2"]
-    MOT -- "Oui" --> TYP{"Quel tableau ?"}
-    TYP -- "IRA organique" --> DPN17["DP N17.-"]
-    TYP -- "IRA fonctionnelle<br/>sur déshydratation" --> DPE86["DP E86, DAS R39.2<br/>(AGORA n° 168587)"]
-    TYP -- "IRA sur MRC" --> DPIRC["DP N17.-, DAS N18.-<br/>(règle de l'établissement)"]
-    TYP -- "Complication d'une MRC<br/>(hyperkaliémie, OAP)" --> DPCOMP["DP = la complication<br/>(règle D7), DAS N18.-"]
-    TYP -- "Bilan d'une MRC<br/>connue et traitée" --> DPMRC["Bilan sans affection nouvelle :<br/>DP Z09.8, DR N18.-<br/>Bilan prégreffe : DP Z04.802"]
+    MOT -- "Oui, aiguë" --> TYP{"Quel tableau ?"}
+    TYP -- "Organique" --> DPN17["DP N17.-"]
+    TYP -- "Fonctionnelle sur<br/>déshydratation" --> DPE86["DP E86, DAS R39.2<br/>(AGORA n° 168587)"]
+    TYP -- "Sur MRC" --> DPIRC["DP N17.-, DAS N18.-<br/>(règle de l'établissement)"]
+    MOT -- "Oui, chronique" --> CH{"Pourquoi ce séjour ?"}
+    CH -- "Complication<br/>(hyperkaliémie, OAP)" --> DPCOMP["DP = la complication<br/>(règle D7), DAS N18.-"]
+    CH -- "Bilan sans<br/>affection nouvelle" --> DPMRC["DP Z09.8, DR N18.-"]
+    CH -- "Bilan prégreffe" --> PG["DP Z04.802"]
 ```
 
 ## 3.4 L'insuffisance rénale en DAS compte-t-elle comme CMA ?
@@ -80,7 +104,7 @@ flowchart TD
 flowchart TD
     Z(["Code rénal en DAS"]) --> Q1{"Quel code ?"}
     Q1 -- "N18.-, N19, I12.0,<br/>R39.2, Z99.2" --> N["Non CMA"]
-    Q1 -- "N17.0, N17.1, N17.2" --> L1{"DP = néphropathie N00-N17,<br/>N19, N99.0, E87.5, K76.7,<br/>T86.1 ou séance Z49 ?"}
+    Q1 -- "N17.0, N17.1, N17.2" --> L1{"DP = néphropathie N00-N17,<br/>N19, N99.0, E87.5, K76.7,<br/>T86.1 ou dialyse Z49 ?"}
     Q1 -- "N17.8, N17.9" --> L2{"Même question<br/>(et N19-N23)"}
     L1 -- "Oui" --> X["Pas de CMA"]
     L1 -- "Non (ex. DP N18.-,<br/>E86, I50.-)" --> C4["CMA de niveau 4"]

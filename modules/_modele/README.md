@@ -18,3 +18,4 @@
 3. [Arbres de décision](03-arbres-decision.md)
 4. [Cas pratiques](04-cas-pratiques.md)
 5. [Références et glossaire](05-references.md)
+6. [Fiche mémo](06-fiche-memo.md) : une page à imprimer

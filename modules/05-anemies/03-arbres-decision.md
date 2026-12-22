@@ -4,33 +4,46 @@ Ces arbres résument le raisonnement du [chapitre codage](02-codage-pmsi.md). Il
 
 ## 3.1 Choisir le code d'une anémie
 
+### Étape 1 : le contexte et la cause
+
 ```mermaid
-flowchart LR
-    START(["Le médecin écrit<br/>« anémie »"]) --> G{"Contexte<br/>particulier ?"}
-    G -- "Grossesse, accouchement,<br/>suites de couches" --> O99["O99.0<br/>+ code D50-D64"]
+flowchart TD
+    START(["Le médecin écrit « anémie »"]) --> G{"Contexte particulier ?"}
+    G -- "Grossesse, accouchement,<br/>suites de couches" --> O99["O99.0 + code D50-D64"]
     G -- "Nouveau-né" --> P61["P61.-"]
     G -- "Myélodysplasie,<br/>anémie réfractaire" --> D46["D46.-"]
-    G -- "Non" --> C{"Cause écrite ?"}
-    C -- "Non" --> Q{"Le médecin<br/>peut-il préciser ?"}
-    Q -- "Oui" --> C
-    Q -- "Non" --> D649["D64.9<br/>(non CMA)"]
-    C -- "Carence" --> CAR{"En quoi ?"}
-    CAR -- "Fer, saignement chronique" --> D500["D50.0"]
-    CAR -- "Fer, autre ou non précisé" --> D509["D50.8 / D50.9"]
-    CAR -- "Vitamine B12" --> D51["D51.-<br/>(Biermer : D51.0)"]
-    CAR -- "Folates" --> D52["D52.-"]
-    C -- "Hémorragie aiguë" --> H{"Après une<br/>intervention ?"}
-    H -- "Non" --> D62["D62"]
-    H -- "Oui" --> A32["Voir l'arbre 3.2"]
+    G -- "Non" --> C{"Cause écrite, ou précisée<br/>par le médecin interrogé ?"}
+    C -- "Non" --> D649["D64.9 (non CMA)"]
+    C -- "Oui" --> E2["Voir l'étape 2"]
+```
+
+### Étape 2 : le code de la cause
+
+```mermaid
+flowchart LR
+    C{"Quelle cause ?"}
+    C -- "Carence" --> CAR["Voir « Carences »"]
+    C -- "Hémorragie aiguë" --> H["D62<br/>(après une intervention : voir 3.2)"]
     C -- "Inflammation" --> INF["D50.8 + R70.0<br/>(règle de l'établissement)"]
-    C -- "Maladie rénale chronique,<br/>autre maladie chronique,<br/>cancer" --> D63["D63.8* ou D63.0*<br/>+ la maladie (code dague)"]
-    C -- "Chimiothérapie" --> CH["D64.8, D59.2 ou D60.-<br/>+ Y43.3<br/>(D61.1 si 3 lignées)"]
+    C -- "Maladie chronique,<br/>cancer" --> D63["D63.8* ou D63.0*<br/>+ la maladie (code dague)"]
+    C -- "Chimiothérapie" --> CH["D64.8, D59.2 ou D60.- + Y43.3<br/>(D61.1 si 3 lignées)"]
     C -- "Hémolyse" --> HE{"Héréditaire ?"}
     HE -- "Oui" --> D55["D55 à D58<br/>(drépanocytose : D57.-)"]
     HE -- "Non" --> D59["D59.-"]
-    C -- "Aplasie" --> AP{"Trois lignées ?"}
+    C -- "Moelle qui ne<br/>produit plus" --> AP{"Trois lignées ?"}
     AP -- "Oui" --> D61["D61.-"]
     AP -- "Globules rouges seuls" --> D60["D60.-"]
+```
+
+### Carences
+
+```mermaid
+flowchart TD
+    CAR(["Carence"]) --> Q{"En quoi ?"}
+    Q -- "Fer, saignement<br/>chronique" --> D500["D50.0"]
+    Q -- "Fer, autre cause<br/>ou non précisée" --> D509["D50.8 / D50.9"]
+    Q -- "Vitamine B12" --> D51["D51.-<br/>(Biermer : D51.0)"]
+    Q -- "Folates" --> D52["D52.-"]
 ```
 
 ## 3.2 D62 après une intervention

@@ -24,6 +24,7 @@ PARTIES = {
     "arbres-decision": "Arbres de décision",
     "cas-pratiques": "Cas pratiques",
     "references": "Références et glossaire",
+    "fiche-memo": "Fiche mémo",
 }
 
 
@@ -73,10 +74,17 @@ def menu(modules):
     return nav
 
 
+def relecture(m):
+    """« Relu par X, le D » si le relecteur et la date sont tous deux connus."""
+    if m.get("relecteur") and m.get("relu_le"):
+        return f"Relu par {m['relecteur']}, le {m['relu_le']}"
+    return ""
+
+
 def carte(m):
     e = html.escape
     if m.get("dossier"):
-        meta = " · ".join(e(x) for x in (m.get("duree"), m.get("etat")) if x)
+        meta = " · ".join(e(x) for x in (m.get("duree"), m.get("etat"), relecture(m)) if x)
         return (
             f'<a class="tim-carte" href="modules/{e(m["dossier"])}/">'
             f'<span class="tim-carte__num">Module {e(m["numero"])}</span>'
@@ -130,6 +138,13 @@ def main():
     entete = yaml.safe_dump({"modules_publies": len(publies), "exemples": exemples}, allow_unicode=True, sort_keys=False)
     s = s.replace("template: home.html\n", "template: home.html\n" + entete, 1)
     INDEX.write_text(s, encoding="utf-8")
+
+    for m in publies:
+        if relecture(m):
+            page = RACINE / "build-docs" / "modules" / m["dossier"] / "README.md"
+            t = page.read_text(encoding="utf-8")
+            ligne = f'<p class="tim-maj">{html.escape(relecture(m))}</p>'
+            page.write_text(re.sub(r"^(# .*\n)", lambda x: x.group(1) + "\n" + ligne + "\n", t, count=1, flags=re.M), encoding="utf-8")
 
     (RACINE / "mkdocs-site.yml").write_text(
         "# Fichier généré par site-src/preparer.sh : ne pas modifier, ne pas versionner.\n"

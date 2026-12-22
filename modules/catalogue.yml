@@ -7,7 +7,9 @@
 #   resume   : une phrase, ce que le TIM saura faire
 #   dossier  : nom du dossier dans modules/ ; absent = module « à venir »
 #   duree    : durée estimée (facultatif)
-#   etat     : texte libre affiché sur la carte (ex. « Version 1, à relire »)
+#   etat     : texte libre affiché sur la carte (ex. « Référentiels 2026 »)
+#   relecteur, relu_le : (facultatif) qui a relu le module et quand (ex. « Dr X, DIM », « 5 janvier 2027 ») ;
+#              affichés sur la carte et en tête du module, seulement si les deux sont remplis
 #   exemple  : (facultatif) code décomposé, affiché à tour de rôle dans le bandeau de l'accueil
 #              code    : le code coupé en 2 ou 3 morceaux (catégorie, sous-catégorie, extension)
 #              parties : une explication par morceau
@@ -20,7 +22,7 @@
   resume: Comprendre la FEVG et les décompensations, choisir le bon code I50 et le bon DP.
   dossier: 01-insuffisance-cardiaque
   duree: 3 h
-  etat: Version 1, à relire
+  etat: Référentiels 2026
   exemple:
     code: ["I50", ".1", "2"]
     parties:
@@ -34,7 +36,7 @@
   resume: Reconnaître la fibrillation atriale et ses types, coder ses complications et ses traitements.
   dossier: 02-troubles-du-rythme
   duree: 3 h 30
-  etat: Version 1, à relire
+  etat: Référentiels 2026
   exemple:
     code: ["I48", ".1"]
     parties:
@@ -47,7 +49,7 @@
   resume: Distinguer les types de choc et coder défaillances d'organes et actes de réanimation.
   dossier: 03-etats-de-choc
   duree: 3 h 30
-  etat: Version 1, à relire
+  etat: Référentiels 2026
   exemple:
     code: ["R57", ".1"]
     parties:
@@ -60,7 +62,7 @@
   resume: Lire créatinine et DFG, coder les stades de l'IRC et l'insuffisance rénale aiguë.
   dossier: 04-insuffisance-renale
   duree: 3 h 30
-  etat: Version 1, à relire
+  etat: Référentiels 2026, dialyse 2027
   exemple:
     code: ["N18", ".4"]
     parties:
@@ -73,7 +75,7 @@
   resume: Reconnaître les mécanismes d'anémie et coder anémie aiguë, carentielle ou chronique.
   dossier: 05-anemies
   duree: 3 h
-  etat: Version 1, à relire
+  etat: Référentiels 2026
   exemple:
     code: ["D50", ".0"]
     parties:

@@ -24,7 +24,7 @@ flowchart TD
     IRA -- "Nécrose tubulaire" --> N170["N17.0"]
     IRA -- "Nécrose corticale<br/>ou médullaire" --> N171["N17.1 / N17.2"]
     IRA -- "Autre atteinte<br/>organique précisée" --> N178["N17.8"]
-    IRA -- "Obstructive" --> OBS["N13.- + N17.8<br/>(règle de l'établissement)"]
+    IRA -- "Obstructive" --> OBS["Étiologie de l'obstacle (DP)<br/>+ N13.- + N17.- selon l'atteinte"]
     IRA -- "Incertain" --> N179["N17.9"]
 ```
 

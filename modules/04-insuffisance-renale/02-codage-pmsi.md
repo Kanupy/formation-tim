@@ -40,7 +40,7 @@ Après un **écrasement** de membre (*crush syndrome*), l'anurie traumatique se 
 | IRA organique d'un autre type précisé (néphrite interstitielle, glomérulonéphrite rapidement progressive…) | **N17.8**, avec le code de la néphropathie quand il existe | CIM-10 FR |
 | IRA dont le mécanisme (fonctionnel ou organique) est **incertain** ou non précisé | **N17.9** | Guide méthodologique 2026 |
 | IRA **médicamenteuse** (anti-inflammatoire, aminoside, produit de contraste) | **N14.1** ou **N14.2** + code **Y** du produit (ex. **Y57.5** produit de contraste) **+ N17.-** pour préciser le type d'IRA | AGORA n° 209956 et 225776 (voir ci-dessous) |
-| IRA **obstructive** (obstacle sur les voies urinaires) | **N13.-** uropathie obstructive + **N17.8** | Règle de l'établissement |
+| IRA **obstructive** (obstacle sur les voies urinaires) | Code de l'**étiologie** de l'obstacle (N40, N20.-, C61…) + **N13.-** uropathie obstructive + **N17.-** selon le type d'atteinte | Règle de l'établissement |
 | IRA **après un acte**, inhabituelle et retenue par le clinicien | Le code **précis** (R39.2, N17.-, N18.-) **+ N99.0** | Règle de l'établissement, sur la base des AGORA n° 19862 et 105687 (voir ci-dessous) |
 | IRA sur **rhabdomyolyse** | **N17.0** (ou N17.9) + **M62.8-0** rhabdomyolyse (5ᵉ caractère : siège ; M62.890 siège non précisé) | CIM-10 FR, CoCoA |
 | IRA du **postpartum** | **O90.4** | CIM-10 FR |
@@ -56,7 +56,7 @@ Après un **écrasement** de membre (*crush syndrome*), l'anurie traumatique se 
 
 > 📌 **Règle de l'établissement : N14 + N17.** La catégorie N14 est exclue du groupe N17-N19, mais l'association est admise : « il n'y a pas d'interdiction d'associer le codage de N14.1 ou N14.2 aux N17 pour préciser le type de l'IRA observée dans cette atteinte rénale iatrogène » (AGORA n° 209956) ; « il s'agit d'une exclusion facultative du monocodage étiologique. N17 apporte plus de précision sur la manifestation aiguë de la néphropathie due aux médicaments » (AGORA n° 225776).
 
-> 📌 **Règle de l'établissement : IRA obstructive** = **N13.-** (uropathie obstructive) **+ N17.8** (autre insuffisance rénale aiguë précisée).
+> 📌 **Règle de l'établissement : IRA obstructive.** On privilégie l'**étiologie** de l'obstacle (adénome de prostate N40, calcul N20.-, cancer…), avec **N13.-** (uropathie obstructive) et le code **N17.-** qui correspond au **type d'atteinte** décrit (N17.0 si nécrose tubulaire, N17.8 autre IRA précisée, N17.9 si le type n'est pas précisé).
 
 > 💡 **Enjeu de valorisation et de contrôle** : R39.2 n'est **pas une CMA**, alors que N17.9 est une CMA de **niveau 3** et N17.0 de **niveau 4**. Une « IRA » corrigée en 48 heures par une simple réhydratation est très souvent fonctionnelle : si le compte rendu ne dit rien du mécanisme, **interroger le médecin** plutôt que de choisir N17.9 par défaut. C'est un point classique des contrôles de l'Assurance maladie.
 
@@ -140,7 +140,7 @@ Rappel : le DP est le problème de santé qui a **motivé l'admission** dans l'u
 | Hospitalisation pour **IRA organique** (NTA après sepsis traité ailleurs, néphrite interstitielle) | **N17.-** | La cause si elle est prise en charge, les complications |
 | Hospitalisation pour **IRA médicamenteuse** | **N14.1** ou N14.2 (+ Y) | **N17.-** (type d'IRA, voir 2.2), complications |
 | **Déshydratation** avec insuffisance rénale **fonctionnelle**, réhydratation | **E86** Hypovolémie (règle D1, AGORA n° 168587) | **R39.2** s'il respecte la définition du DAS, la cause de la déshydratation si elle est prise en charge |
-| IRA **obstructive** sur adénome de prostate, sondage | **N13.-** uropathie obstructive (règle D1, par analogie avec E86) ⚠️ | **N17.8**, N40 |
+| IRA **obstructive** sur adénome de prostate, sondage | **L'étiologie** de l'obstacle : **N40** (règle de l'établissement) | **N13.-**, **N17.-** selon le type d'atteinte |
 | IRA survenant **pendant** un séjour pour autre chose (insuffisance cardiaque, pneumopathie) | Le motif d'admission | **N17.-** ou **R39.2** |
 | **IRA sur MRC** : aggravation brutale d'une MRC connue | **N17.-** (règle de l'établissement) | **N18.-** (le stade **de base**), la cause, les complications |
 | Hospitalisation pour **bilan ou adaptation thérapeutique** d'une MRC (hors dialyse) | **N18.-**, ou **I12.0** / **E1x.2†-N08.3*** selon la prise en charge ⚠️ | Les autres codes de la chaîne (cause ↔ stade), complications |
@@ -150,7 +150,7 @@ Rappel : le DP est le problème de santé qui a **motivé l'admission** dans l'u
 
 > 📌 **Règle de l'établissement : IRA sur MRC, DP = N17.-** (l'épisode aigu qui motive l'admission), le stade de base N18.- en DAS. À savoir : si N18 était en DP, N17 en DAS compterait comme CMA (voir 2.9) ; l'ordre retenu est celui qui décrit le motif d'hospitalisation.
 
-> ⚠️ **Reste à trancher** : le DP d'un séjour de bilan ou d'adaptation thérapeutique d'une MRC (stade N18.- ou cause I12.0 / E1x.2†-N08.3*), et la position de N13 ou de la cause de l'obstacle (N40, N20…) en DP d'une IRA obstructive.
+> ⚠️ **Reste à trancher** : le DP d'un séjour de bilan ou d'adaptation thérapeutique d'une MRC (stade N18.- ou cause I12.0 / E1x.2†-N08.3*).
 
 > 📖 **Règle D7** (guide méthodologique) : quand une maladie chronique **connue** se complique, la complication qui motive l'admission est le DP.
 

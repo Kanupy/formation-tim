@@ -1,6 +1,6 @@
 # 2. Codage PMSI MCO des anémies
 
-> 📚 Vérifié sur les référentiels **2026** : CIM-10 FR à usage PMSI 2026, **guide méthodologique MCO 2026** (version définitive, BO du 29 avril 2026), **manuel des GHM 2026** (volume 1 : annexe des CMA et listes d'exclusion ; volume 2 : CMD 16, 23 et 28), **CCAM descriptive à usage PMSI 2026** et **CoCoA 2026** (Solimed) pour les notes d'inclusion et d'exclusion et les consignes AGORA. Les points marqués **⚠️** ne sont tranchés par aucun de ces documents, ou demandent une règle d'établissement.
+> 📚 Vérifié sur les référentiels **2026** : CIM-10 FR à usage PMSI 2026, **guide méthodologique MCO 2026** (version définitive, BO du 29 avril 2026), **manuel des GHM 2026** (volume 1 : annexe des CMA et listes d'exclusion ; volume 2 : CMD 16, 23 et 28), **CCAM descriptive à usage PMSI 2026** et **CoCoA 2026** (Solimed) pour les notes d'inclusion et d'exclusion et les consignes AGORA. Les points marqués **📌** sont des règles de l'établissement.
 
 ## 2.1 Le plan des codes D50 à D64
 
@@ -32,6 +32,7 @@
 | Carence en **folates** : alimentaire / médicamenteuse / SAI | **D52.0** / **D52.1** + code Y / **D52.9** | « Macrocytaire SAI » : inclusion CoCoA de D52.9 |
 | Anémie **mégaloblastique** sans autre précision | **D53.1** | |
 | **Hémorragie aiguë** | **D62** | Après une intervention : voir 2.3 |
+| Anémie **inflammatoire** | **D50.8** + **R70.0** | Règle de l'établissement, voir 2.4 |
 | Anémie de la **maladie rénale chronique** de stade 3 ou plus | **D63.8\*** + **N18.3** à **N18.9** | Voir 2.4 |
 | Anémie au cours d'un **cancer** | **D63.0\*** + la tumeur | Voir 2.4 |
 | Anémie **après chimiothérapie** | **D64.8**, D59.2 ou D60.- + **Y43.3** | Voir 2.5 |
@@ -59,11 +60,10 @@ C'est le piège principal du module. Le guide méthodologique y consacre un arti
 | Hémorragie **inhabituelle** due à la **lésion** (rupture de rate, plaie du foie) | **Oui** |
 | Hémorragie **inhabituelle** due à un **incident opératoire** (plaie d'un gros vaisseau, lâchage d'une suture) | **Oui** |
 | Transfusion **massive**, ou d'un volume qui dépasse ce qui était prévisible pour l'intervention | **Oui** |
-| Patient **déjà anémié** avant l'opération | Coder l'anémie **préexistante** selon sa cause, si elle répond à la définition du DAS |
 
 > ⚠️ **Transfusé ne veut pas dire D62.** Deux culots après une prothèse de hanche programmée ne suffisent pas. Il faut un élément écrit montrant que le saignement a dépassé ce qui était attendu.
 
-> ⚠️ **À décider dans l'établissement** : aucun texte ne chiffre le « volume prévisible » par intervention. Une règle locale, écrite avec les anesthésistes et les chirurgiens, évite les discussions dossier par dossier.
+> 💡 **Le « volume prévisible » dépend du type de chirurgie.** Aucun texte ne le chiffre et l'établissement n'a pas fixé de seuil : on s'appuie sur ce qu'écrivent le chirurgien et l'anesthésiste pour l'intervention concernée.
 
 En dehors de la chirurgie (hémorragie digestive, traumatisme), cet article ne s'applique pas : D62 se code en DAS si l'anémie aiguë est retenue par le médecin et **prise en charge** (surveillance biologique, fer, transfusion).
 
@@ -91,9 +91,9 @@ La catégorie **D63** porte un **astérisque** : elle décrit la **manifestation
 
 > 💡 **Stades 1 et 2** : l'inclusion de D63.8 ne vise que la maladie rénale de stade 3 ou plus. Devant une anémie avec N18.1 ou N18.2, rechercher une autre cause avec le médecin.
 
-> 💡 **Cancer : quel mécanisme ?** L'anémie d'un patient cancéreux n'est pas toujours D63.0. Saignement chronique de la tumeur : **D50.0**. Chimiothérapie : voir 2.5. Effet de la maladie elle-même (inflammation, envahissement de la moelle) : **D63.0\***.
+> 💡 **Cancer : quel mécanisme ?** L'anémie d'un patient cancéreux n'est pas toujours D63.0. Saignement chronique de la tumeur : **D50.0**. Chimiothérapie : voir 2.5. Effet de la maladie elle-même (par exemple envahissement de la moelle) : **D63.0\***.
 
-> ⚠️ **Anémie inflammatoire : deux codages possibles.** CoCoA reprend une consigne ancienne (AGORA n° 254, 2004) : **D50.8 + R70.0**. Mais quand la maladie chronique responsable est connue (polyarthrite rhumatoïde, maladie de Crohn), la CIM-10 offre **D63.8\*** avec la maladie en dague, plus précis. **Proposition à valider** : D63.8\* si la maladie causale est identifiée, D50.8 + R70.0 sinon.
+> 📌 **Règle de l'établissement : anémie inflammatoire = D50.8.** On y associe **R70.0** (accélération de la vitesse de sédimentation), selon la consigne AGORA n° 254 reprise par CoCoA. D63.8\* reste le code de l'anémie de la maladie rénale chronique et des autres anémies de maladie chronique que le médecin ne décrit pas comme inflammatoires.
 
 ## 2.5 Anémie après chimiothérapie
 

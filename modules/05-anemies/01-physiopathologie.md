@@ -124,7 +124,7 @@ Repères de la HAS (2014) pour décider d'une **transfusion** de globules rouges
 | « Ferriprive », ferritine basse, « carence martiale » | **D50.-** |
 | « Biermer », B12 effondrée, folates bas | **D51.-**, **D52.-** |
 | Hémorragie **aiguë**, chute rapide de l'hémoglobine | **D62**, sauf saignement opératoire prévu et compensé |
-| « Anémie inflammatoire » | Voir le chapitre codage, 2.4 |
+| « Anémie inflammatoire » | **D50.8** + R70.0 (règle de l'établissement) |
 | Maladie rénale chronique, cancer | **D63.-\*** avec la maladie en code dague |
 | Haptoglobine effondrée, Coombs positif | **D59.-** ou D55 à D58, à confirmer par la conclusion du médecin |
 | « Anémie réfractaire », « myélodysplasie » | **D46.-** |

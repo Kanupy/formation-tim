@@ -22,7 +22,8 @@ flowchart LR
     C -- "Hémorragie aiguë" --> H{"Après une<br/>intervention ?"}
     H -- "Non" --> D62["D62"]
     H -- "Oui" --> A32["Voir l'arbre 3.2"]
-    C -- "Maladie chronique,<br/>cancer" --> D63["D63.8* ou D63.0*<br/>+ la maladie (code dague)"]
+    C -- "Inflammation" --> INF["D50.8 + R70.0<br/>(règle de l'établissement)"]
+    C -- "Maladie rénale chronique,<br/>autre maladie chronique,<br/>cancer" --> D63["D63.8* ou D63.0*<br/>+ la maladie (code dague)"]
     C -- "Chimiothérapie" --> CH["D64.8, D59.2 ou D60.-<br/>+ Y43.3<br/>(D61.1 si 3 lignées)"]
     C -- "Hémolyse" --> HE{"Héréditaire ?"}
     HE -- "Oui" --> D55["D55 à D58<br/>(drépanocytose : D57.-)"]
@@ -36,18 +37,13 @@ flowchart LR
 
 ```mermaid
 flowchart TD
-    S(["Anémie après<br/>une intervention"]) --> A{"Patient anémié<br/>avant l'opération ?"}
-    A -- "Oui" --> PRE["Coder l'anémie préexistante<br/>selon sa cause, si DAS"]
-    PRE --> C
-    A -- "Non" --> B{"Hémoglobine postopératoire<br/>inférieure à 13 (homme),<br/>12 (femme),<br/>11 (femme enceinte) ?"}
+    S(["Anémie après<br/>une intervention"]) --> B{"Hémoglobine postopératoire<br/>inférieure à 13 (homme),<br/>12 (femme),<br/>11 (femme enceinte) ?"}
     B -- "Non" --> N1["Pas de D62"]
     B -- "Oui" --> C{"Hémorragie inhabituelle ?<br/>lésion, plaie vasculaire,<br/>transfusion au-delà<br/>du volume prévisible"}
     C -- "Non : pertes prévues<br/>et compensées" --> N2["Pas de D62,<br/>même si transfusion"]
     C -- "Pas écrit" --> Q["Interroger le chirurgien<br/>ou l'anesthésiste"]
     C -- "Oui" --> Y["D62 en DAS<br/>+ la complication en cause"]
 ```
-
-> ⚠️ Pour un patient **déjà anémié**, le guide ne prévoit pas expressément D62 (« chez un adulte jusqu'alors non anémié »). Si une hémorragie inhabituelle aggrave nettement l'anémie, demander au médecin de l'écrire avant d'ajouter D62.
 
 ## 3.3 Déterminer le DP
 

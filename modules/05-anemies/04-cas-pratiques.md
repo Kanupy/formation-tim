@@ -150,6 +150,7 @@ Femme de 59 ans, chimiothérapie en cours pour un cancer du sein. Hospitalisée 
 7. Quel code d'anémie de la catégorie D64 n'est pas une CMA ?
 8. Un patient hospitalisé pour pneumopathie est transfusé : faut-il ajouter Z51.30 en DAS ?
 9. Anémie ferriprive chez une femme enceinte : quels codes ?
+10. « Anémie inflammatoire » : quel code ?
 
 <details>
 <summary>Réponses</summary>
@@ -163,6 +164,7 @@ Femme de 59 ans, chimiothérapie en cours pour un cancer du sein. Hospitalisée 
 7. **D64.9**.
 8. **Non** : l'acte de transfusion suffit.
 9. **O99.0** + **D50.9**.
+10. **D50.8** + **R70.0** (règle de l'établissement).
 
 </details>
 

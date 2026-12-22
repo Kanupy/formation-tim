@@ -1,6 +1,7 @@
 // Arbres et schémas Mermaid : rendus avec une taille de texte lisible.
 // - un schéma trop large défile dans son cadre au lieu d'être réduit à l'excès ;
 // - « Agrandir » (ou un clic sur le schéma) l'ouvre en plein écran, avec zoom ; les dessins (SVG) aussi ;
+// - un dessin animé a un bouton « Pause » ;
 // - un arbre de décision se parcourt aussi « pas à pas » : une question à la fois, affichée d'office sur téléphone.
 // Mermaid est servi par le site (voir preparer.sh) : aucun appel à un serveur extérieur.
 (function () {
@@ -51,7 +52,44 @@
     if (deborde && !/^\s*flowchart\s+LR/.test(source(s))) s.cadre.scrollLeft = (s.cadre.scrollWidth - s.cadre.clientWidth) / 2;
   }
 
-  var fenetre, zone, copie, echelle, courante;
+  // --- Dessins animés ------------------------------------------------------
+  // Une animation placée dans <img> ne peut pas être arrêtée. On pose donc par-dessus le même fichier
+  // dans un <object>, dont la page peut atteindre le contenu ; l'image reste dessous et garde la place.
+  function animable(boite, img) {
+    var objet, enPause = false, pret = false;
+    var b = bouton("Pause", "", function () { enPause = !enPause; appliquer(); });
+    b.className = "tim-pause"; b.hidden = true;
+    function appliquer() {
+      b.textContent = enPause ? "Reprendre" : "Pause";
+      b.setAttribute("aria-label", (enPause ? "Reprendre" : "Mettre en pause") + " l'animation");
+      if (pret) objet.contentDocument.documentElement.classList.toggle("en-pause", enPause);
+    }
+    function charger() {
+      var o = document.createElement("object"), src = img.currentSrc || img.src;
+      if (objet) { if (objet.data === src) return; objet.remove(); boite.classList.remove("est-anime"); }
+      objet = o; pret = false;
+      o.type = "image/svg+xml"; o.tabIndex = -1; o.setAttribute("aria-hidden", "true");
+      o.addEventListener("load", function () {
+        var racine = o.contentDocument && o.contentDocument.documentElement;
+        if (o !== objet || !racine || racine.tagName !== "svg") return; // à défaut, l'image reste affichée
+        racine.setAttribute("width", "100%"); racine.setAttribute("height", "100%");
+        var style = o.contentDocument.createElementNS("http://www.w3.org/2000/svg", "style");
+        style.textContent = ".en-pause * { animation-play-state: paused !important; }";
+        racine.appendChild(style);
+        pret = true; b.hidden = false;
+        boite.classList.add("est-anime");
+        appliquer();
+      });
+      o.data = src;
+      boite.appendChild(o);
+    }
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return b; // rien ne bouge : rien à arrêter
+    if (img.complete && img.naturalWidth) charger();
+    img.addEventListener("load", charger); // aussi quand <picture> change de version
+    return b;
+  }
+
+  var pauseZoom, fenetre, zone, copie, echelle, courante;
   function zoomer(e) { echelle = Math.min(4, Math.max(0.3, e)); taille(copie, courante.largeur, echelle); }
   function agrandir(s) {
     if (!s.svg) return;
@@ -64,6 +102,7 @@
       barre.appendChild(bouton("−", "Réduire", function () { zoomer(echelle / 1.25); }));
       barre.appendChild(bouton("+", "Zoomer", function () { zoomer(echelle * 1.25); }));
       barre.appendChild(bouton("Fermer", "", function () { fenetre.close(); }));
+      fenetre.addEventListener("close", function () { zone.replaceChildren(); });
       zone = document.createElement("div"); zone.className = "tim-zoom__zone"; zone.tabIndex = 0;
       fenetre.appendChild(barre); fenetre.appendChild(zone);
       document.body.appendChild(fenetre);
@@ -71,7 +110,14 @@
     courante = s;
     copie = s.svg.cloneNode(true);
     if (s.dessin) copie.src = s.svg.currentSrc || s.svg.src; // hors de <picture>, garder la version affichée
-    zone.replaceChildren(copie);
+    if (pauseZoom) { pauseZoom.remove(); pauseZoom = null; }
+    if (s.anime) {
+      var boite = element("div", "tim-anime");
+      zone.replaceChildren(boite);
+      boite.appendChild(copie);
+      pauseZoom = animable(boite, copie);
+      fenetre.firstChild.insertBefore(pauseZoom, fenetre.firstChild.firstChild);
+    } else zone.replaceChildren(copie);
     fenetre.showModal();
     var place = largeurUtile(zone) / s.largeur;
     // Un dessin s'ouvre à la largeur de l'écran, mais toujours nettement plus grand que dans la page.
@@ -255,15 +301,18 @@
   });
 
   dessins.forEach(function (img) {
-    var s = { dessin: true, svg: img };
+    var s = { dessin: true, svg: img, anime: img.hasAttribute("data-anime") };
     s.bloc = document.createElement("div"); s.bloc.className = "tim-schema-bloc tim-dessin";
     var image = img.closest("picture") || img, p = image.parentNode;
     // Le Markdown place l'image seule dans un paragraphe : le bloc le remplace.
     if (p.tagName === "P" && p.textContent.trim() === "" && p.querySelectorAll("img").length === 1) p.replaceWith(s.bloc);
     else image.replaceWith(s.bloc);
-    s.bloc.appendChild(image);
+    var boite = element("div", "tim-anime");
+    s.bloc.appendChild(boite);
+    boite.appendChild(image);
+    if (s.anime) s.bloc.appendChild(animable(boite, img));
     s.bloc.appendChild(bouton("Agrandir", "Agrandir le dessin : " + img.alt, function () { agrandir(s); }));
-    img.addEventListener("click", function () { agrandir(s); });
+    boite.addEventListener("click", function () { agrandir(s); });
   });
   if (!sources.length) return;
 

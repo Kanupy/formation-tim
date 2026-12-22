@@ -71,7 +71,7 @@ flowchart TD
     TYP -- "IRA fonctionnelle<br/>sur déshydratation" --> DPE86["DP E86, DAS R39.2<br/>(AGORA n° 168587)"]
     TYP -- "IRA sur MRC" --> DPIRC["DP N17.-, DAS N18.-<br/>(règle de l'établissement)"]
     TYP -- "Complication d'une MRC<br/>(hyperkaliémie, OAP)" --> DPCOMP["DP = la complication<br/>(règle D7), DAS N18.-"]
-    TYP -- "Bilan ou adaptation<br/>du traitement d'une MRC" --> DPMRC["DP N18.- ou la cause<br/>(I12.0, E1x.2†-N08.3*) ⚠️"]
+    TYP -- "Bilan d'une MRC<br/>connue et traitée" --> DPMRC["Bilan sans affection nouvelle :<br/>DP Z09.8, DR N18.-<br/>Bilan prégreffe : DP Z04.802"]
 ```
 
 ## 3.4 L'insuffisance rénale en DAS compte-t-elle comme CMA ?

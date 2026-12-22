@@ -143,14 +143,15 @@ Rappel : le DP est le problème de santé qui a **motivé l'admission** dans l'u
 | IRA **obstructive** sur adénome de prostate, sondage | **L'étiologie** de l'obstacle : **N40** (règle de l'établissement) | **N13.-**, **N17.-** selon le type d'atteinte |
 | IRA survenant **pendant** un séjour pour autre chose (insuffisance cardiaque, pneumopathie) | Le motif d'admission | **N17.-** ou **R39.2** |
 | **IRA sur MRC** : aggravation brutale d'une MRC connue | **N17.-** (règle de l'établissement) | **N18.-** (le stade **de base**), la cause, les complications |
-| Hospitalisation pour **bilan ou adaptation thérapeutique** d'une MRC (hors dialyse) | **N18.-**, ou **I12.0** / **E1x.2†-N08.3*** selon la prise en charge ⚠️ | Les autres codes de la chaîne (cause ↔ stade), complications |
+| **Bilan** d'une MRC connue et traitée (hôpital de jour d'évaluation, bilan prédialyse), sans affection nouvelle | **Z09.8** Examen de contrôle après d'autres traitements pour d'autres affections (règle de l'établissement, règle S1) | **DR** : la maladie surveillée (**N18.-**) ; DAS : la cause (I12.0, E1x.2†-N08.3*), les complications prises en charge |
+| **Bilan prégreffe** (bilan préinterventionnel) | **Z04.802** Examen et mise en observation pour bilan préopératoire, même si une affection est découverte (guide méthodologique) | N18.5, la cause ; une affection découverte au cours du bilan en DAS |
 | **Complication** d'une MRC connue motivant l'admission (hyperkaliémie menaçante, OAP de surcharge) | **La complication** (E87.50, J81…), règle D7 | **N18.-**, cause |
 
 > 📖 **Déshydratation et IRA fonctionnelle : DP E86** (AGORA n° 168587, patient hospitalisé pour une insuffisance rénale fonctionnelle découverte au bilan, due à une déshydratation) : « le résultat biologique anormal motif d'hospitalisation, le trouble de la fonction rénale, est le symptôme d'une déshydratation, qui en est l'affection étiologique. La déshydratation, E86, est donc le DP. L'insuffisance rénale fonctionnelle, R39.2, est un DAS si elle en respecte la définition. » C'est l'application de la règle D1 : quand le séjour a permis le diagnostic de l'affection causale, elle est le DP.
 
 > 📌 **Règle de l'établissement : IRA sur MRC, DP = N17.-** (l'épisode aigu qui motive l'admission), le stade de base N18.- en DAS. À savoir : si N18 était en DP, N17 en DAS compterait comme CMA (voir 2.9) ; l'ordre retenu est celui qui décrit le motif d'hospitalisation.
 
-> ⚠️ **Reste à trancher** : le DP d'un séjour de bilan ou d'adaptation thérapeutique d'une MRC (stade N18.- ou cause I12.0 / E1x.2†-N08.3*).
+> 📌 **Règle de l'établissement : pour les bilans, privilégier les codes Z.** Bilan d'une maladie chronique connue et traitée : **Z09.-** (surveillance négative, règle S1 du guide ; « leurs codes peuvent être employés que le traitement soit achevé ou en cours ») avec la maladie surveillée en **DR**. Bilan préopératoire ou préinterventionnel, dont le bilan prégreffe : **Z04.802**, qui « s'impose comme DP, qu'une affection soit ou non découverte au cours du bilan ». Si le séjour découvre et prend en charge une affection nouvelle (surveillance positive), les règles D1 et D7 reprennent la main.
 
 > 📖 **Règle D7** (guide méthodologique) : quand une maladie chronique **connue** se complique, la complication qui motive l'admission est le DP.
 
@@ -258,6 +259,7 @@ Source : annexe des CMA du manuel des GHM 2026, volume 1 (concordant avec CoCoA 
 | OAP de surcharge du dialysé codé I50.1 | **J81** (guide méthodologique) |
 | **Z99.2** chez un patient dialysé pour IRA | Interdit : Z99.2 est réservé à la dialyse chronique |
 | Création de fistule : DP Z45.2 | **Z49.0** (guide méthodologique) |
+| Bilan d'une MRC connue, sans affection nouvelle : DP N18.- | DP **Z09.8**, DR **N18.-** (règle de l'établissement) ; bilan prégreffe : **Z04.802** |
 | Séance d'hémodialyse : DP N18.5 | DP **Z49.1**, DR **N18.5** |
 | Patient en IRCT dialysé pendant un séjour : acte JVJF002 | **JVJF004** (séance pour MRC) ; JVJF002 et JVJF005 sont réservés à l'IRA |
 | JVJF005 codé une fois pour 4 jours d'hémofiltration | **Un acte par jour civil** |

@@ -60,10 +60,12 @@ flowchart TD
     C -- "Hypertension" --> HTA["I12.0<br/>(I13.1 / I13.2- si cardiopathie)"]
     C -- "Diabète" --> DIAB["E10.2† / E11.20† / E11.28†<br/>+ N08.3*"]
     C -- "Autre" --> AUT["Code de la néphropathie"]
+    C -- "Non" --> COMP
     HTA & DIAB & AUT --> COMP["Complications prises en charge :<br/>D63.8*, E87.50 / E87.58, E87.2,<br/>J81, N25.8..."]
     COMP --> DIA{"Dialyse chronique ?"}
     DIA -- "Hémodialyse" --> Z9920["Z99.2+0"]
     DIA -- "Dialyse péritonéale" --> Z9921["Z99.2+1"]
+    DIA -- "Non" --> SANS["Pas de code Z99.2"]
 ```
 
 ## 3.3 Déterminer le DP

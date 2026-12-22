@@ -15,7 +15,16 @@ Quand un module a été relu, compléter `relecteur` et `relu_le` dans le catalo
 ## Arbres de décision
 
 - Un arbre par question. Au-delà d'une dizaine de cases, découper en étapes (`### Étape 1`, `### Étape 2`).
+- Le site propose chaque arbre « pas à pas », une question à la fois (affichage d'office sur téléphone). Il est construit à partir du même texte Mermaid : rien à écrire en plus.
+- Pour que ce mode fonctionne : un seul point de départ, pas de boucle, les textes entre guillemets (`A["…"]`, `A(["…"])`, `A{"…"}`), et une réponse pour chaque cas, y compris « Non ».
+- « Voir l'étape 2 », « voir 3.2 » ou « Voir « Carences » » dans une case devient un lien vers le titre correspondant.
 - Le site ne réduit pas un arbre à moins de 80 % : plus large, il défile dans son cadre et s'ouvre en plein écran.
+
+## Dessins
+
+- Un dessin `images/x.svg` (1000 de large) s'accompagne d'une version verticale `images/x-mobile.svg` (400 de large, texte de 15 au moins). Le site l'affiche tout seul sur téléphone ; dans le Markdown, on n'insère que `images/x.svg`.
+- Un code ou un seuil modifié dans un dessin doit l'être **dans les deux versions**.
+- Les animations sont en CSS dans le SVG et s'arrêtent si le lecteur a réduit les animations (`prefers-reduced-motion`).
 
 ## Fiche mémo
 

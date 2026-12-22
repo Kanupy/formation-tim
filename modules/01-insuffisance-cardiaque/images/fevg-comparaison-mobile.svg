@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 824" width="400" height="824" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Trois ventricules gauches qui battent : normal, FEVG réduite, FEVG préservée</title>
+<desc id="d">Animation : trois ventricules gauches battent en même temps. Le ventricule normal se vide d'environ 58 % de son volume. Le ventricule dilaté à paroi fine bouge à peine : il n'éjecte qu'environ 25 % de son volume (insuffisance cardiaque à FEVG réduite, extension 2). Le ventricule à paroi épaisse et petite cavité se contracte bien, FEVG environ 57 %, mais il se remplit lentement et mal (insuffisance cardiaque à FEVG préservée, extension 0).</desc>
+<style>
+.a { animation-duration: 3s; animation-iteration-count: infinite; animation-timing-function: ease-in-out; transform-box: fill-box; transform-origin: 50% 0%; }
+    .paroi { animation-name: paroi; }
+    .paroi-r { animation-name: paroiR; }
+    .cav-n { animation-name: cavN; }
+    .cav-r { animation-name: cavR; }
+    .cav-p { animation-name: cavP; }
+    @keyframes paroi { 0%, 5% { transform: scale(1, 1); } 35%, 40% { transform: scale(.94, .96); } 70% { transform: scale(.99, .995); } 97%, 100% { transform: scale(1, 1); } }
+    @keyframes paroiR { 0%, 5% { transform: scale(1, 1); } 35%, 40% { transform: scale(.98, .99); } 97%, 100% { transform: scale(1, 1); } }
+    @keyframes cavN { 0%, 5% { transform: scale(1, 1); } 35%, 40% { transform: scale(.6, .8); } 70% { transform: scale(.9, .955); } 85% { transform: scale(.92, .965); } 97%, 100% { transform: scale(1, 1); } }
+    @keyframes cavR { 0%, 5% { transform: scale(1, 1); } 35%, 40% { transform: scale(.86, .93); } 70% { transform: scale(.97, .985); } 97%, 100% { transform: scale(1, 1); } }
+    @keyframes cavP { 0%, 5% { transform: scale(1, 1); } 35%, 40% { transform: scale(.6, .8); } 70% { transform: scale(.7, .85); } 85% { transform: scale(.76, .88); } 97%, 100% { transform: scale(1, 1); } }
+    @media (prefers-reduced-motion: reduce) { .a { animation: none !important; } }
+</style>
+<rect width="400" height="824" rx="10" fill="#FFFFFF"/>
+<text x="200.0" y="32" text-anchor="middle" font-weight="bold" font-size="20" fill="#0E5E6F">Trois ventricules,</text>
+<text x="200.0" y="58" text-anchor="middle" font-weight="bold" font-size="20" fill="#0E5E6F">trois façons de battre</text>
+<text x="200.0" y="82" text-anchor="middle" font-size="15" fill="#555">Animation ralentie</text>
+<g transform="translate(88,112) scale(.56)">
+    <path class="a paroi" d="M-100 0 C -110 110 -55 230 0 272 C 55 230 110 110 100 0 Z" fill="#D98C80" stroke="#9E4A40" stroke-width="3"/>
+    <path class="a cav-n" d="M-74 4 C -82 102 -38 198 0 232 C 38 198 82 102 74 4 Z" fill="#F6D5D2" stroke="#A8322B" stroke-width="2"/>
+    <rect x="-104" y="-6" width="208" height="8" rx="3" fill="#0E5E6F"/>
+  </g>
+<text x="178" y="128" font-weight="bold" font-size="18" fill="#0E5E6F">Cœur normal</text>
+<text x="178" y="154" font-size="16" fill="#222">120 → 50 mL</text>
+<text x="178" y="179.0" font-weight="bold" font-size="16" fill="#222">FEVG ≈ 58 %</text>
+<g transform="translate(88,308) scale(.56)">
+    <path class="a paroi-r" d="M-132 0 C -148 130 -78 255 0 285 C 78 255 148 130 132 0 Z" fill="#D98C80" stroke="#9E4A40" stroke-width="3"/>
+    <path class="a cav-r" d="M-118 4 C -132 126 -68 242 0 270 C 68 242 132 126 118 4 Z" fill="#F6D5D2" stroke="#A8322B" stroke-width="2"/>
+    <rect x="-136" y="-6" width="272" height="8" rx="3" fill="#0E5E6F"/>
+  </g>
+<text x="178" y="324" font-weight="bold" font-size="18" fill="#A8322B">VG dilaté qui</text>
+<text x="178" y="346" font-weight="bold" font-size="18" fill="#A8322B">bouge à peine</text>
+<text x="178" y="372" font-size="16" fill="#222">220 → 165 mL :</text>
+<text x="178" y="393" font-size="16" fill="#222">il se contracte mal</text>
+<text x="178" y="418.0" font-weight="bold" font-size="16" fill="#222">FEVG ≈ 25 %, réduite</text>
+<text x="178" y="441.0" font-size="16" fill="#7A2318">extension 2 (&lt; 40 %)</text>
+<g transform="translate(88,504) scale(.56)">
+    <path class="a paroi" d="M-104 0 C -114 112 -58 232 0 276 C 58 232 114 112 104 0 Z" fill="#D98C80" stroke="#9E4A40" stroke-width="3"/>
+    <path class="a cav-p" d="M-42 4 C -47 74 -22 140 0 164 C 22 140 47 74 42 4 Z" fill="#F6D5D2" stroke="#A8322B" stroke-width="2"/>
+    <rect x="-108" y="-6" width="216" height="8" rx="3" fill="#0E5E6F"/>
+  </g>
+<text x="178" y="520" font-weight="bold" font-size="18" fill="#7A5210">VG épais, rigide</text>
+<text x="178" y="546" font-size="16" fill="#222">70 → 30 mL :</text>
+<text x="178" y="567" font-size="16" fill="#222">il se remplit mal</text>
+<text x="178" y="592.0" font-weight="bold" font-size="16" fill="#222">FEVG ≈ 57 %, préservée</text>
+<text x="178" y="615.0" font-size="16" fill="#1F5A2A">extension 0 (≥ 50 %)</text>
+<rect x="12" y="690" width="376" height="96" rx="12" fill="#EEF6F7" stroke="#0E5E6F" stroke-width="2"/><text x="26" y="716" font-size="15.5" fill="#222">« FEVG préservée » ne veut pas dire</text>
+<text x="26" y="738" font-size="15.5" fill="#222">« cœur normal ». Pour le codage, seule</text>
+<text x="26" y="760" font-size="15.5" fill="#222">compte la FEVG chiffrée.</text><text x="14" y="808.0" font-size="15" fill="#555">Barre sarcelle : plan des valves.</text>
+</svg>

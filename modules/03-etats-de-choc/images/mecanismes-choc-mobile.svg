@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 1274" width="400" height="1274" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Les quatre mécanismes de l'état de choc</title>
+<desc id="d">La circulation est comparée à un circuit hydraulique : une pompe (le cœur), un liquide (le sang) et des tuyaux (les vaisseaux) qui irriguent les organes. 1. Choc hypovolémique : il manque du liquide (hémorragie, déshydratation). 2. Choc cardiogénique : la pompe est défaillante (infarctus, myocardite). 3. Choc distributif : les tuyaux sont trop dilatés et fuient (sepsis, anaphylaxie). 4. Choc obstructif : un obstacle bloque le circuit (embolie pulmonaire, tamponnade, pneumothorax compressif). Dans les quatre cas, le débit qui arrive aux organes est insuffisant.</desc>
+<defs><marker id="at" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0E5E6F"/></marker></defs>
+<rect width="400" height="1274" rx="10" fill="#FFFFFF"/>
+<text x="200.0" y="32" text-anchor="middle" font-weight="bold" font-size="20" fill="#0E5E6F">Les quatre mécanismes</text>
+<text x="200.0" y="58" text-anchor="middle" font-weight="bold" font-size="20" fill="#0E5E6F">du choc</text>
+<text x="200.0" y="82" text-anchor="middle" font-size="15" fill="#555">Une pompe, un liquide, des tuyaux :</text>
+<text x="200.0" y="101" text-anchor="middle" font-size="15" fill="#555">il suffit qu'un élément lâche</text>
+<rect x="8" y="122" width="384" height="276" rx="12" fill="#F7FBFC" stroke="#9CCFD8" stroke-width="2"/><circle cx="32" cy="152" r="16" fill="#0E5E6F"/><text x="32" y="157.9" text-anchor="middle" font-size="17" font-weight="bold" fill="#FFFFFF">1</text><text x="58" y="152.0" font-weight="bold" font-size="19" fill="#0E5E6F">Hypovolémique</text><text x="58" y="175.0" font-size="16" fill="#444">Il manque du liquide</text><g transform="translate(0,114)"><path d="M110 110 L 330 110 Q 360 110 360 140 L 360 170 Q 360 200 330 200 L 110 200 Q 80 200 80 170 L 80 140 Q 80 110 110 110 Z" fill="none" stroke="#A8322B" stroke-width="18" stroke-linejoin="round"/>
+<path d="M110 110 L 330 110 Q 360 110 360 140 L 360 170 Q 360 200 330 200 L 110 200 Q 80 200 80 170 L 80 140 Q 80 110 110 110 Z" fill="none" stroke="#F3D3CF" stroke-width="11" stroke-linejoin="round"/>
+<path d="M110 110 L 330 110 Q 360 110 360 140 L 360 170 Q 360 200 330 200 L 110 200 Q 80 200 80 170 L 80 140 Q 80 110 110 110 Z" fill="none" stroke="#C0392B" stroke-width="5" stroke-dasharray="4 16"/>
+<path d="M225 214 q -6 10 0 14 q 6 -4 0 -14 z" fill="#A8322B"/>
+<path d="M241 218 q -6 10 0 14 q 6 -4 0 -14 z" fill="#A8322B"/>
+<path d="M80 135 C 60 110 25 120 30 150 C 35 178 80 200 80 200 C 80 200 125 178 130 150 C 135 120 100 110 80 135 Z" transform="translate(0,-12)" fill="#D98C80" stroke="#7A2E25" stroke-width="2.5"/>
+
+<path d="M150 155 L 274 155" stroke="#0E5E6F" stroke-width="3" marker-end="url(#at)" stroke-dasharray="6 6"/>
+</g>
+<rect x="290" y="238" width="94" height="60" rx="8" fill="#FFF4D6" stroke="#C9A227" stroke-width="2"/><text x="337" y="263" text-anchor="middle" font-size="15.5" fill="#6B5410">organes</text>
+<text x="337" y="283" text-anchor="middle" font-size="15.5" fill="#6B5410">en manque</text><text x="208" y="261.0" text-anchor="middle" font-size="15" fill="#0E5E6F">débit</text><text x="220" y="360.0" text-anchor="middle" font-size="15.5" fill="#A8322B">fuite ou manque de liquide</text><text x="20" y="386.0" font-size="15.5" fill="#222">Ex. : hémorragie, déshydratation, brûlures</text>
+<rect x="8" y="410" width="384" height="276" rx="12" fill="#F7FBFC" stroke="#9CCFD8" stroke-width="2"/><circle cx="32" cy="440" r="16" fill="#0E5E6F"/><text x="32" y="445.9" text-anchor="middle" font-size="17" font-weight="bold" fill="#FFFFFF">2</text><text x="58" y="440.0" font-weight="bold" font-size="19" fill="#0E5E6F">Cardiogénique</text><text x="58" y="463.0" font-size="16" fill="#444">La pompe ne pompe plus</text><g transform="translate(0,402)"><path d="M110 110 L 330 110 Q 360 110 360 140 L 360 170 Q 360 200 330 200 L 110 200 Q 80 200 80 170 L 80 140 Q 80 110 110 110 Z" fill="none" stroke="#A8322B" stroke-width="18" stroke-linejoin="round"/>
+<path d="M110 110 L 330 110 Q 360 110 360 140 L 360 170 Q 360 200 330 200 L 110 200 Q 80 200 80 170 L 80 140 Q 80 110 110 110 Z" fill="none" stroke="#E9897D" stroke-width="11" stroke-linejoin="round"/>
+<path d="M80 135 C 60 110 25 120 30 150 C 35 178 80 200 80 200 C 80 200 125 178 130 150 C 135 120 100 110 80 135 Z" transform="translate(0,-12)" fill="#B9B9B9" stroke="#7A2E25" stroke-width="2.5"/>
+<path d="M80 128 l -8 16 l 12 6 l -8 18" fill="none" stroke="#333" stroke-width="3"/>
+
+<path d="M150 155 L 274 155" stroke="#0E5E6F" stroke-width="2" marker-end="url(#at)" stroke-dasharray="6 6"/>
+</g>
+<rect x="290" y="526" width="94" height="60" rx="8" fill="#FFF4D6" stroke="#C9A227" stroke-width="2"/><text x="337" y="551" text-anchor="middle" font-size="15.5" fill="#6B5410">organes</text>
+<text x="337" y="571" text-anchor="middle" font-size="15.5" fill="#6B5410">en manque</text><text x="208" y="549.0" text-anchor="middle" font-size="15" fill="#0E5E6F">débit</text><text x="220" y="640.0" text-anchor="middle" font-size="15.5" fill="#A8322B">pompe défaillante</text><text x="20" y="674.0" font-size="15.5" fill="#222">Ex. : infarctus étendu, myocardite</text>
+<rect x="8" y="698" width="384" height="276" rx="12" fill="#F7FBFC" stroke="#9CCFD8" stroke-width="2"/><circle cx="32" cy="728" r="16" fill="#0E5E6F"/><text x="32" y="733.9" text-anchor="middle" font-size="17" font-weight="bold" fill="#FFFFFF">3</text><text x="58" y="728.0" font-weight="bold" font-size="19" fill="#0E5E6F">Distributif</text><text x="58" y="751.0" font-size="16" fill="#444">Les tuyaux sont trop larges et fuient</text><g transform="translate(0,690)"><path d="M110 110 L 330 110 Q 360 110 360 140 L 360 170 Q 360 200 330 200 L 110 200 Q 80 200 80 170 L 80 140 Q 80 110 110 110 Z" fill="none" stroke="#A8322B" stroke-width="30" stroke-linejoin="round"/>
+<path d="M110 110 L 330 110 Q 360 110 360 140 L 360 170 Q 360 200 330 200 L 110 200 Q 80 200 80 170 L 80 140 Q 80 110 110 110 Z" fill="none" stroke="#E9897D" stroke-width="22" stroke-linejoin="round"/>
+<circle cx="170" cy="88" r="3.5" fill="#A8322B" opacity="0.7"/>
+<circle cx="205" cy="82" r="3.5" fill="#A8322B" opacity="0.7"/>
+<circle cx="240" cy="90" r="3.5" fill="#A8322B" opacity="0.7"/>
+<circle cx="300" cy="226" r="3.5" fill="#A8322B" opacity="0.7"/>
+<circle cx="150" cy="226" r="3.5" fill="#A8322B" opacity="0.7"/>
+<circle cx="265" cy="228" r="3.5" fill="#A8322B" opacity="0.7"/>
+<path d="M80 135 C 60 110 25 120 30 150 C 35 178 80 200 80 200 C 80 200 125 178 130 150 C 135 120 100 110 80 135 Z" transform="translate(0,-12)" fill="#D98C80" stroke="#7A2E25" stroke-width="2.5"/>
+
+<path d="M150 155 L 274 155" stroke="#0E5E6F" stroke-width="3" marker-end="url(#at)" stroke-dasharray="6 6"/>
+</g>
+<rect x="290" y="814" width="94" height="60" rx="8" fill="#FFF4D6" stroke="#C9A227" stroke-width="2"/><text x="337" y="839" text-anchor="middle" font-size="15.5" fill="#6B5410">organes</text>
+<text x="337" y="859" text-anchor="middle" font-size="15.5" fill="#6B5410">en manque</text><text x="208" y="837.0" text-anchor="middle" font-size="15" fill="#0E5E6F">débit</text><text x="220" y="940.0" text-anchor="middle" font-size="15.5" fill="#A8322B">vaisseaux dilatés, fuite capillaire</text><text x="20" y="962.0" font-size="15.5" fill="#222">Ex. : sepsis, anaphylaxie, moelle épinière</text>
+<rect x="8" y="986" width="384" height="276" rx="12" fill="#F7FBFC" stroke="#9CCFD8" stroke-width="2"/><circle cx="32" cy="1016" r="16" fill="#0E5E6F"/><text x="32" y="1021.9" text-anchor="middle" font-size="17" font-weight="bold" fill="#FFFFFF">4</text><text x="58" y="1016.0" font-weight="bold" font-size="19" fill="#0E5E6F">Obstructif</text><text x="58" y="1039.0" font-size="16" fill="#444">Un obstacle bloque le circuit</text><g transform="translate(0,978)"><path d="M110 110 L 330 110 Q 360 110 360 140 L 360 170 Q 360 200 330 200 L 110 200 Q 80 200 80 170 L 80 140 Q 80 110 110 110 Z" fill="none" stroke="#A8322B" stroke-width="18" stroke-linejoin="round"/>
+<path d="M110 110 L 330 110 Q 360 110 360 140 L 360 170 Q 360 200 330 200 L 110 200 Q 80 200 80 170 L 80 140 Q 80 110 110 110 Z" fill="none" stroke="#E9897D" stroke-width="11" stroke-linejoin="round"/>
+<rect x="250" y="92" width="16" height="36" rx="3" fill="#555"/>
+<path d="M80 135 C 60 110 25 120 30 150 C 35 178 80 200 80 200 C 80 200 125 178 130 150 C 135 120 100 110 80 135 Z" transform="translate(0,-12)" fill="#D98C80" stroke="#7A2E25" stroke-width="2.5"/>
+
+<path d="M150 155 L 274 155" stroke="#0E5E6F" stroke-width="3" marker-end="url(#at)" stroke-dasharray="6 6"/>
+</g>
+<rect x="290" y="1102" width="94" height="60" rx="8" fill="#FFF4D6" stroke="#C9A227" stroke-width="2"/><text x="337" y="1127" text-anchor="middle" font-size="15.5" fill="#6B5410">organes</text>
+<text x="337" y="1147" text-anchor="middle" font-size="15.5" fill="#6B5410">en manque</text><text x="208" y="1125.0" text-anchor="middle" font-size="15" fill="#0E5E6F">débit</text><text x="258" y="1062.0" text-anchor="middle" font-weight="bold" font-size="16" fill="#333">obstacle</text><text x="20" y="1250.0" font-size="15.5" fill="#222">Ex. : embolie pulmonaire, tamponnade</text>
+</svg>

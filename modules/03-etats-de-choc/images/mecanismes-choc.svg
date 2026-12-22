@@ -63,7 +63,7 @@
 <rect x="322" y="126" width="76" height="58" rx="8" fill="#FFF4D6" stroke="#C9A227" stroke-width="2"/>
 <text x="360" y="151" text-anchor="middle" font-size="12" fill="#6B5410">organes</text>
 <text x="360" y="167" text-anchor="middle" font-size="12" fill="#6B5410">en manque</text>
-<path d="M150 155 L 290 155" stroke="#0E5E6F" stroke-width="3" marker-end="url(#at)" stroke-dasharray="0"/>
+<path d="M150 155 L 290 155" stroke="#0E5E6F" stroke-width="3" marker-end="url(#at)" stroke-dasharray="6 6"/>
 <text x="220" y="148" text-anchor="middle" font-size="12" fill="#0E5E6F">débit</text>
 <text x="410" y="105" font-size="13" font-weight="bold" fill="#E4572E" text-anchor="end"></text>
 <text x="20" y="274" font-size="13" fill="#222"><tspan font-weight="bold">Ex. :</tspan> sepsis, anaphylaxie, atteinte médullaire</text>

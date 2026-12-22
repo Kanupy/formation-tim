@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 878" width="400" height="878" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">La fraction d'éjection du ventricule gauche (FEVG) et son codage</title>
+<desc id="d">Le ventricule gauche en fin de remplissage puis en fin de contraction. La FEVG est la part du volume éjectée à chaque battement. Échelle des seuils de la CIM-10 FR : inférieure à 40 % extension 2, de 40 à 49 % extension 1, 50 % et plus extension 0.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#A8322B"/></marker></defs>
+<rect width="400" height="878" rx="10" fill="#FFFFFF"/>
+<text x="200.0" y="32" text-anchor="middle" font-weight="bold" font-size="20" fill="#0E5E6F">La FEVG : ce que le cœur</text>
+<text x="200.0" y="58" text-anchor="middle" font-weight="bold" font-size="20" fill="#0E5E6F">éjecte à chaque battement</text>
+<g transform="translate(100,100) scale(.68)">
+    <path d="M-95 20 C -110 120 -60 230 0 265 C 60 230 110 120 95 20 Z" fill="#D98C80" stroke="#9E4A40" stroke-width="3"/>
+    <path d="M-68 26 C -80 115 -45 200 0 228 C 45 200 80 115 68 26 Z" fill="#F6D5D2" stroke="#A8322B" stroke-width="2"/>
+    <rect x="-40" y="5" width="80" height="22" fill="#FFFFFF"/>
+              </g>
+<g transform="translate(300,100) scale(.68)">
+    <path d="M-80 30 C -92 120 -50 215 0 250 C 50 215 92 120 80 30 Z" fill="#D98C80" stroke="#9E4A40" stroke-width="3"/>
+    <path d="M-38 40 C -45 105 -25 160 0 178 C 25 160 45 105 38 40 Z" fill="#F6D5D2" stroke="#A8322B" stroke-width="2"/>
+    <rect x="-40" y="15" width="80" height="26" fill="#FFFFFF"/>
+    <path d="M0 20 L 0 -20" stroke="#A8322B" stroke-width="5" marker-end="url(#a)"/>
+                  </g>
+<text x="100" y="196.0" text-anchor="middle" font-weight="bold" font-size="17" fill="#A8322B">120 mL</text>
+<text x="300" y="182.0" text-anchor="middle" font-weight="bold" font-size="16" fill="#A8322B">50 mL</text>
+<text x="316" y="92.0" font-weight="bold" font-size="15" fill="#A8322B">70 mL</text>
+<path d="M176 180 H 218" stroke="#A8322B" stroke-width="5" marker-end="url(#a)"/>
+<text x="100" y="304" text-anchor="middle" font-weight="bold" font-size="16" fill="#222">Fin de</text>
+<text x="100" y="324" text-anchor="middle" font-weight="bold" font-size="16" fill="#222">remplissage</text>
+<text x="300" y="304" text-anchor="middle" font-weight="bold" font-size="16" fill="#222">Fin de</text>
+<text x="300" y="324" text-anchor="middle" font-weight="bold" font-size="16" fill="#222">contraction</text>
+<rect x="12" y="346" width="376" height="120" rx="12" fill="#EEF6F7" stroke="#0E5E6F" stroke-width="2"/>
+<text x="200" y="372.0" text-anchor="middle" font-weight="bold" font-size="18" fill="#0E5E6F">(120 − 50) ÷ 120 = 58 %</text>
+<text x="200" y="398" text-anchor="middle" font-size="15" fill="#222">volume éjecté ÷ volume rempli.</text>
+<text x="200" y="419" text-anchor="middle" font-size="15" fill="#222">Normale : environ 55 à 70 %,</text>
+<text x="200" y="440" text-anchor="middle" font-size="15" fill="#222">mesurée en échographie (ETT)</text>
+<text x="200" y="498.0" text-anchor="middle" font-weight="bold" font-size="19" fill="#0E5E6F">Du chiffre au code</text>
+<text x="200" y="522" text-anchor="middle" font-size="15" fill="#444">5e caractère de I50.0-, I50.1-,</text>
+<text x="200" y="542" text-anchor="middle" font-size="15" fill="#444">I11.0-, I13.0- et I13.2-</text>
+<rect x="12" y="556" width="376" height="42" rx="6" fill="#F2B8AE"/><text x="28" y="583.0" font-weight="bold" font-size="18" fill="#7A2318">&lt; 40 %</text><text x="372" y="583.0" text-anchor="end" font-size="17" fill="#7A2318">extension 2</text>
+<rect x="12" y="604" width="376" height="42" rx="6" fill="#F8D9A8"/><text x="28" y="631.0" font-weight="bold" font-size="18" fill="#6A4508">40 à 49 %</text><text x="372" y="631.0" text-anchor="end" font-size="17" fill="#6A4508">extension 1</text>
+<rect x="12" y="652" width="376" height="42" rx="6" fill="#BFE0C5"/><text x="28" y="679.0" font-weight="bold" font-size="18" fill="#1F5A2A">≥ 50 %</text><text x="372" y="679.0" text-anchor="end" font-size="17" fill="#1F5A2A">extension 0</text>
+<rect x="12" y="700" width="376" height="42" rx="6" fill="#E6EAEC"/><text x="28" y="727.0" font-weight="bold" font-size="18" fill="#333">Non chiffrée</text><text x="372" y="727.0" text-anchor="end" font-size="17" fill="#333">extension 9</text>
+<text x="14" y="768" font-size="15" fill="#C2410F">Piège : 40 % pile est « réduite » pour</text>
+<text x="14" y="788" font-size="15" fill="#C2410F">l'ESC, mais extension 1 en CIM-10 FR.</text><text x="14" y="814" font-size="15" fill="#222">Plusieurs FEVG au dossier : retenir la</text>
+<text x="14" y="834" font-size="15" fill="#222">plus basse (consigne de la formation).</text><text x="14" y="860.0" font-size="15" fill="#555">Valeurs illustratives.</text>
+</svg>

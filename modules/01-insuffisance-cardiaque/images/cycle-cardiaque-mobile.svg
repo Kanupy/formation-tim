@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 958" width="400" height="958" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Le cycle cardiaque animé : systole et diastole du ventricule gauche</title>
+<desc id="d">Animation ralentie d'un battement. En systole, le ventricule gauche se contracte, la valve mitrale se ferme, la valve aortique s'ouvre et le sang est éjecté dans l'aorte : le volume du ventricule passe de 120 à 50 mL. En diastole, le ventricule se relâche, la valve aortique se ferme, la valve mitrale s'ouvre et le ventricule se remplit à partir de l'oreillette gauche, qui se contracte en fin de diastole. À droite, l'électrocardiogramme et la courbe de volume du ventricule défilent en même temps.</desc>
+<style>
+.a { animation-duration: 3s; animation-iteration-count: infinite; animation-timing-function: ease-in-out; transform-box: fill-box; }
+    .vg-paroi { animation-name: paroi; transform-origin: 50% 0%; }
+    .vg-cavite { animation-name: cavite; transform-origin: 50% 0%; }
+    .og-cavite { animation-name: oreillette; transform-origin: 50% 100%; }
+    .mit-g { animation-name: mitG; transform-origin: 0% 50%; transform: rotate(75deg); }
+    .mit-d { animation-name: mitD; transform-origin: 100% 50%; transform: rotate(-75deg); }
+    .ao-g { animation-name: aoG; transform-origin: 0% 50%; }
+    .ao-d { animation-name: aoD; transform-origin: 100% 50%; }
+    .fl-rempl { animation-name: rempl; }
+    .fl-eject { animation-name: eject; opacity: 0; }
+    .ph-sys { animation-name: phSys; animation-timing-function: linear; opacity: 0; }
+    .ph-dia { animation-name: phDia; animation-timing-function: linear; }
+    .curseur { animation-name: curseur; animation-timing-function: linear; transform-box: view-box; }
+    @keyframes paroi { 0%, 5% { transform: scale(1, 1); } 35%, 40% { transform: scale(.94, .96); } 70% { transform: scale(.99, .995); } 97%, 100% { transform: scale(1, 1); } }
+    @keyframes cavite { 0%, 5% { transform: scale(1, 1); } 35%, 40% { transform: scale(.6, .8); } 70% { transform: scale(.9, .955); } 85% { transform: scale(.92, .965); } 97%, 100% { transform: scale(1, 1); } }
+    @keyframes oreillette { 0% { transform: scale(1); } 38% { transform: scale(1.1); } 70%, 85% { transform: scale(1); } 94% { transform: scale(.82); } 100% { transform: scale(1); } }
+    @keyframes mitG { 0%, 40% { transform: rotate(0deg); } 46%, 94% { transform: rotate(75deg); } 100% { transform: rotate(0deg); } }
+    @keyframes mitD { 0%, 40% { transform: rotate(0deg); } 46%, 94% { transform: rotate(-75deg); } 100% { transform: rotate(0deg); } }
+    @keyframes aoG { 0%, 5% { transform: rotate(0deg); } 10%, 32% { transform: rotate(-75deg); } 37%, 100% { transform: rotate(0deg); } }
+    @keyframes aoD { 0%, 5% { transform: rotate(0deg); } 10%, 32% { transform: rotate(75deg); } 37%, 100% { transform: rotate(0deg); } }
+    @keyframes rempl { 0%, 40% { opacity: 0; } 46%, 92% { opacity: 1; } 98%, 100% { opacity: 0; } }
+    @keyframes eject { 0%, 5% { opacity: 0; } 10%, 30% { opacity: 1; } 36%, 100% { opacity: 0; } }
+    @keyframes phSys { 0%, 36% { opacity: 1; } 37.5%, 100% { opacity: 0; } }
+    @keyframes phDia { 0%, 36% { opacity: 0; } 37.5%, 100% { opacity: 1; } }
+    @keyframes curseur { from { transform: translateX(0); } to { transform: translateX(380px); } }
+    @media (prefers-reduced-motion: reduce) { .a { animation: none !important; } }
+</style>
+<defs><marker id="fl" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#E4572E"/></marker></defs>
+<rect width="400" height="958" rx="10" fill="#FFFFFF"/>
+<text x="200.0" y="32" text-anchor="middle" font-weight="bold" font-size="20" fill="#0E5E6F">Un battement, au ralenti</text>
+<text x="200.0" y="56" text-anchor="middle" font-size="15" fill="#555">Le cœur gauche, vu en coupe</text>
+<g class="a ph-sys"><rect x="12" y="74" width="376" height="72" rx="10" fill="#FCE3DC" stroke="#E4572E" stroke-width="2"/><text x="200" y="102.0" text-anchor="middle" font-weight="bold" font-size="19" fill="#B5401F">SYSTOLE : contraction</text><text x="200" y="130.0" text-anchor="middle" font-size="16" fill="#222">Le ventricule éjecte</text></g>
+<g class="a ph-dia"><rect x="12" y="74" width="376" height="72" rx="10" fill="#E3F1F3" stroke="#0E5E6F" stroke-width="2"/><text x="200" y="102.0" text-anchor="middle" font-weight="bold" font-size="19" fill="#0E5E6F">DIASTOLE : relâchement</text><text x="200" y="130.0" text-anchor="middle" font-size="16" fill="#222">Le ventricule se remplit</text></g>
+<g transform="translate(-2,98) scale(.8)"><!-- parois -->
+    <path class="a vg-paroi" d="M128 208 C 116 330 178 462 250 508 C 322 462 384 330 372 208 Z" fill="#D98C80" stroke="#9E4A40" stroke-width="3"/>
+    <ellipse cx="195" cy="148" rx="78" ry="58" fill="#D98C80" stroke="#9E4A40" stroke-width="3"/>
+    <path d="M288 212 L 288 120 C 288 92 300 84 320 84 C 340 84 352 92 352 120 L 352 212 Z" fill="#D98C80" stroke="#9E4A40" stroke-width="3"/>
+    <!-- cavités -->
+    <path class="a vg-cavite" d="M158 214 C 150 322 200 428 250 466 C 300 428 350 322 342 214 Z" fill="#F6D5D2" stroke="#A8322B" stroke-width="2"/>
+    <ellipse class="a og-cavite" cx="195" cy="150" rx="62" ry="44" fill="#F6D5D2" stroke="#A8322B" stroke-width="2"/>
+    <rect x="163" y="180" width="64" height="38" fill="#F6D5D2"/>
+    <rect x="298" y="96" width="44" height="122" rx="18" fill="#F6D5D2"/>
+    <!-- valves -->
+    <g stroke="#0E5E6F" stroke-width="6" stroke-linecap="round">
+      <line class="a mit-g" x1="164" y1="212" x2="195" y2="212"/>
+      <line class="a mit-d" x1="195" y1="212" x2="226" y2="212"/>
+      <line class="a ao-g" x1="299" y1="210" x2="320" y2="210"/>
+      <line class="a ao-d" x1="320" y1="210" x2="341" y2="210"/>
+    </g>
+    <!-- flux -->
+    <path class="a fl-rempl" d="M195 160 L 195 300" stroke="#E4572E" stroke-width="7" fill="none" marker-end="url(#fl)"/>
+    <path class="a fl-eject" d="M320 330 L 320 110" stroke="#E4572E" stroke-width="7" fill="none" marker-end="url(#fl)"/>
+    </g>
+<text x="8" y="182" font-weight="bold" font-size="16" fill="#222">Oreillette</text>
+<text x="8" y="202" font-weight="bold" font-size="16" fill="#222">gauche</text>
+<text x="296" y="182.0" font-weight="bold" font-size="16" fill="#222">Aorte</text>
+<text x="8" y="272" font-size="15" fill="#0E5E6F">valve</text>
+<text x="8" y="291" font-size="15" fill="#0E5E6F">mitrale</text>
+<text x="310" y="262" font-size="15" fill="#0E5E6F">valve</text>
+<text x="310" y="281" font-size="15" fill="#0E5E6F">aortique</text>
+<text x="198" y="416.0" text-anchor="middle" font-weight="bold" font-size="20" fill="#A8322B">VG</text>
+<path d="M62 276 L 122 270 M 306 262 L 278 266" stroke="#0E5E6F" stroke-width="1.5"/>
+<text x="12" y="540.0" font-weight="bold" font-size="16" fill="#0E5E6F">L'ECG et le volume du VG, ensemble</text>
+<g transform="translate(-550,374)"><rect x="560" y="178" width="133" height="318" fill="#FCE3DC" opacity=".55"/>
+  <rect x="693" y="178" width="247" height="318" fill="#E3F1F3" opacity=".7"/>
+    
+    <path d="M560 250 L 562 250 L 565 256 L 569 196 L 573 266 L 577 250 L 640 250 Q 662 222 684 250 L 885 250 Q 897 236 909 250 L 940 250" fill="none" stroke="#222" stroke-width="2.2"/>
+      
+      <line x1="560" y1="330" x2="940" y2="330" stroke="#999" stroke-dasharray="4 4"/>
+  <line x1="560" y1="470" x2="940" y2="470" stroke="#999" stroke-dasharray="4 4"/>
+      <path d="M560 330 L 579 330 C 612 334 652 462 693 470 L 712 470 C 742 470 790 374 826 360 C 852 352 870 351 883 350 C 900 349 915 332 929 330 L 940 330" fill="none" stroke="#A8322B" stroke-width="3"/>
+  <path d="M932 336 L 932 464" stroke="#A8322B" stroke-width="1.5" marker-start="url(#fl)" marker-end="url(#fl)"/>
+        
+  <line class="a curseur" x1="560" y1="178" x2="560" y2="496" stroke="#E4572E" stroke-width="3"/>
+
+  </g>
+<text x="34" y="572.0" font-size="15" fill="#444">QRS</text><text x="112" y="590.0" text-anchor="middle" font-size="15" fill="#444">T</text><text x="347" y="592.0" text-anchor="middle" font-size="15" fill="#444">P</text><text x="150" y="582.0" font-weight="bold" font-size="15" fill="#444">ECG</text><text x="160" y="694.0" font-size="15" fill="#444">120 mL : plein</text><text x="20" y="838.0" font-size="15" fill="#444">50 mL</text><text x="372" y="790.0" text-anchor="end" font-size="15" fill="#A8322B">70 mL éjectés :</text><text x="372" y="812.0" text-anchor="end" font-weight="bold" font-size="16" fill="#A8322B">FEVG = 58 %</text><text x="76" y="892.0" text-anchor="middle" font-weight="bold" font-size="16" fill="#B5401F">Systole</text><text x="266" y="892.0" text-anchor="middle" font-weight="bold" font-size="16" fill="#0E5E6F">Diastole</text>
+<text x="14" y="924" font-size="15" fill="#444">En vrai, un battement dure 0,8 s au</text>
+<text x="14" y="944" font-size="15" fill="#444">repos ; ici 3 s. Valeurs illustratives.</text>
+</svg>

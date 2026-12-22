@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 640" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" role="img" aria-labelledby="t d">
 <title id="t">Le néphron et les trois mécanismes de l'insuffisance rénale aiguë</title>
-<desc id="d">Schéma simplifié d'un néphron. À gauche, le sang arrive par l'artère jusqu'au glomérule, qui le filtre. Le tubule récupère l'eau et le sel utiles, puis l'urine rejoint l'uretère et la vessie. Trois zones encadrées : avant le rein, l'insuffisance rénale fonctionnelle (trop peu de sang arrive, code R39.2) ; dans le rein, l'insuffisance rénale organique (le filtre ou le tube est abîmé, codes N17) ; après le rein, l'insuffisance rénale obstructive (l'urine ne s'écoule plus : code de l'obstacle et N17.9, à valider).</desc>
+<desc id="d">Schéma simplifié d'un néphron. À gauche, le sang arrive par l'artère jusqu'au glomérule, qui le filtre. Le tubule récupère l'eau et le sel utiles, puis l'urine rejoint l'uretère et la vessie. Trois zones encadrées : avant le rein, l'insuffisance rénale fonctionnelle (trop peu de sang arrive, code R39.2) ; dans le rein, l'insuffisance rénale organique (le filtre ou le tube est abîmé, codes N17) ; après le rein, l'insuffisance rénale obstructive (l'urine ne s'écoule plus : code de la cause de l'obstacle, N13.- et N17.-).</desc>
 <defs>
 <marker id="fl" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0E5E6F"/></marker>
 <marker id="fr" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#C0392B"/></marker>
@@ -24,7 +24,7 @@
 <text x="95" y="301" text-anchor="middle" font-size="13" fill="#333">sanguin</text>
 <path d="M135 220 L 330 220" stroke="#C0392B" stroke-width="14" stroke-linecap="round"/>
 <path d="M150 220 L 300 220" stroke="#FFFFFF" stroke-width="2" stroke-dasharray="10 10" marker-end="url(#fr)"/>
-<text x="215" y="200" text-anchor="middle" font-size="13" fill="#333">sang qui arrive</text>
+<text x="196" y="200" text-anchor="middle" font-size="13" fill="#333">sang qui arrive</text>
 
 <!-- Glomérule dans sa capsule -->
 <path d="M330 160 A62 62 0 1 0 330 282" fill="none" stroke="#0E5E6F" stroke-width="5"/>
@@ -73,5 +73,5 @@
 <text x="820" y="520" text-anchor="middle" font-size="14" fill="#FFFFFF">L'urine ne s'écoule plus :</text>
 <text x="820" y="540" text-anchor="middle" font-size="14" fill="#FFFFFF">prostate, calculs,</text>
 <text x="820" y="560" text-anchor="middle" font-size="14" fill="#FFFFFF">tumeur du pelvis</text>
-<text x="820" y="600" text-anchor="middle" font-size="17" font-weight="bold" fill="#FFFFFF">obstacle + N17.9 (à valider)</text>
+<text x="820" y="600" text-anchor="middle" font-size="17" font-weight="bold" fill="#FFFFFF">cause + N13.- + N17.-</text>
 </svg>

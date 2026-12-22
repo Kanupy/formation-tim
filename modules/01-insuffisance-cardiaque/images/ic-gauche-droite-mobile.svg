@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 1162" width="400" height="1162" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Signes de l'insuffisance cardiaque gauche et droite</title>
+<desc id="d">À gauche, l'insuffisance cardiaque gauche : le sang reflue vers les poumons (dyspnée, crépitants, œdème aigu du poumon). À droite, l'insuffisance cardiaque droite : le sang reflue vers les veines (turgescence jugulaire, foie cardiaque, ascite, œdèmes des membres inférieurs).</desc>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#E4572E"/></marker>
+    <g id="corps">
+      <circle cx="0" cy="0" r="36" fill="#F3E6DA" stroke="#8C7A6B" stroke-width="2"/>
+      <rect x="-14" y="33" width="28" height="26" fill="#F3E6DA" stroke="#8C7A6B" stroke-width="2"/>
+      <path d="M-78 62 Q 0 50 78 62 Q 92 66 92 84 L 84 300 Q 80 320 60 322 L -60 322 Q -80 320 -84 300 L -92 84 Q -92 66 -78 62 Z" fill="#F3E6DA" stroke="#8C7A6B" stroke-width="2"/>
+      <path d="M-92 80 L -118 250 Q -120 262 -108 262 L -98 262 Q -90 260 -89 250 L -80 120" fill="#F3E6DA" stroke="#8C7A6B" stroke-width="2"/>
+      <path d="M92 80 L 118 250 Q 120 262 108 262 L 98 262 Q 90 260 89 250 L 80 120" fill="#F3E6DA" stroke="#8C7A6B" stroke-width="2"/>
+      <path d="M-58 320 L -54 470 Q -54 478 -46 478 L -18 478 Q -10 478 -10 470 L -6 320" fill="#F3E6DA" stroke="#8C7A6B" stroke-width="2"/>
+      <path d="M58 320 L 54 470 Q 54 478 46 478 L 18 478 Q 10 478 10 470 L 6 320" fill="#F3E6DA" stroke="#8C7A6B" stroke-width="2"/>
+      <!-- poumons -->
+      <path d="M-14 90 C -40 88 -66 110 -68 160 C -70 200 -60 222 -40 222 C -20 222 -14 200 -14 170 Z" fill="#F7C9CC" stroke="#B5737A" stroke-width="2"/>
+      <path d="M14 90 C 40 88 66 110 68 160 C 70 200 60 222 40 222 C 20 222 14 200 14 170 Z" fill="#F7C9CC" stroke="#B5737A" stroke-width="2"/>
+      <!-- cœur -->
+      <path d="M8 176 C 8 160 30 158 34 172 C 38 158 60 160 58 178 C 56 200 34 214 28 222 C 20 212 8 198 8 176 Z" fill="#D98C80" stroke="#9E4A40" stroke-width="2" transform="translate(-22,0)"/>
+      <!-- foie (à gauche de l'image = droite du patient) -->
+      <path d="M-70 236 C -40 226 10 228 20 238 C 10 254 -30 262 -66 258 Z" fill="#C9A27E" stroke="#8C6A4E" stroke-width="2"/>
+    </g></defs>
+<rect width="400" height="1162" rx="10" fill="#FFFFFF"/>
+<text x="200.0" y="32" text-anchor="middle" font-weight="bold" font-size="20" fill="#0E5E6F">Où s'accumule le sang</text>
+<text x="200.0" y="58" text-anchor="middle" font-weight="bold" font-size="20" fill="#0E5E6F">quand le cœur faiblit ?</text>
+<rect x="8" y="74" width="384" height="474" rx="12" fill="#FDF3F2" stroke="#A8322B" stroke-width="2"/><text x="200" y="104.0" text-anchor="middle" font-weight="bold" font-size="19" fill="#A8322B">IC GAUCHE → les poumons</text><svg x="8" y="112" width="384" height="256" viewBox="8 112 384 256"><g transform="translate(-86,34) scale(0.78)"><use href="#corps" x="255" y="150"/>
+  <!-- œdème pulmonaire : liquide dans les alvéoles -->
+  <g fill="#4A78B5" opacity="0.85">
+    <path d="M187 335 C 195 330 215 330 227 336 L 227 362 C 220 372 200 372 192 366 Z"/>
+    <path d="M283 335 C 295 330 315 330 323 336 L 318 366 C 310 372 290 372 283 362 Z"/>
+    <circle cx="205" cy="300" r="4"/><circle cx="215" cy="318" r="3.5"/><circle cx="197" cy="318" r="3"/>
+    <circle cx="300" cy="300" r="4"/><circle cx="292" cy="318" r="3.5"/><circle cx="310" cy="318" r="3"/>
+  </g>
+  <!-- VG défaillant et reflux -->
+  <circle cx="279" cy="351" r="12" fill="none" stroke="#E4572E" stroke-width="3" stroke-dasharray="5 3"/>
+  <path d="M276 334 C 280 305 290 285 300 280" stroke="#E4572E" stroke-width="4" fill="none" marker-end="url(#ar)"/>
+  </g></svg>
+<path d="M238 195 L 148.0 268.0" stroke="#777" stroke-width="1.3"/><circle cx="148.0" cy="268.0" r="2.8" fill="#444"/><text x="243" y="200" font-size="16" fill="#222">Crépitants à</text>
+<text x="243" y="220" font-size="16" fill="#222">l'auscultation</text>
+<path d="M238 257 L 151.9 310.9" stroke="#777" stroke-width="1.3"/><circle cx="151.9" cy="310.9" r="2.8" fill="#444"/><text x="243" y="262" font-size="16" fill="#222">Liquide dans les</text>
+<text x="243" y="282" font-size="16" fill="#222">alvéoles = OAP</text>
+<path d="M238 319 L 131.6 307.8" stroke="#777" stroke-width="1.3"/><circle cx="131.6" cy="307.8" r="2.8" fill="#444"/><text x="243" y="324" font-size="16" fill="#222">Ventricule gauche</text>
+<text x="243" y="344" font-size="16" fill="#222">défaillant</text>
+<text x="24" y="396.0" font-weight="bold" font-size="17" fill="#A8322B">Signes</text><text x="24" y="422" font-size="16" fill="#222">• Essoufflement à l'effort, puis au repos</text>
+<text x="24" y="447" font-size="16" fill="#222">• Orthopnée : doit dormir assis</text>
+<text x="24" y="472" font-size="16" fill="#222">• Toux nocturne</text><text x="24" y="514.0" font-weight="bold" font-size="18" fill="#A8322B">Code : I50.1-</text><text x="24" y="536.0" font-size="15" fill="#555">(insuffisance ventriculaire gauche)</text>
+<rect x="8" y="562" width="384" height="462" rx="12" fill="#F1F5FB" stroke="#2F5F9E" stroke-width="2"/><text x="200" y="592.0" text-anchor="middle" font-weight="bold" font-size="19" fill="#2F5F9E">IC DROITE → les veines</text><g transform="translate(-468,524) scale(0.78)"><use href="#corps" x="745" y="150"/>
+  <!-- jugulaire turgescente -->
+  <path d="M736 186 C 733 196 733 204 736 212" stroke="#2F5F9E" stroke-width="7" fill="none" stroke-linecap="round"/>
+  <!-- foie augmenté -->
+  <path d="M672 382 C 700 370 760 372 772 386 C 760 410 715 420 676 414 Z" fill="#B08560" stroke="#6E4E34" stroke-width="2.5"/>
+  <!-- ascite -->
+  <path d="M672 430 Q 745 470 818 430 L 820 450 Q 818 470 800 472 L 690 472 Q 672 470 670 450 Z" fill="#4A78B5" opacity="0.35"/>
+  <!-- œdèmes des membres inférieurs -->
+  <g fill="#4A78B5" opacity="0.45">
+    <path d="M685 560 C 678 590 682 622 690 628 L 728 628 C 738 622 740 590 735 560 Z"/>
+    <path d="M805 560 C 812 590 808 622 800 628 L 762 628 C 752 622 750 590 755 560 Z"/>
+  </g>
+  <!-- VD défaillant -->
+  <circle cx="738" cy="348" r="13" fill="none" stroke="#E4572E" stroke-width="3" stroke-dasharray="5 3"/>
+  </g>
+<path d="M238 645 L 106.1 680.0" stroke="#777" stroke-width="1.3"/><circle cx="106.1" cy="680.0" r="2.8" fill="#444"/><text x="243" y="650" font-size="16" fill="#222">Turgescence</text>
+<text x="243" y="670" font-size="16" fill="#222">jugulaire</text>
+<path d="M238 725 L 107.6 795.4" stroke="#777" stroke-width="1.3"/><circle cx="107.6" cy="795.4" r="2.8" fill="#444"/><text x="243" y="730" font-size="16" fill="#222">Ventricule droit</text>
+<text x="243" y="750" font-size="16" fill="#222">défaillant</text>
+<path d="M238 803 L 124.8 828.2" stroke="#777" stroke-width="1.3"/><circle cx="124.8" cy="828.2" r="2.8" fill="#444"/><text x="243" y="808" font-size="16" fill="#222">Foie cardiaque</text>
+<path d="M238 867 L 156.0 878.9" stroke="#777" stroke-width="1.3"/><circle cx="156.0" cy="878.9" r="2.8" fill="#444"/><text x="243" y="872" font-size="16" fill="#222">Ascite</text>
+<path d="M238 945 L 156.0 992.0" stroke="#777" stroke-width="1.3"/><circle cx="156.0" cy="992.0" r="2.8" fill="#444"/><text x="243" y="950" font-size="16" fill="#222">Œdèmes des</text>
+<text x="243" y="970" font-size="16" fill="#222">jambes (godet)</text>
+<text x="200" y="1054" text-anchor="middle" font-weight="bold" font-size="16.5" fill="#0E5E6F">IC globale (congestive) = signes</text>
+<text x="200" y="1077" text-anchor="middle" font-weight="bold" font-size="16.5" fill="#0E5E6F">gauches + signes droits → I50.0-</text><text x="14" y="1108" font-size="15" fill="#444">L'IC droite est le plus souvent la suite</text>
+<text x="14" y="1128" font-size="15" fill="#444">d'une IC gauche. Isolée et d'origine</text>
+<text x="14" y="1148" font-size="15" fill="#444">pulmonaire : I27.- ou I26.0.</text>
+</svg>

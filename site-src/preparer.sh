@@ -58,6 +58,18 @@ for p in pathlib.Path("build-docs/modules").glob("[0-9]*/*.md"):
         s = f'---\nhide:\n  - toc\n---\n\n{titre}\n\n<div class="tim-memo" markdown="1">\n{corps}\n</div>\n'
     p.write_text(s, encoding="utf-8")
 PY
+# Dessins : si images/x-mobile.svg existe, les téléphones l'affichent à la place de images/x.svg.
+python3 - <<'PY'
+import pathlib, re
+for p in pathlib.Path("build-docs/modules").glob("[0-9]*/*.md"):
+    def deux_versions(m):
+        if not (p.parent / f"images/{m[1]}-mobile.svg").is_file():
+            return m[0]
+        # Une page x.md est servie dans le dossier x/ : le chemin écrit en HTML remonte d'un cran.
+        return f'<picture><source media="(max-width: 600px)" srcset="../images/{m[1]}-mobile.svg">{m[0]}</picture>'
+    s = p.read_text(encoding="utf-8")
+    p.write_text(re.sub(r"!\[[^\]]*\]\(images/([\w-]+)\.svg\)", deux_versions, s), encoding="utf-8")
+PY
 # Date de dernière mise à jour, tirée de l'historique git (automatique pour tout module) :
 # - sous le titre du README de chaque module : dernier commit touchant le dossier du module ;
 # - en bas de chaque page : dernier commit touchant le fichier source.

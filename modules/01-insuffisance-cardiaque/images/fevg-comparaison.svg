@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 600" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" role="img" aria-labelledby="t d">
   <title id="t">Trois ventricules gauches qui battent : normal, FEVG réduite, FEVG préservée</title>
-  <desc id="d">Animation : trois ventricules gauches battent en même temps. Le ventricule normal se vide d'environ 58 % de son volume. Le ventricule dilaté à paroi fine bouge à peine : il n'éjecte qu'environ 25 % de son volume (insuffisance cardiaque à FEVG réduite, extension 2). Le ventricule à paroi épaisse et petite cavité se contracte bien, FEVG environ 57 %, mais il se remplit lentement et mal (insuffisance cardiaque à FEVG préservée, extension 0).</desc>
+  <desc id="d">Animation : trois ventricules gauches battent en même temps. Le ventricule normal se vide d'environ 58 % de son volume. Le ventricule dilaté à paroi fine bouge à peine : il n'éjecte qu'environ 25 % de son volume (insuffisance cardiaque à FEVG réduite, extension 2). Le ventricule à paroi épaisse et petite cavité se contracte bien, FEVG environ 57 %, mais il se remplit lentement et mal (insuffisance cardiaque à FEVG préservée, extension 0). À côté de chacun, une jauge montre le volume de sang dans le ventricule.</desc>
   <style>
     .a { animation-duration: 3s; animation-iteration-count: infinite; animation-timing-function: ease-in-out; transform-box: fill-box; transform-origin: 50% 0%; }
     .paroi { animation-name: paroi; }
@@ -13,11 +13,17 @@
     @keyframes cavN { 0%, 5% { transform: scale(1, 1); } 35%, 40% { transform: scale(.6, .8); } 70% { transform: scale(.9, .955); } 85% { transform: scale(.92, .965); } 97%, 100% { transform: scale(1, 1); } }
     @keyframes cavR { 0%, 5% { transform: scale(1, 1); } 35%, 40% { transform: scale(.86, .93); } 70% { transform: scale(.97, .985); } 97%, 100% { transform: scale(1, 1); } }
     @keyframes cavP { 0%, 5% { transform: scale(1, 1); } 35%, 40% { transform: scale(.6, .8); } 70% { transform: scale(.7, .85); } 85% { transform: scale(.76, .88); } 97%, 100% { transform: scale(1, 1); } }
+.jau-n { animation-name: jauN; transform-origin: 50% 100%; }
+@keyframes jauN { 0%, 5% { transform: scaleY(1); } 35%, 40% { transform: scaleY(0.417); } 70% { transform: scaleY(0.8); } 85% { transform: scaleY(0.86); } 97%, 100% { transform: scaleY(1); } }
+.jau-r { animation-name: jauR; transform-origin: 50% 100%; }
+@keyframes jauR { 0%, 5% { transform: scaleY(1); } 35%, 40% { transform: scaleY(0.750); } 70% { transform: scaleY(0.93); } 85% { transform: scaleY(0.95); } 97%, 100% { transform: scaleY(1); } }
+.jau-p { animation-name: jauP; transform-origin: 50% 100%; }
+@keyframes jauP { 0%, 5% { transform: scaleY(1); } 35%, 40% { transform: scaleY(0.429); } 70% { transform: scaleY(0.56); } 85% { transform: scaleY(0.66); } 97%, 100% { transform: scaleY(1); } }
     @media (prefers-reduced-motion: reduce) { .a { animation: none !important; } }
   </style>
   <rect width="1000" height="600" rx="18" fill="#FFFFFF"/>
   <text x="500" y="38" text-anchor="middle" font-size="24" font-weight="bold" fill="#0E5E6F">Trois ventricules, trois façons de battre</text>
-  <text x="500" y="62" text-anchor="middle" font-size="14" fill="#555">Ventricule gauche en coupe longitudinale schématique, animation ralentie et synchronisée</text>
+  <text x="500" y="62" text-anchor="middle" font-size="14" fill="#555">Ventricule gauche en coupe longitudinale schématique, animation ralentie. Jauge : volume de sang dans le ventricule, en mL</text>
 
   <!-- Normal -->
   <g transform="translate(170,100)">
@@ -56,4 +62,5 @@
   <rect x="60" y="518" width="880" height="62" rx="10" fill="#EEF6F7" stroke="#0E5E6F"/>
   <text x="500" y="543" text-anchor="middle" font-size="14.5" fill="#222">« FEVG préservée » ne veut pas dire « cœur normal » : un bon pourcentage d'un petit volume.</text>
   <text x="500" y="565" text-anchor="middle" font-size="13.5" fill="#555">Barre sarcelle = plan des valves (base du cœur). Valeurs illustratives ; pour le codage, seule compte la FEVG chiffrée.</text>
+<g><rect x="288" y="106" width="14" height="240" rx="3" fill="#EEF2F3" stroke="#9AA9AD"/><rect class="a jau-n" x="289.5" y="226.0" width="11" height="120.0" fill="#A8322B"/><path d="M288 226.0 h19" stroke="#222" stroke-width="1.5"/><text x="309" y="231.0" font-size="14" fill="#222">120</text><path d="M288 296.0 h19" stroke="#222" stroke-width="1.5"/><text x="309" y="301.0" font-size="14" fill="#222">50</text></g><g><rect x="650" y="106" width="14" height="240" rx="3" fill="#EEF2F3" stroke="#9AA9AD"/><rect class="a jau-r" x="651.5" y="126.0" width="11" height="220.0" fill="#A8322B"/><path d="M650 126.0 h19" stroke="#222" stroke-width="1.5"/><text x="671" y="131.0" font-size="14" fill="#222">220</text><path d="M650 181.0 h19" stroke="#222" stroke-width="1.5"/><text x="671" y="186.0" font-size="14" fill="#222">165</text></g><g><rect x="944" y="106" width="14" height="240" rx="3" fill="#EEF2F3" stroke="#9AA9AD"/><rect class="a jau-p" x="945.5" y="276.0" width="11" height="70.0" fill="#A8322B"/><path d="M944 276.0 h19" stroke="#222" stroke-width="1.5"/><text x="965" y="281.0" font-size="14" fill="#222">70</text><path d="M944 316.0 h19" stroke="#222" stroke-width="1.5"/><text x="965" y="321.0" font-size="14" fill="#222">30</text></g>
 </svg>

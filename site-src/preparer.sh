@@ -63,6 +63,9 @@ python3 - <<'PY'
 import pathlib, re
 for p in pathlib.Path("build-docs/modules").glob("[0-9]*/*.md"):
     def deux_versions(m):
+        # Dessin animé : schemas.js lui ajoute un bouton « Pause ».
+        if "@keyframes" in (p.parent / f"images/{m[1]}.svg").read_text(encoding="utf-8"):
+            m = {0: m[0] + '{ data-anime="1" }', 1: m[1]}
         if not (p.parent / f"images/{m[1]}-mobile.svg").is_file():
             return m[0]
         # Une page x.md est servie dans le dossier x/ : le chemin écrit en HTML remonte d'un cran.

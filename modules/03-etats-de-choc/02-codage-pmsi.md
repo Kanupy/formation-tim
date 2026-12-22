@@ -73,18 +73,18 @@ Chaque défaillance **prise en charge** (définition du DAS : prise en charge di
 | Insuffisance rénale aiguë avec **nécrose tubulaire** | **N17.0** | **4** |
 | Insuffisance rénale aiguë sans précision | **N17.9** | 3 |
 | Insuffisance respiratoire aiguë (type I hypoxique / II hypercapnique / non précisé) | **J96.00 / J96.01 / J96.09** | 3 |
-| Syndrome de détresse respiratoire aiguë (SDRA) | **J80** | non CMA |
+| Syndrome de détresse respiratoire aiguë (SDRA) | **J80** | **4** |
 | Insuffisance hépatique aiguë (« foie de choc ») | **K72.0** | 3 |
 | Coagulation intravasculaire disséminée | **D65** | 3 |
 | Anémie posthémorragique aiguë | **D62** | 2 |
 | Arrêt cardiaque réanimé avec succès | **I46.0** | 3 |
 | Coma | **R40.28** | 3 |
-| Acidose (lactique, métabolique) | **E87.2** | non CMA |
+| Acidose (lactique, métabolique) | **E87.2** | 2 |
 | Syndrome de réponse inflammatoire systémique d'origine **non infectieuse** avec défaillance d'organe (pancréatite grave, brûlures, polytraumatisme) | **R65.3** | 3 |
 
 > 💡 La **nécrose tubulaire aiguë** (N17.0, niveau 4) est fréquente après un choc. Si le néphrologue ou le réanimateur l'écrit, ne pas se contenter de N17.9 (niveau 3).
 
-> 💡 **SDRA** : J80 n'est pas une CMA, alors que l'insuffisance respiratoire aiguë J96.0- en est une (niveau 3). Si le dossier décrit les deux, coder les deux.
+> 💡 **SDRA** : J80 est une CMA de **niveau 4**, contre 3 pour l'insuffisance respiratoire aiguë J96.0-. Si le dossier décrit les deux, coder les deux.
 
 ## 2.4 Le diagnostic principal (DP)
 

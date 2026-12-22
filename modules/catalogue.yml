@@ -54,9 +54,18 @@
       - "catégorie : choc, non classé ailleurs"
       - "sous-catégorie : choc hypovolémique (dont hémorragique)"
 
-- titre: Insuffisance rénale aiguë et chronique
+- numero: "04"
+  titre: Insuffisance rénale aiguë et chronique
   domaine: Néphrologie
   resume: Lire créatinine et DFG, coder les stades de l'IRC et l'insuffisance rénale aiguë.
+  dossier: 04-insuffisance-renale
+  duree: 3 h 30
+  etat: Version 1, à relire
+  exemple:
+    code: ["N18", ".4"]
+    parties:
+      - "catégorie : maladie rénale chronique"
+      - "sous-catégorie : stade 4 (DFG de 15 à 29 mL/min)"
 
 - numero: "05"
   titre: Anémies

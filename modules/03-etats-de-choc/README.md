@@ -2,7 +2,7 @@
 
 **Public** : TIM débutants à confirmés · **Durée estimée** : 3 h 30 (1 h 15 physiopathologie, 1 h 15 codage, 1 h cas pratiques) · **Prérequis** : notions de base du PMSI MCO (RUM, DP, DR, DAS, GHM, niveaux de sévérité) ; le [module 01 Insuffisance cardiaque](../01-insuffisance-cardiaque/README.md) est conseillé (débit cardiaque, FEVG).
 
-> Le **sepsis** et le **choc septique** feront l'objet d'un module à part. Ils ne sont cités ici que pour les situer parmi les autres chocs.
+> Le **sepsis** et le **choc septique** sont traités dans le [module 06](../06-sepsis/README.md). Ils ne sont cités ici que pour les situer parmi les autres chocs.
 
 ## Objectifs pédagogiques
 

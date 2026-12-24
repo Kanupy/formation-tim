@@ -27,6 +27,7 @@ Chaque module associe :
 | 03 | [États de choc](modules/03-etats-de-choc/) | 2026 |
 | 04 | [Insuffisance rénale aiguë et chronique](modules/04-insuffisance-renale/) | 2026 (dialyse : 2027) |
 | 05 | [Anémies](modules/05-anemies/) | 2026 |
+| 06 | [Sepsis et choc septique](modules/06-sepsis/) | 2026 (textes 2027 vérifiés) |
 
 ## Utilisation
 

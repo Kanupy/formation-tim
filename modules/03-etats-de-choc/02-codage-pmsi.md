@@ -10,7 +10,7 @@ La catégorie **R57 Choc, non classé ailleurs** (chapitre XVIII) ne sert que po
 |---|---|---|
 | **R57.0** | Choc cardiogénique | |
 | **R57.1** | Choc hypovolémique | Inclut le **choc hémorragique** (CoCoA) |
-| **R57.2** | Choc septique | Toujours associé au code du sepsis : voir le futur module sepsis |
+| **R57.2** | Choc septique | Toujours associé au code du sepsis : voir le [module 06](../06-sepsis/02-codage-pmsi.md) |
 | **R57.8** | Autres chocs | Choc endotoxique |
 | **R57.9** | Choc, sans précision | Insuffisance circulatoire périphérique SAI ; **collapsus cardiovasculaire** (exclusion de I95) |
 

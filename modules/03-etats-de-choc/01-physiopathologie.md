@@ -68,7 +68,7 @@ Le cœur et le volume sont normaux au départ, mais les vaisseaux se **dilatent*
 
 | Type | Cause | Particularités |
 |---|---|---|
-| **Septique** | Infection grave (sepsis) | Le plus fréquent des chocs en réanimation. **Traité dans un module à part.** |
+| **Septique** | Infection grave (sepsis) | Le plus fréquent des chocs en réanimation. **Traité dans le [module 06](../06-sepsis/01-physiopathologie.md).** |
 | **Anaphylactique** | Allergie grave : médicament (antibiotique, curare, produit de contraste iodé), aliment (arachide, fruits à coque), piqûre d'hyménoptère (guêpe, abeille, frelon) | Début brutal, urticaire, gonflement du visage et de la gorge (œdème de Quincke), bronchospasme. **Traitement : adrénaline.** Le dosage de la **tryptase** confirme a posteriori |
 | **Neurogénique** (médullaire) | Atteinte haute de la moelle épinière (traumatisme du rachis cervical) | Tension basse avec **pouls lent** |
 | **Insuffisance surrénale aiguë** | Manque brutal de cortisol (crise addisonienne) | Tension basse résistant aux traitements, corrigée par l'hydrocortisone |

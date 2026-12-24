@@ -81,3 +81,16 @@
     parties:
       - "catégorie : anémie par carence en fer"
       - "sous-catégorie : secondaire à une perte de sang chronique"
+
+- numero: "06"
+  titre: Sepsis et choc septique
+  domaine: Réanimation et urgences
+  resume: Distinguer infection, sepsis et choc septique, choisir le code selon le germe et le bon DP.
+  dossier: 06-sepsis
+  duree: 3 h 30
+  etat: Référentiels 2026, textes 2027 vérifiés
+  exemple:
+    code: ["A41", ".5"]
+    parties:
+      - "catégorie : autres sepsis"
+      - "sous-catégorie : autres germes Gram négatif (dont E. coli)"

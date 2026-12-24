@@ -25,7 +25,7 @@
 - **FA en DAS d'un DP I50** : à coder, mais elle ne compte pas comme CMA (liste n° 620).
 - **Infarctus compliqué d'insuffisance cardiaque** : DP I21.-, I50.- en DAS.
 - **Racine 05M09** : l'âge ne joue pas sur le niveau ; GHM de très courte durée de 0 à 2 jours.
-- 📌 *Règles de l'établissement* : plusieurs FEVG au dossier, retenir la **plus basse** ; choc motif d'admission en **réanimation**, DP R57.0.
+- 📌 *Règles de l'établissement* : plusieurs FEVG au dossier, retenir la **plus basse** ; choc motif d'admission en **soins critiques**, DP R57.0.
 
 ## Les questions à poser au médecin
 

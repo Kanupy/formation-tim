@@ -12,7 +12,7 @@
 - reconnaître dans un dossier les **quatre mécanismes** : hypovolémique (dont hémorragique), cardiogénique, distributif (dont anaphylactique) et obstructif ;
 - choisir le bon code : catégorie **R57**, ou l'un des nombreux codes **hors R57** (choc anaphylactique, traumatique, postopératoire, anesthésique, obstétrical…) ;
 - coder les **défaillances d'organes** et les **actes de réanimation** (catécholamines, remplissage, transfusion massive, ventilation, épuration extrarénale, assistance circulatoire) ;
-- déterminer le **DP** : étiologie retrouvée, choc sans cause (décès précoce), RUM de réanimation ;
+- déterminer le **DP** : étiologie retrouvée, choc sans cause (décès précoce), RUM de soins critiques ;
 - connaître l'orientation vers la racine **05M09** ou la **CMD 21**, et les niveaux de CMA des différents codes de choc.
 
 ## Plan

@@ -74,8 +74,8 @@ Rappel : le DP est le problème de santé qui a **motivé l'admission** dans l'u
 | **Infarctus** compliqué d'IC | **I21.-** (la cause aiguë traitée) | I50.- |
 | **FA rapide** responsable d'une décompensation | Celle des deux affections qui a **mobilisé l'essentiel des efforts de soins** (règle M1) | L'autre |
 | Pneumopathie déclenchant une décompensation | Idem : l'affection qui a motivé l'admission et mobilisé l'essentiel des soins | L'autre |
-| Choc cardiogénique, **hors réanimation** | La cause (I21.-, I50.-...) | **R57.0** |
-| Choc cardiogénique, motif d'admission en **réanimation** | **R57.0** (règle de l'établissement, voir le [module 03](../03-etats-de-choc/02-codage-pmsi.md#le-rum-de-reanimation)) | La cause (I21.-, I50.-...) |
+| Choc cardiogénique, **hors soins critiques** | La cause (I21.-, I50.-...) | **R57.0** |
+| Choc cardiogénique, motif d'admission en **soins critiques** | **R57.0** (règle de l'établissement, voir le [module 03](../03-etats-de-choc/02-codage-pmsi.md#le-rum-de-soins-critiques)) | La cause (I21.-, I50.-...) |
 | Bilan programmé (ETT, coronarographie, titration) sans décompensation | Selon la situation de bilan ou de traitement du guide méthodologique | I50.- en DAS ou DR selon le cas |
 
 > 📖 **Règles M1 et M2 du guide méthodologique** : si l'analyse propose plus d'un DP, le DP est « celui des problèmes qui a mobilisé l'essentiel des efforts de soins » (M1). En cas de prises en charge réellement équivalentes, et dans ce cas seulement, le choix est laissé à l'établissement (M2). L'affection non retenue comme DP est un DAS.

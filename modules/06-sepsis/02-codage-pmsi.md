@@ -1,6 +1,6 @@
 # 2. Codage PMSI MCO du sepsis
 
-> 📚 Vérifié sur les référentiels **2026** : CIM-10 FR à usage PMSI, **guide méthodologique MCO 2026** (BO du 29 avril 2026, pages 115-116), **fascicule de codage ATIH « Maladies infectieuses »** (mise à jour 2023), **manuel des GHM 2026** (annexes des CMA et listes d'exclusion ; CMD 05 et 18), **CCAM descriptive à usage PMSI 2026** et **CoCoA 2026**. Les points marqués **⚠️ À valider** ne sont pas entièrement tranchés par ces textes.
+> 📚 Vérifié sur les référentiels **2026** : CIM-10 FR à usage PMSI, **guide méthodologique MCO 2026** (BO du 29 avril 2026, pages 115-116), **fascicule de codage ATIH « Maladies infectieuses »** (mise à jour 2023), **manuel des GHM 2026** (annexes des CMA et listes d'exclusion ; CMD 05 et 18), **CCAM descriptive à usage PMSI 2026** et **CoCoA 2026**.
 
 ## 2.1 La règle de départ : le médecin doit l'avoir écrit
 
@@ -53,7 +53,7 @@ Le fascicule ATIH demande d'ajouter l'agent infectieux **lorsque ni le code du s
 
 A41.8 sert quand **aucun code de sepsis** ne correspond au microbe et que l'infection causale le nomme déjà. Exemples de l'ATIH : méningite à méningocoque (**A39.0† + G01\* + A41.8**), gangrène gazeuse (**A48.0 + A41.8**), dengue sévère (**A97.2 + A41.8**). Il s'emploie aussi, par dérogation, pour un sepsis sur pneumopathie à **SARS-CoV-2** (AGORA n° 213015).
 
-> ⚠️ **À valider : sepsis avec germe trouvé au foyer, mais hémocultures négatives.** Exemple : ECBU positif à *E. coli*, hémocultures stériles. Le module retient le code du germe (A41.5), car l'ATIH rappelle que le sepsis peut exister « ou non » avec une hémoculture positive, et réserve A41.9 aux cas où le germe **n'a pas pu être retrouvé**. Aucun texte ne traite cet exemple mot pour mot ; le lien entre le germe et le sepsis doit être fait par le médecin.
+> 📌 **Hémocultures négatives, germe trouvé au foyer** : une hémoculture positive n'est **plus nécessaire** pour parler de sepsis. On prend le code **le plus précis selon le germe retrouvé au foyer**. Exemple : ECBU positif à *E. coli*, hémocultures stériles, sepsis écrit par le médecin : **A41.5 + B96.2**, et non A41.9. A41.9 reste réservé aux cas où aucun germe n'est retrouvé.
 
 ## 2.3 Le choc septique : R57.2, jamais seul
 
@@ -82,7 +82,7 @@ L'ATIH donne un cas général et des exceptions.
 | **Admission en soins critiques** motivée par le **sepsis** | Le **sepsis** | Infection causale, défaillances, germe |
 | **Admission en soins critiques** motivée par le **choc septique** | **R57.2** | Sepsis, infection causale, défaillances, germe |
 
-« Admission » s'entend au sens du guide : entrée dans l'unité, **directe, par mutation ou par transfert**. Chaque RUM a son propre DP.
+Les **soins critiques** regroupent la réanimation, les soins intensifs et la surveillance continue : la règle ne se limite pas à la réanimation. « Admission » s'entend au sens du guide : entrée dans l'unité, **directe, par mutation ou par transfert**. Chaque RUM a son propre DP.
 
 > 📖 **Les exemples du fascicule ATIH**
 >
@@ -92,7 +92,7 @@ L'ATIH donne un cas général et des exceptions.
 
 La règle D1 du guide va dans le même sens : pour un **choc septique révélateur d'une prostatite**, le DP est la **prostatite**.
 
-> ⚠️ **À valider : foyer déjà connu, compliqué ensuite d'un sepsis, hors soins critiques.** Une réponse AGORA de 2021 (n° 212812 et 213015) admet le sepsis ou le choc septique en DP « au sein d'une UM donnée, qu'elle soit de soins critiques **ou pas** », si la complication a motivé la prise en charge. Le fascicule ATIH, mis à jour en **2023**, ne prévoit que deux exceptions (pas de foyer, soins critiques). Le module applique le **fascicule**, plus récent : hors soins critiques, DP = l'infection.
+> 📌 **Foyer déjà connu, compliqué ensuite d'un sepsis, hors soins critiques** : le DP reste l'**infection**. Ce sont les règles du fascicule ATIH de **2023** qui prévalent. Des réponses AGORA de 2021 (n° 212812 et 213015), plus anciennes, admettaient le sepsis ou le choc en DP hors soins critiques : ne plus s'y référer pour ce point.
 
 > 💡 **Un sepsis qui survient pendant un séjour pour autre chose** (infection de cathéter chez un patient opéré, par exemple) ne change pas le DP de l'unité : le motif d'admission reste en DP, l'infection et le sepsis sont des DAS.
 
@@ -161,12 +161,13 @@ La CIM-10 exclut de A40-A41 les sepsis « après un acte » (T81.4) ou « consé
 | Sepsis à staphylocoque après **perfusion** | **A41.-** + **T80.2** + **Y84.8** | Guide 2026, pages 86-87 |
 | Abcès sous-phrénique après cholécystectomie | **K65.0** + **T81.4** + **Y83.6** ; + A41.- si sepsis | Guide 2026, pages 86-87 |
 | Sepsis sur **chambre implantable** | DP **T82.7** ; DAS **A40-A41**, germe si besoin | Fascicule ATIH 2023, exemple 5 |
+| Sepsis sur **cathéter central** ou **PICC** | **T82.7** ; **A40-A41**, germe si besoin | Règle de l'établissement |
 | Infection sur **sonde urinaire** avec sepsis | L'infection urinaire + **T83.5** + **Y84.6** + A41.- | Même principe du guide |
 
 - **Y95** s'ajoute si le caractère **nosocomial** est écrit.
 - Un cathéter retiré et cultivé positif **sans signe d'infection ni traitement** ne se code pas.
 
-> ⚠️ **À valider : le cathéter veineux central non implanté** (posé en réanimation, PICC). Les textes donnent T80.2 pour une perfusion et T82.7 pour une chambre implantable, sans citer ce cas.
+> 📌 **Cathéter veineux central non implanté** (posé en réanimation, PICC) : **règle de l'établissement**, on code **T82.7**, comme pour la chambre implantable. Le fascicule ATIH 2023 donne T82.7 dans l'exemple de la chambre implantable. T80.2 reste le code du sepsis dû à la **perfusion** elle-même.
 
 ### Grossesse, accouchement, suites de couches
 

@@ -90,9 +90,9 @@ Chaque défaillance **prise en charge** (définition du DAS : prise en charge di
 
 Rappel : le DP est le problème de santé qui a **motivé l'admission** dans l'unité médicale, déterminé **à la sortie** de l'unité. Le choc est presque toujours la **manifestation** d'une cause.
 
-Le tableau ci-dessous vaut **hors réanimation**. En réanimation, voir la règle de l'établissement plus bas : le choc motif d'admission y est le DP.
+Le tableau ci-dessous vaut **hors soins critiques**. En soins critiques, voir la règle de l'établissement plus bas : le choc motif d'admission y est le DP.
 
-| Situation (hors réanimation) | DP | DAS |
+| Situation (hors soins critiques) | DP | DAS |
 |---|---|---|
 | Choc hémorragique révélant un ulcère duodénal | **K26.4** ulcère du duodénum chronique ou SAI, avec hémorragie (règle D1 : la cause trouvée est le DP) | **R57.1**, D62 |
 | Choc cardiogénique compliquant un infarctus aigu | **I21.-** (avec l'extension de prise en charge, ex. I21.000) | **R57.0**, défaillances |
@@ -106,11 +106,13 @@ Le tableau ci-dessous vaut **hors réanimation**. En réanimation, voir la règl
 >
 > 📖 **Règle D7 et complication révélatrice** : le guide distingue la complication d'une maladie chronique **connue** (règle D7 : la complication est le DP) et la complication **révélatrice** d'une maladie méconnue, qui relève de la situation de diagnostic (règle D1). Il cite l'exemple d'**un choc septique révélateur d'une prostatite : DP = la prostatite**. Pour les autres chocs, le raisonnement est le même : le DP est la cause.
 
-### Le RUM de réanimation
+### Le RUM de soins critiques
+
+Les **soins critiques** regroupent la **réanimation**, les **soins intensifs** et la **surveillance continue** (guide méthodologique 2026, tableau des unités de soins critiques, page 30).
 
 Chaque unité médicale produit son propre RUM, avec son propre DP. Pour le **choc septique**, CoCoA reprend la consigne ATIH : « en cas d'admission en soins critiques, le choc septique est codé en diagnostic principal du séjour de soins critiques s'il s'agit du motif d'admission » (exemple : diverticulite perforée en chirurgie, puis mutation en réanimation pour choc septique : DP du RUM de réanimation **R57.2**).
 
-> 📌 **Règle de l'établissement : le choc en DP du RUM de réanimation.** La consigne ATIH ne vise que le choc septique. Par analogie, pour **tous les chocs**, quand le choc est le **motif d'admission en réanimation** (admission directe ou mutation depuis une autre unité), on code **le choc en DP** du RUM de réanimation ; la cause passe en DAS. Hors réanimation, les règles D1 et D7 du guide s'appliquent : la cause est le DP. Exemple : rupture de varices œsophagiennes en hépato-gastroentérologie (DP I85.0), puis mutation en réanimation pour choc hémorragique : DP du RUM de réanimation **R57.1**, DAS I85.0.
+> 📌 **Règle de l'établissement : le choc en DP du RUM de soins critiques.** La consigne ATIH ne vise que le choc septique. Par analogie, pour **tous les chocs**, quand le choc est le **motif d'admission en soins critiques** (admission directe ou mutation depuis une autre unité), on code **le choc en DP** du RUM de cette unité ; la cause passe en DAS. Hors soins critiques, les règles D1 et D7 du guide s'appliquent : la cause est le DP. Exemple : rupture de varices œsophagiennes en hépato-gastroentérologie (DP I85.0), puis mutation en réanimation pour choc hémorragique : DP du RUM de réanimation **R57.1**, DAS I85.0.
 
 Le DP du **RSS** (séjour multi-unités) n'est pas choisi par le TIM : la fonction groupage le sélectionne parmi les RUM selon l'algorithme décrit dans le manuel des GHM (volume 1).
 
@@ -205,7 +207,7 @@ La racine **05M09** regroupe les insuffisances cardiaques et les états de choc.
 | Produit de contraste : T78.2 | **T88.6 + Y57.5** (AGORA n° 227038) |
 | Choc hémorragique traumatique codé T79.4, ou choc hémorragique postopératoire codé T81.1 | **R57.1** : mécanisme connu, code le plus précis (règle de l'établissement, AGORA n° 140467) |
 | Choc septique et syndrome du choc toxique confondus | Choc septique **R57.2** ; syndrome du choc toxique **A48.3** |
-| Hors réanimation, choc en DP alors que la cause a été trouvée | DP = **la cause** (règle D1) ; le choc en DAS. En réanimation, le choc motif d'admission reste en DP (règle de l'établissement) |
+| Hors soins critiques, choc en DP alors que la cause a été trouvée | DP = **la cause** (règle D1) ; le choc en DAS. En soins critiques, le choc motif d'admission reste en DP (règle de l'établissement) |
 | R57.9 alors que le type est écrit ou se déduit du compte rendu | R57.0, R57.1… : le niveau CMA et les exclusions changent |
 | « Choc électrique », « cardioversion » codés en état de choc | Ce ne sont pas des chocs circulatoires |
 | Défaillances d'organes oubliées | Coder IRA (N17.-), IRA respiratoire (J96.0-), CIVD (D65), foie de choc (K72.0)… |

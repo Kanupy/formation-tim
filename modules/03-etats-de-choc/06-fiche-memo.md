@@ -6,7 +6,7 @@
 2. **Quatre mécanismes** : hypovolémique, cardiogénique, distributif, obstructif. Le préciser change le code et le niveau de CMA.
 3. **Tous les chocs ne sont pas en R57** : l'allergie, l'anesthésie et l'accouchement ont leurs propres codes.
 4. **Le code du choc anaphylactique contient déjà le choc** : jamais de R57 en plus.
-5. **Hors réanimation, le DP est la cause** si elle est trouvée (règle D1).
+5. **Hors soins critiques, le DP est la cause** si elle est trouvée (règle D1).
 6. **Un choc abîme des organes** : chercher rein, poumon, foie, coagulation, et les coder s'ils sont pris en charge.
 7. **Les actes de réanimation se comptent par jour civil**, même pour quelques heures.
 
@@ -27,7 +27,7 @@
 - **Piqûre de guêpe** : T78.2 + T63.4 + X23.-. **Produit de contraste** : T88.6 + Y57.5.
 - **EQLF003** (noradrénaline) du vendredi soir au lundi matin = **4 actes**.
 - **R57.0 compte** comme CMA avec un DP d'infarctus ; **R57.9** est exclu bien plus souvent.
-- 📌 *Règles de l'établissement* : obstructif ou neurogénique, **R57.8** ; mécanisme connu, R57.x plutôt que T79.4 ou T81.1 ; choc motif d'admission en **réanimation**, choc en **DP**.
+- 📌 *Règles de l'établissement* : obstructif ou neurogénique, **R57.8** ; mécanisme connu, R57.x plutôt que T79.4 ou T81.1 ; choc motif d'admission en **soins critiques**, choc en **DP**.
 
 ## Les questions à poser au médecin
 

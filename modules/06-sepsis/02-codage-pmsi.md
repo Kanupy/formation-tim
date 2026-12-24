@@ -82,7 +82,7 @@ L'ATIH donne un cas général et des exceptions.
 | **Admission en soins critiques** motivée par le **sepsis** | Le **sepsis** | Infection causale, défaillances, germe |
 | **Admission en soins critiques** motivée par le **choc septique** | **R57.2** | Sepsis, infection causale, défaillances, germe |
 
-« Admission » s'entend au sens du guide : entrée dans l'unité, **directe, par mutation ou par transfert**. Chaque RUM a son propre DP.
+Les **soins critiques** regroupent la réanimation, les soins intensifs et la surveillance continue : la règle ne se limite pas à la réanimation. « Admission » s'entend au sens du guide : entrée dans l'unité, **directe, par mutation ou par transfert**. Chaque RUM a son propre DP.
 
 > 📖 **Les exemples du fascicule ATIH**
 >

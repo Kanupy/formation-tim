@@ -55,10 +55,10 @@ flowchart TD
     B -- "Non : décès précoce<br/>ou cause inconnue" --> DPC["DP = le choc<br/>(règle D2, exemple du guide)"]
     B -- "Oui" --> T{"Le code du choc contient-il<br/>sa cause ? (T78.-, T88.6,<br/>T80.5, T88.2, T81.1, T79.4, O75.1)"}
     T -- "Oui" --> DPT["DP = ce code"]
-    T -- "Non" --> U{"RUM de réanimation ?"}
+    T -- "Non" --> U{"RUM de soins critiques ?<br/>(réanimation, soins intensifs,<br/>surveillance continue)"}
     U -- "Non" --> DPE["DP = la cause<br/>(règle D1, ou D7 si maladie<br/>chronique connue)<br/>DAS = R57.-"]
-    U -- "Oui, choc septique" --> R572["DP du RUM de réa = R57.2<br/>(consigne ATIH reprise par CoCoA)"]
-    U -- "Oui, autre choc" --> V["DP du RUM de réa = le choc R57.x<br/>(règle de l'établissement)<br/>DAS = la cause"]
+    U -- "Oui, choc septique" --> R572["DP du RUM = R57.2<br/>(consigne ATIH reprise par CoCoA)"]
+    U -- "Oui, autre choc" --> V["DP du RUM = le choc R57.x<br/>(règle de l'établissement)<br/>DAS = la cause"]
 ```
 
 ## 3.3 Ne rien oublier dans un séjour de choc

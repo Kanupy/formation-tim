@@ -66,7 +66,7 @@ Homme de 64 ans, douleur thoracique depuis 2 heures, sus-décalage ST antérieur
 <summary>Corrigé</summary>
 
 - **RUM de cardiologie** : DP **I21.000** infarctus transmural aigu de la paroi antérieure, prise en charge initiale, 24 heures ou moins ; DAS **R57.0** si le choc a été pris en charge dans l'unité avant la mutation.
-- **RUM de réanimation** : DP **R57.0** choc cardiogénique, motif d'admission dans l'unité (règle de l'établissement, voir le [module 03](../03-etats-de-choc/02-codage-pmsi.md#le-rum-de-reanimation)) ; DAS **I21.000** ; **I50.12** IVG à FEVG < 40 % si l'IC est mentionnée par le médecin.
+- **RUM de réanimation** : DP **R57.0** choc cardiogénique, motif d'admission dans l'unité (règle de l'établissement, voir le [module 03](../03-etats-de-choc/02-codage-pmsi.md#le-rum-de-soins-critiques)) ; DAS **I21.000** ; **I50.12** IVG à FEVG < 40 % si l'IC est mentionnée par le médecin.
 - **CMA** : R57.0 est de niveau 3, et sa liste d'exclusion ne contient pas I21.
 - Actes CCAM : coronarographie, angioplastie (acte classant) : racine interventionnelle de la CMD 05, **pas** 05M09.
 - Mode de sortie : décès.

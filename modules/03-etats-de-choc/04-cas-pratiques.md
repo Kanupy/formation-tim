@@ -11,11 +11,11 @@ Homme de 67 ans, sous anti-inflammatoires pour une arthrose, amené aux urgences
 <details>
 <summary>Corrigé</summary>
 
-- **DP : R57.1** choc hypovolémique (le choc hémorragique est une inclusion CoCoA de R57.1) : le choc est le motif d'admission en réanimation (règle de l'établissement, voir le chapitre codage, 2.4).
+- **DP : R57.1** choc hypovolémique (le choc hémorragique est une inclusion CoCoA de R57.1) : le choc est le motif d'admission en soins critiques (règle de l'établissement, voir le chapitre codage, 2.4).
 - **DAS : K26.4** ulcère du duodénum, chronique ou sans précision, avec hémorragie ; **D62** anémie posthémorragique aiguë (transfusée) ; l'effet indésirable des anti-inflammatoires si le médecin le retient (code **Y** correspondant).
 - **Actes** : fibroscopie avec hémostase ; **FELF011** transfusion de CGR (moins d'une demi-masse sanguine) ; **EQLF003** × 2 (noradrénaline, un acte par jour civil).
 - **CMA** : K26.4 en DAS est une CMA de niveau 4.
-- Discussion : si le patient avait été hospitalisé en **hépato-gastroentérologie** (hors réanimation), la règle D1 du guide s'appliquerait : DP **K26.4** (la cause trouvée), DAS **R57.1**.
+- Discussion : si le patient avait été hospitalisé en **hépato-gastroentérologie** (hors soins critiques), la règle D1 du guide s'appliquerait : DP **K26.4** (la cause trouvée), DAS **R57.1**.
 
 </details>
 
@@ -109,11 +109,12 @@ Femme de 64 ans, opérée d'une prothèse de genou trois semaines plus tôt, adm
 <details>
 <summary>Corrigé</summary>
 
-- **DP : I26.0** embolie pulmonaire, avec mention de cœur pulmonaire aigu (ventricule droit dilaté).
-- **DAS : R57.8** autres chocs (choc obstructif : règle de l'établissement, aucune consigne nationale) ; la présence de la prothèse de genou.
+- **DP : R57.8** autres chocs (choc obstructif : règle de l'établissement, aucune consigne nationale). Le choc est le motif d'admission dans une unité de **soins critiques**, dont les soins intensifs font partie (règle de l'établissement, voir le chapitre codage, 2.4).
+- **DAS : I26.0** embolie pulmonaire, avec mention de cœur pulmonaire aigu (ventricule droit dilaté) ; la présence de la prothèse de genou.
 - **Actes** : **EQLF003** × 1. La thrombolyse **intraveineuse** n'est pas la fibrinolyse in situ de l'artère pulmonaire (DFNF001), qui se fait par cathéter.
-- Discussion : coder R57.9 à la place ferait passer la CMA du niveau 4 au niveau 3. C'est pour cela que la règle est écrite et partagée dans l'établissement, et que le compte rendu doit nommer le mécanisme.
-- Et si la patiente avait été admise en **réanimation** ? Le choc serait le motif d'admission dans l'unité : DP **R57.8**, DAS **I26.0** (règle de l'établissement).
+- **CMA** : I26.0 en DAS est de niveau 3 et compte avec un DP R57.8.
+- Et si la patiente avait été admise en **cardiologie, hors soins critiques** ? La règle D1 s'appliquerait : DP **I26.0** (la cause), DAS **R57.8**.
+- Discussion : dans ce second cas, coder R57.9 à la place de R57.8 ferait passer la CMA du niveau 4 au niveau 3. C'est pour cela que la règle est écrite et partagée dans l'établissement, et que le compte rendu doit nommer le mécanisme.
 
 </details>
 

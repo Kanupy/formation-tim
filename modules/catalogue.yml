@@ -30,6 +30,20 @@
       - "racine médicale : pneumonies et pleurésies banales"
       - "niveau de sévérité : 3 sur 4"
 
+- numero: "07"
+  titre: Le PMSI SMR et son financement
+  domaine: Pour commencer
+  resume: Coder une semaine de réadaptation, lire un GME et calculer son tarif. À suivre après le module 00.
+  dossier: 07-pmsi-smr
+  duree: 3 h 30
+  etat: Tarifs 2026, nouveautés 2027
+  exemple:
+    code: ["0831", "SB", "2"]
+    parties:
+      - "groupe nosologique : fracture du haut du fémur avec prothèse"
+      - "réadaptation spécialisée, dépendance intermédiaire"
+      - "sévérité : avec complication"
+
 - numero: "01"
   titre: Insuffisance cardiaque
   domaine: Cardiologie

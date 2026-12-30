@@ -108,3 +108,17 @@
     parties:
       - "catégorie : autres sepsis"
       - "sous-catégorie : autres germes Gram négatif (dont E. coli)"
+
+- numero: "10"
+  titre: Obstétrique
+  domaine: Obstétrique
+  resume: Coder grossesse, accouchement, complications et nouveau-né, avec deux dossiers cohérents.
+  dossier: 10-obstetrique
+  duree: 4 h
+  etat: Référentiels 2026, textes 2027 vérifiés
+  exemple:
+    code: ["O72", ".1", "0"]
+    parties:
+      - "catégorie : hémorragie du postpartum"
+      - "sous-catégorie : autres hémorragies immédiates (atonie de l'utérus)"
+      - "extension : sévère"

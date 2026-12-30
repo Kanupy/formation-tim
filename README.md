@@ -30,6 +30,7 @@ Chaque module clinique associe :
 | 04 | [Insuffisance rénale aiguë et chronique](modules/04-insuffisance-renale/) | 2026 (dialyse : 2027) |
 | 05 | [Anémies](modules/05-anemies/) | 2026 |
 | 06 | [Sepsis et choc septique](modules/06-sepsis/) | 2026 (textes 2027 vérifiés) |
+| 09 | [Coder les soins critiques](modules/09-soins-critiques/) : IGS II, suppléments, autorisations | 2026 |
 
 ## Utilisation
 

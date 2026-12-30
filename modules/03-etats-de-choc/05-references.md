@@ -9,7 +9,7 @@
 - ATIH, **Guide méthodologique de production des informations relatives à l'activité médicale et à sa facturation en MCO** (Bulletin officiel santé) : règles D1, D2 (exemple du décès précoce en état de choc) et D7 ; définition du DAS ; groupe T80-T88 (exemple de T80.5) ; IGS II ; chapitre sepsis et choc septique.
 - ATIH, **Manuel des GHM**, volume 1 (annexe des CMA et listes d'exclusion n° 177, 605, 722, 782, 919, 1015 ; liste d'exclusion par racine n° 7 ; actes marqueurs de suppléance vitale) et volume 2 (racine 05M09 et liste D-0505 ; racines 21M04, 21M05, 21M14, 21M16 et listes D-2104, D-2107, D-2109 ; racine 05C14).
 - ATIH, **CCAM descriptive à usage PMSI 2026** (annexe II de l'arrêté « recueil ») : règles des actes « par 24 heures » (point 3.5.2) ; libellés des actes de réanimation.
-- Arrêté « prestations » de l'année en cours : conditions du supplément de réanimation.
+- Arrêté « prestations » de l'année en cours : conditions du supplément de réanimation (sources détaillées dans le [module 09](../09-soins-critiques/05-references.md)).
 
 ## Références médicales
 

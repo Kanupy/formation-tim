@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 576" width="1000" height="576" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Le circuit de l'information, du dossier à la base nationale</title>
+<desc id="d">Exemple d'un séjour de 14 nuits dans trois unités successives. Dossier médical : pneumologie 2 nuits, réanimation 5 nuits, pneumologie 7 nuits. Chaque unité produit un RUM. Les trois RUM forment un RSS, classé dans un GHM. Le RSS devient un RSA anonyme, envoyé chaque mois sur e-PMSI. Il sert au financement et à la connaissance.</desc>
+<rect width="1000" height="576" rx="14" fill="#FFFFFF"/>
+<text x="500" y="38" font-size="22" fill="#0E5E6F" font-weight="bold" text-anchor="middle">Le circuit de l'information, du dossier à la base nationale</text>
+<text x="500" y="64" font-size="16" fill="#444" text-anchor="middle">Exemple : un séjour de 14 nuits dans trois unités</text>
+<rect x="20" y="88" width="700" height="332" rx="14" fill="#FAFAF7" stroke="#999" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="40" y="116" font-size="15.5" fill="#444" font-weight="bold" text-anchor="start">Dans l'hôpital : données protégées par le secret professionnel</text>
+<rect x="40" y="134" width="170" height="72" rx="12" fill="#FFFFFF" stroke="#888" stroke-width="2"/>
+<text x="125" y="165" font-size="16.5" fill="#222" font-weight="bold" text-anchor="middle">Pneumologie</text>
+<text x="125" y="188" font-size="15.5" fill="#444" text-anchor="middle">2 nuits</text>
+<path d="M218 170 L262 170 M252 163 L262 170 L252 177" fill="none" stroke="#555" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="270" y="134" width="120" height="72" rx="12" fill="#EAF5F7" stroke="#0E5E6F" stroke-width="2"/>
+<text x="330" y="177" font-size="19" fill="#0E5E6F" font-weight="bold" text-anchor="middle">RUM 1</text>
+<path d="M398 170 L472 170 M462 163 L472 170 L462 177" fill="none" stroke="#555" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="40" y="226" width="170" height="72" rx="12" fill="#FFFFFF" stroke="#888" stroke-width="2"/>
+<text x="125" y="257" font-size="16.5" fill="#222" font-weight="bold" text-anchor="middle">Réanimation</text>
+<text x="125" y="280" font-size="15.5" fill="#444" text-anchor="middle">5 nuits</text>
+<path d="M218 262 L262 262 M252 255 L262 262 L252 269" fill="none" stroke="#555" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="270" y="226" width="120" height="72" rx="12" fill="#EAF5F7" stroke="#0E5E6F" stroke-width="2"/>
+<text x="330" y="269" font-size="19" fill="#0E5E6F" font-weight="bold" text-anchor="middle">RUM 2</text>
+<path d="M398 262 L472 262 M462 255 L472 262 L462 269" fill="none" stroke="#555" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="40" y="318" width="170" height="72" rx="12" fill="#FFFFFF" stroke="#888" stroke-width="2"/>
+<text x="125" y="349" font-size="16.5" fill="#222" font-weight="bold" text-anchor="middle">Pneumologie</text>
+<text x="125" y="372" font-size="15.5" fill="#444" text-anchor="middle">7 nuits</text>
+<path d="M218 354 L262 354 M252 347 L262 354 L252 361" fill="none" stroke="#555" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="270" y="318" width="120" height="72" rx="12" fill="#EAF5F7" stroke="#0E5E6F" stroke-width="2"/>
+<text x="330" y="361" font-size="19" fill="#0E5E6F" font-weight="bold" text-anchor="middle">RUM 3</text>
+<path d="M398 354 L472 354 M462 347 L472 354 L462 361" fill="none" stroke="#555" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="480" y="134" width="220" height="256" rx="12" fill="#FDEDE8" stroke="#E4572E" stroke-width="2"/>
+<text x="590" y="190" font-size="26" fill="#A8322B" font-weight="bold" text-anchor="middle">RSS</text>
+<text x="590" y="222" font-size="16" fill="#222" text-anchor="middle">les 3 RUM réunis</text>
+<text x="590" y="245" font-size="16" fill="#222" text-anchor="middle">un seul par séjour</text>
+<path d="M510 272 H670" stroke="#E4572E" stroke-width="1.5"/>
+<text x="590" y="304" font-size="16" fill="#222" text-anchor="middle">Groupage automatique</text>
+<text x="590" y="327" font-size="16" fill="#222" font-weight="bold" text-anchor="middle">classé dans un GHM</text>
+<path d="M708 262 L742 262 M732 255 L742 262 L732 269" fill="none" stroke="#555" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="865" y="116" font-size="15.5" fill="#444" font-weight="bold" text-anchor="middle">Hors de l'hôpital</text>
+<rect x="750" y="134" width="230" height="256" rx="12" fill="#EAF5F7" stroke="#0E5E6F" stroke-width="2"/>
+<text x="865" y="190" font-size="26" fill="#0E5E6F" font-weight="bold" text-anchor="middle">RSA</text>
+<text x="865" y="222" font-size="16" fill="#222" text-anchor="middle">résumé anonyme</text>
+<text x="865" y="245" font-size="16" fill="#222" text-anchor="middle">sans numéro de séjour</text>
+<text x="865" y="268" font-size="16" fill="#222" text-anchor="middle">ni date de naissance</text>
+<path d="M780 292 H950" stroke="#0E5E6F" stroke-width="1.5"/>
+<text x="865" y="324" font-size="16" fill="#222" text-anchor="middle">Envoyé chaque mois</text>
+<text x="865" y="347" font-size="16" fill="#222" font-weight="bold" text-anchor="middle">sur e-PMSI</text>
+<path d="M865 398 L865 460 M858 450 L865 460 L872 450" fill="none" stroke="#555" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M865 432 H615" stroke="#555" stroke-width="2.5"/>
+<path d="M615 432 L615 460 M608 450 L615 460 L622 450" fill="none" stroke="#555" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="500" y="468" width="230" height="66" rx="12" fill="#FFFFFF" stroke="#888" stroke-width="2"/>
+<text x="615" y="496" font-size="17" fill="#222" font-weight="bold" text-anchor="middle">Financement</text>
+<text x="615" y="518" font-size="15.5" fill="#444" text-anchor="middle">GHS et suppléments</text>
+<rect x="750" y="468" width="230" height="66" rx="12" fill="#FFFFFF" stroke="#888" stroke-width="2"/>
+<text x="865" y="496" font-size="17" fill="#222" font-weight="bold" text-anchor="middle">Connaissance</text>
+<text x="865" y="518" font-size="15.5" fill="#444" text-anchor="middle">santé publique, recherche</text>
+<text x="740" y="558" font-size="15.5" fill="#444" text-anchor="middle">Les mêmes données servent aux deux usages</text>
+<text x="40" y="490" font-size="17" fill="#222" font-weight="bold" text-anchor="start">Le dossier médical est la source.</text>
+<text x="40" y="516" font-size="16" fill="#222" text-anchor="start">Ce qui n'y est pas ne se code pas.</text>
+</svg>

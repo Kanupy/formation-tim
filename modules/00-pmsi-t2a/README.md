@@ -1,8 +1,10 @@
-# Module 00 : Les bases du PMSI et de la T2A
+# Module 00 : Les bases du PMSI MCO et de la T2A
 
 **Public** : nouveaux TIM, internes de santé publique en stage au DIM, et toute personne qui découvre l'information médicale · **Durée estimée** : 3 h 30 (1 h 15 PMSI, 1 h 15 financement, 1 h cas pratiques) · **Prérequis** : aucun
 
 C'est le module à suivre **en premier**. Les autres modules, consacrés chacun à une maladie, supposent ces bases connues.
+
+> 📌 **Ce module porte sur le PMSI MCO** : médecine, chirurgie, obstétrique. Le SMR (soins médicaux et de réadaptation), la psychiatrie et l'HAD (hospitalisation à domicile) ont leurs propres recueils et leurs propres modes de financement. Ils sont seulement situés en [1.2](01-pmsi.md#12-quatre-champs-quatre-recueils).
 
 ## Objectifs pédagogiques
 
@@ -18,7 +20,7 @@ C'est le module à suivre **en premier**. Les autres modules, consacrés chacun 
 
 ## Plan
 
-1. [Le PMSI : décrire le séjour](01-pmsi.md)
+1. [Le PMSI MCO : décrire le séjour](01-pmsi.md)
 2. [La T2A : du séjour au tarif](02-financement-t2a.md)
 3. [Arbres de décision](03-arbres-decision.md)
 4. [Cas pratiques](04-cas-pratiques.md)

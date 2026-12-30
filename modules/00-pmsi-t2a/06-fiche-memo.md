@@ -1,4 +1,4 @@
-# Fiche mémo : les bases du PMSI et de la T2A
+# Fiche mémo : les bases du PMSI MCO et de la T2A
 
 ## Take Home Messages
 

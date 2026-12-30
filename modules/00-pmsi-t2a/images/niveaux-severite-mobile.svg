@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 430" width="400" height="430" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Même maladie, quatre tarifs selon la sévérité</title>
+<desc id="d">Tarifs publics 2026 hors coefficients de la racine 04M05, pneumonies et pleurésies banales. Niveau 1, sans effet de CMA : 2 284,79 euros. Niveau 2, au moins 3 nuits : 3 757,21 euros. Niveau 3, au moins 4 nuits : 5 289,02 euros. Niveau 4, au moins 5 nuits : 7 979,51 euros.</desc>
+<rect width="400" height="430" rx="14" fill="#FFFFFF"/>
+<text x="20" y="34" font-size="19" fill="#0E5E6F" font-weight="bold" text-anchor="start">Même maladie, quatre tarifs</text>
+<text x="20" y="57" font-size="19" fill="#0E5E6F" font-weight="bold" text-anchor="start">selon la sévérité</text>
+<text x="20" y="84" font-size="15.5" fill="#444" text-anchor="start">Pneumonies et pleurésies (04M05),</text>
+<text x="20" y="105" font-size="15.5" fill="#444" text-anchor="start">tarif public 2026, hors coefficients</text>
+<text x="20" y="140" font-size="16" fill="#222" font-weight="bold" text-anchor="start">Niveau 1</text>
+<text x="102" y="140" font-size="15.5" fill="#555" text-anchor="start">: sans effet de CMA</text>
+<path d="M20 150 H87.4 a4 4 0 0 1 4 4 V170 a4 4 0 0 1 -4 4 H20 Z" fill="#0E5E6F"/>
+<text x="101" y="168" font-size="16" fill="#222" font-weight="bold" text-anchor="start">2 284,79 €</text>
+<text x="20" y="214" font-size="16" fill="#222" font-weight="bold" text-anchor="start">Niveau 2</text>
+<text x="102" y="214" font-size="15.5" fill="#555" text-anchor="start">: au moins 3 nuits</text>
+<path d="M20 224 H133.4 a4 4 0 0 1 4 4 V244 a4 4 0 0 1 -4 4 H20 Z" fill="#0E5E6F"/>
+<text x="147" y="242" font-size="16" fill="#222" font-weight="bold" text-anchor="start">3 757,21 €</text>
+<text x="20" y="288" font-size="16" fill="#222" font-weight="bold" text-anchor="start">Niveau 3</text>
+<text x="102" y="288" font-size="15.5" fill="#555" text-anchor="start">: au moins 4 nuits</text>
+<path d="M20 298 H181.3 a4 4 0 0 1 4 4 V318 a4 4 0 0 1 -4 4 H20 Z" fill="#0E5E6F"/>
+<text x="195" y="316" font-size="16" fill="#222" font-weight="bold" text-anchor="start">5 289,02 €</text>
+<text x="20" y="362" font-size="16" fill="#222" font-weight="bold" text-anchor="start">Niveau 4</text>
+<text x="102" y="362" font-size="15.5" fill="#555" text-anchor="start">: au moins 5 nuits</text>
+<path d="M20 372 H265.4 a4 4 0 0 1 4 4 V392 a4 4 0 0 1 -4 4 H20 Z" fill="#0E5E6F"/>
+<text x="279" y="390" font-size="16" fill="#222" font-weight="bold" text-anchor="start">7 979,51 €</text>
+</svg>

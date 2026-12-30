@@ -124,7 +124,7 @@ Quel est le DP du séjour ? Le GHM ? La valorisation ?
 - **R57.2 devient un diagnostic associé** du séjour. C'est une CMA de niveau 4, non exclue par J13. **A40.3** est aussi de niveau 4.
 - Durée totale : 14 nuits. **GHM 04M054.**
 - Valorisation : 7 979,51 + 5 × 1 034,68 (REA) = **13 152,91 €**. La borne haute (39) n'est pas atteinte.
-- Pour le choix du DP en soins critiques, voir le [module 03](../03-etats-de-choc/README.md) et le [module 06](../06-sepsis/README.md).
+- 📌 Règle de l'établissement : le choc qui motive l'admission en soins critiques est le DP de cette unité. Voir le [module 03](../03-etats-de-choc/README.md) et le [module 06](../06-sepsis/README.md).
 
 </details>
 

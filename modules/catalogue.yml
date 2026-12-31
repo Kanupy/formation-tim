@@ -204,6 +204,19 @@
       - "catégorie : infarctus cérébral"
       - "sous-catégorie : embolie d'une artère cérébrale"
 
+- numero: "14"
+  titre: Cancérologie
+  domaine: Cancérologie
+  resume: "Coder chaque étape d'un cancer : bilan, chimiothérapie, radiothérapie, métastases, surveillance et soins palliatifs."
+  dossier: 14-cancerologie
+  duree: 3 h 30
+  etat: Référentiels 2026, radiothérapie 2027
+  exemple:
+    code: ["C78", ".7"]
+    parties:
+      - "catégorie : métastase d'un organe respiratoire ou digestif"
+      - "sous-catégorie : foie et voies biliaires intrahépatiques"
+
 - numero: "16"
   titre: Diabète
   domaine: Endocrinologie

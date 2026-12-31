@@ -29,7 +29,7 @@ Homme de 58 ans, amené par le SAMU et admis **directement en réanimation** pou
 <summary>Corrigé</summary>
 
 - **DP : R57.2** choc septique : c'est le motif d'admission en soins critiques.
-- **DAS : A40.3** sepsis à *Streptococcus pneumoniae* ; **J13** pneumonie due à *Streptococcus pneumoniae* ; **J96.00** insuffisance respiratoire aiguë hypoxique (**J80** en plus si le SDRA est écrit).
+- **DAS : A40.3** sepsis à *Streptococcus pneumoniae* ; **J13** pneumonie due à *Streptococcus pneumoniae* ; **J96.00** insuffisance respiratoire aiguë hypoxique (**J80** à la place si le SDRA est écrit).
 - **Pas de B95.3** : A40.3 et J13 nomment déjà le pneumocoque.
 - **Actes** : **EQLF003 × 4** (lundi, mardi, mercredi, jeudi) ; **GELD004** ; **GLLD008 × 5** (PEP supérieure à 6) ; voie veineuse et cathéter artériel selon le dossier.
 - **CMA** : A40.3 (niveau 4), J13 (3) et J96.00 (3) comptent avec un DP R57.2.

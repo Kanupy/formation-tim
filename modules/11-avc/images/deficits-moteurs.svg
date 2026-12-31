@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 576" width="1000" height="576" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Quel membre est touché ? Quel code ?</title>
+<desc id="d">Cinq silhouettes. Visage seul : G83.6. Visage et bras : G83.6 et G83.2. Bras seul : G83.2. Jambe seule : G83.1. Bras et jambe : G81.0-, dont G81.00 si le déficit dure plus de 24 heures, G81.01 s&#x27;il disparaît en moins de 24 heures, G81.08 si la durée est inconnue. Le code est le même pour une paralysie complète (plégie) ou incomplète (parésie). Source : AGORA 270598.</desc>
+<rect width="1000" height="576" rx="14" fill="#FFFFFF"/>
+<text x="500" y="42" font-size="24" fill="#0E5E6F" font-weight="bold" text-anchor="middle">Quel membre est touché ? Quel code ?</text>
+<text x="500" y="68" font-size="15" fill="#555" text-anchor="middle">Phase aiguë de l&#x27;AVC. Même code pour une paralysie complète (-plégie) ou incomplète (-parésie)</text>
+<rect x="20" y="90" width="184" height="336" rx="12" fill="#EAF4F7" stroke="#0E5E6F" stroke-width="2"/>
+<text x="112" y="120" font-size="18" fill="#0E5E6F" font-weight="bold" text-anchor="middle">Visage</text>
+<g transform="translate(52,134)"><circle cx="60" cy="26" r="22" fill="#C9D6DA"/><path d="M60 4 A22 22 0 0 0 60 48 Z" fill="#D9482B"/><rect x="38" y="54" width="44" height="72" rx="12" fill="#C9D6DA"/><path d="M30 64 L16 122" stroke="#C9D6DA" stroke-width="14" stroke-linecap="round"/><path d="M90 64 L104 122" stroke="#C9D6DA" stroke-width="14" stroke-linecap="round"/><path d="M49 134 L46 204" stroke="#C9D6DA" stroke-width="16" stroke-linecap="round"/><path d="M71 134 L74 204" stroke="#C9D6DA" stroke-width="16" stroke-linecap="round"/></g>
+<rect x="74" y="372" width="76" height="30" rx="15.0" fill="#C2410F"/><text x="112.2" y="391.5" font-size="16" fill="#FFFFFF" font-weight="bold" text-anchor="middle">G83.6</text>
+<rect x="214" y="90" width="184" height="336" rx="12" fill="#EAF4F7" stroke="#0E5E6F" stroke-width="2"/>
+<text x="306" y="120" font-size="18" fill="#0E5E6F" font-weight="bold" text-anchor="middle">Visage + bras</text>
+<g transform="translate(246,134)"><circle cx="60" cy="26" r="22" fill="#C9D6DA"/><path d="M60 4 A22 22 0 0 0 60 48 Z" fill="#D9482B"/><rect x="38" y="54" width="44" height="72" rx="12" fill="#C9D6DA"/><path d="M30 64 L16 122" stroke="#D9482B" stroke-width="14" stroke-linecap="round"/><path d="M90 64 L104 122" stroke="#C9D6DA" stroke-width="14" stroke-linecap="round"/><path d="M49 134 L46 204" stroke="#C9D6DA" stroke-width="16" stroke-linecap="round"/><path d="M71 134 L74 204" stroke="#C9D6DA" stroke-width="16" stroke-linecap="round"/></g>
+<rect x="268" y="354" width="76" height="30" rx="15.0" fill="#C2410F"/><text x="306.2" y="373.5" font-size="16" fill="#FFFFFF" font-weight="bold" text-anchor="middle">G83.6</text>
+<rect x="268" y="388" width="76" height="30" rx="15.0" fill="#C2410F"/><text x="306.2" y="407.5" font-size="16" fill="#FFFFFF" font-weight="bold" text-anchor="middle">G83.2</text>
+<rect x="408" y="90" width="184" height="336" rx="12" fill="#EAF4F7" stroke="#0E5E6F" stroke-width="2"/>
+<text x="500" y="120" font-size="18" fill="#0E5E6F" font-weight="bold" text-anchor="middle">Bras</text>
+<g transform="translate(440,134)"><circle cx="60" cy="26" r="22" fill="#C9D6DA"/><rect x="38" y="54" width="44" height="72" rx="12" fill="#C9D6DA"/><path d="M30 64 L16 122" stroke="#D9482B" stroke-width="14" stroke-linecap="round"/><path d="M90 64 L104 122" stroke="#C9D6DA" stroke-width="14" stroke-linecap="round"/><path d="M49 134 L46 204" stroke="#C9D6DA" stroke-width="16" stroke-linecap="round"/><path d="M71 134 L74 204" stroke="#C9D6DA" stroke-width="16" stroke-linecap="round"/></g>
+<rect x="462" y="372" width="76" height="30" rx="15.0" fill="#C2410F"/><text x="500.2" y="391.5" font-size="16" fill="#FFFFFF" font-weight="bold" text-anchor="middle">G83.2</text>
+<rect x="602" y="90" width="184" height="336" rx="12" fill="#EAF4F7" stroke="#0E5E6F" stroke-width="2"/>
+<text x="694" y="120" font-size="18" fill="#0E5E6F" font-weight="bold" text-anchor="middle">Jambe</text>
+<g transform="translate(634,134)"><circle cx="60" cy="26" r="22" fill="#C9D6DA"/><rect x="38" y="54" width="44" height="72" rx="12" fill="#C9D6DA"/><path d="M30 64 L16 122" stroke="#C9D6DA" stroke-width="14" stroke-linecap="round"/><path d="M90 64 L104 122" stroke="#C9D6DA" stroke-width="14" stroke-linecap="round"/><path d="M49 134 L46 204" stroke="#D9482B" stroke-width="16" stroke-linecap="round"/><path d="M71 134 L74 204" stroke="#C9D6DA" stroke-width="16" stroke-linecap="round"/></g>
+<rect x="656" y="372" width="76" height="30" rx="15.0" fill="#C2410F"/><text x="694.2" y="391.5" font-size="16" fill="#FFFFFF" font-weight="bold" text-anchor="middle">G83.1</text>
+<rect x="796" y="90" width="184" height="336" rx="12" fill="#FDECE8" stroke="#D9482B" stroke-width="2"/>
+<text x="888" y="120" font-size="18" fill="#8A2510" font-weight="bold" text-anchor="middle">Bras + jambe</text>
+<g transform="translate(828,134)"><circle cx="60" cy="26" r="22" fill="#C9D6DA"/><rect x="38" y="54" width="44" height="72" rx="12" fill="#C9D6DA"/><path d="M30 64 L16 122" stroke="#D9482B" stroke-width="14" stroke-linecap="round"/><path d="M90 64 L104 122" stroke="#C9D6DA" stroke-width="14" stroke-linecap="round"/><path d="M49 134 L46 204" stroke="#D9482B" stroke-width="16" stroke-linecap="round"/><path d="M71 134 L74 204" stroke="#C9D6DA" stroke-width="16" stroke-linecap="round"/></g>
+<rect x="844" y="372" width="87" height="30" rx="15.0" fill="#C2410F"/><text x="887.6" y="391.5" font-size="16" fill="#FFFFFF" font-weight="bold" text-anchor="middle">G81.0-</text>
+<rect x="20" y="444" width="960" height="112" rx="12" fill="#FDECE8" stroke="#D9482B" stroke-width="2"/>
+<text x="40" y="474" font-size="18" fill="#8A2510" font-weight="bold">Bras + jambe : la durée donne le 5ᵉ caractère</text>
+<rect x="40" y="498" width="95" height="32" rx="16.0" fill="#C2410F"/><text x="87.7" y="519.5" font-size="18" fill="#FFFFFF" font-weight="bold" text-anchor="middle">G81.00</text>
+<text x="146" y="520" font-size="16" fill="#222">plus de 24 heures</text>
+<rect x="352" y="498" width="95" height="32" rx="16.0" fill="#C2410F"/><text x="399.7" y="519.5" font-size="18" fill="#FFFFFF" font-weight="bold" text-anchor="middle">G81.01</text>
+<text x="458" y="520" font-size="16" fill="#222">moins de 24 heures</text>
+<rect x="664" y="498" width="95" height="32" rx="16.0" fill="#C2410F"/><text x="711.7" y="519.5" font-size="18" fill="#FFFFFF" font-weight="bold" text-anchor="middle">G81.08</text>
+<text x="770" y="520" font-size="16" fill="#222">durée inconnue</text>
+</svg>

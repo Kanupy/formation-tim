@@ -127,6 +127,8 @@ C'est un autre problème de santé présent pendant le séjour. Il est significa
 
 On ne code que les actes **réalisés pendant le séjour**, avec leur **date** : depuis 2026, un acte CCAM sans date bloque le groupage.
 
+> 💡 Pour s'entraîner à choisir le DP, le DR et les DAS : [module 13](../13-choix-dp-dr-das/README.md).
+
 ## 1.7 Un dossier, pas à pas
 
 Mme L., 68 ans, diabétique de type 2 sous insuline, vient de chez elle pour fièvre, toux et essoufflement. Elle reste 8 nuits en pneumologie. Compte rendu : « pneumopathie, sans germe retrouvé, avec insuffisance respiratoire aiguë hypoxique ; oxygène ; insuline adaptée ; ancienne appendicectomie ». Retour à domicile.

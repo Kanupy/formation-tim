@@ -9,6 +9,7 @@
 
 Modules de formation destinés aux **techniciens de l'information médicale (TIM)**.
 Le **module 00** pose les bases du PMSI MCO et de la T2A, pour les nouveaux TIM et les internes en stage au DIM.
+Le **module 13** donne la méthode pour lire un dossier et choisir le DP, le DR et les DAS.
 Chaque module clinique associe :
 
 1. une partie **physiopathologie**, pour comprendre la maladie et savoir lire un dossier médical ;
@@ -24,6 +25,7 @@ Chaque module clinique associe :
 | N° | Thème | Référentiels |
 |----|-------|--------------|
 | 00 | [Les bases du PMSI MCO et de la T2A](modules/00-pmsi-t2a/) : à suivre en premier | 2026 (nouveautés 2027) |
+| 13 | [Choisir le DP, le DR et les DAS](modules/13-choix-dp-dr-das/) : à lire après le module 00 | 2026 (textes 2027 vérifiés) |
 | 07 | [Le PMSI SMR et son financement](modules/07-pmsi-smr/) : à lire après le module 00 | 2026 (nouveautés 2027) |
 | 08 | [Le PMSI en psychiatrie et son financement](modules/08-pmsi-psy/) : à lire après le module 00 | 2026 (nouveautés 2027) |
 | 01 | [Insuffisance cardiaque](modules/01-insuffisance-cardiaque/) | 2026 |

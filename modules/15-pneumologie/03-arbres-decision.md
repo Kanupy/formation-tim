@@ -42,11 +42,11 @@ Dans tous les cas : ajouter la **résistance** (U82, U83) si elle a changé le t
 
 ```mermaid
 flowchart TD
-    S(["BPCO écrite<br/>dans le dossier"]) --> P{"Épisode aigu ?"}
-    P -- "Non" --> A["J44.8 ou J44.9,<br/>en DAS si prise en charge"]
-    P -- "Oui" --> Q{"Pneumopathie écrite,<br/>avec une image ?"}
+    S(["BPCO écrite<br/>dans le dossier"]) --> Q{"Pneumopathie écrite,<br/>avec une image ?"}
     Q -- "Oui" --> B["Voir l'étape 2 :<br/>BPCO et pneumopathie"]
-    Q -- "Non" --> G{"Grippe ?"}
+    Q -- "Non" --> P{"Épisode aigu ?"}
+    P -- "Non" --> A["J44.8 ou J44.9,<br/>en DAS si prise en charge"]
+    P -- "Oui" --> G{"Grippe ?"}
     G -- "Oui" --> C["J10.- ou J11.-<br/>+ J44.1 ou J44.9"]
     G -- "Non" --> I{"Infection des<br/>bronches écrite ?"}
     I -- "Oui" --> D["DP = J44.0"]

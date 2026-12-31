@@ -17,9 +17,9 @@
 # Les modules et les domaines s'affichent dans l'ordre de ce fichier.
 
 - numero: "00"
-  titre: Les bases du PMSI et de la T2A
+  titre: Les bases du PMSI MCO et de la T2A
   domaine: Pour commencer
-  resume: Suivre un séjour du dossier au tarif. Pour les nouveaux TIM et les internes en stage au DIM.
+  resume: Suivre un séjour de médecine, chirurgie ou obstétrique, du dossier au tarif. Pour les nouveaux TIM et les internes en stage au DIM.
   dossier: 00-pmsi-t2a
   duree: 3 h 30
   etat: Tarifs 2026, nouveautés 2027

@@ -1,4 +1,4 @@
-# 1. Le PMSI : décrire le séjour
+# 1. Le PMSI MCO : décrire le séjour
 
 ## 1.1 À quoi sert le PMSI ?
 

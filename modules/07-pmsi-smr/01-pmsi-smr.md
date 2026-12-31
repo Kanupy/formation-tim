@@ -99,7 +99,7 @@ On ne code pas l'antécédent guéri, ni la maladie stabilisée qui n'a demandé
 
 > ⚠️ **Chaque RHS se code pour sa semaine.** Recopier les diagnostics de la semaine précédente est le piège le plus courant : une cystite guérie le 10 mars n'a plus sa place dans le RHS du 23.
 
-> 💡 **Z75.1**, attente de place dans un autre établissement, ne se code en MMP que si l'attente est la **seule** raison de la présence. Ce code n'oriente vers aucun groupe : sans **AE** qui dise pourquoi le patient a besoin de cette place (une démence, par exemple), le RHS part en erreur.
+> 💡 **Z75.1**, attente de place dans un autre établissement, ne se code en MMP que si l'attente est la **seule** raison de la présence. Ce code n'oriente vers aucun groupe : sans **AE** qui dise pourquoi le patient a besoin de cette place (une démence, par exemple), le RHS part en erreur (manuel des GME 2026, volume 1, point 2.2.1, page 18).
 
 ## 1.5 La dépendance : la grille AVQ
 

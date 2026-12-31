@@ -120,13 +120,14 @@
 .tim-exemples > .tim-code:not(.est-visible) { visibility: hidden; }
 .tim-code__source { display: block; margin-top: .25rem; }
 .tim-code figcaption a { color: #fff; text-decoration: underline; text-underline-offset: 2px; }
-.tim-exemples__points { grid-area: 2 / 1; display: flex; gap: .5rem; margin-top: 1rem; }
-.tim-exemples__points button {
-  width: .6rem; height: .6rem; padding: 0; border-radius: 50%; cursor: pointer;
-  border: 1.5px solid rgba(255,255,255,.7); background: transparent;
+.tim-exemples__actions { grid-area: 2 / 1; display: flex; gap: 1.2rem; margin-top: .7rem; }
+.tim-exemples__actions[hidden], .tim-exemples__actions button[hidden] { display: none; }
+.tim-exemples__actions button {
+  padding: .35rem 0; font-size: .72rem; color: rgba(255,255,255,.85); cursor: pointer;
+  text-decoration: underline; text-underline-offset: 3px;
 }
-.tim-exemples__points button[aria-current="true"] { background: #fff; border-color: #fff; }
-.tim-exemples__points button:focus-visible { outline: 3px solid var(--tim-bleu); outline-offset: 2px; }
+.tim-exemples__actions button:hover { color: #fff; }
+.tim-exemples__actions button:focus-visible { outline: 3px solid var(--tim-bleu); outline-offset: 2px; }
 
 @media (prefers-reduced-motion: no-preference) {
   .tim-code.est-visible { animation: tim-apparait .4s ease-out both; }
@@ -267,3 +268,6 @@
 
 /* Accueil : avertissement sur les règles de l'établissement */
 .md-typeset .tim-avis { border-left: 4px solid var(--tim-orange); background: var(--tim-puce-fond); padding: .7em 1em; border-radius: 0 4px 4px 0; }
+
+/* Menu latéral : modules repliés, celui que l'on lit est déplié et en gras */
+.md-nav--primary > .md-nav__list > .md-nav__item--active > .md-nav__container > .md-nav__link { font-weight: 700; }

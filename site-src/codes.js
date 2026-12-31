@@ -33,29 +33,43 @@
 })();
 
 // Accueil : les exemples de codes du bandeau (un par module) défilent toutes les 7 s.
-// Pause au survol ou au clavier ; pas de défilement si l'utilisateur réduit les animations.
+// Arrêt par le bouton « Pause », au survol ou au clavier ; pas de défilement automatique si
+// l'utilisateur réduit les animations (il garde « Exemple suivant »).
 (function () {
   var zone = document.querySelector("[data-tim-exemples]");
   if (!zone) return;
   var figures = zone.querySelectorAll(".tim-code");
-  var points = zone.querySelectorAll(".tim-exemples__points button");
   if (figures.length < 2) return;
-  var courant = 0, pause = false;
+  var boutonPause = zone.querySelector("[data-tim-pause]");
+  var courant = 0, survol = false, clavier = false, arret = false, minuteur;
   function montrer(i) {
     figures[courant].setAttribute("aria-hidden", "true");
     figures[courant].classList.remove("est-visible");
-    points[courant].removeAttribute("aria-current");
     courant = i;
     figures[courant].removeAttribute("aria-hidden");
     void figures[courant].offsetWidth; // relance l'animation du soulignement
     figures[courant].classList.add("est-visible");
-    points[courant].setAttribute("aria-current", "true");
   }
-  points.forEach(function (b, i) { b.addEventListener("click", function () { montrer(i); }); });
-  zone.addEventListener("mouseenter", function () { pause = true; });
-  zone.addEventListener("mouseleave", function () { pause = false; });
-  zone.addEventListener("focusin", function () { pause = true; });
-  zone.addEventListener("focusout", function () { pause = false; });
-  if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-  setInterval(function () { if (!pause) montrer((courant + 1) % figures.length); }, 7000);
+  function suivant() { montrer((courant + 1) % figures.length); }
+  function relancer() {
+    clearInterval(minuteur);
+    minuteur = setInterval(function () { if (!survol && !clavier && !arret) suivant(); }, 7000);
+  }
+  var fixe = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  zone.querySelector("[data-tim-suivant]").addEventListener("click", function () {
+    suivant();
+    if (!fixe) relancer();
+  });
+  zone.querySelector(".tim-exemples__actions").hidden = false;
+  if (fixe) { boutonPause.hidden = true; return; }
+  boutonPause.addEventListener("click", function () {
+    arret = !arret;
+    boutonPause.textContent = arret ? "Reprendre" : "Pause";
+  });
+  // pointerenter filtré : sur écran tactile, un appui ne doit pas bloquer le défilement.
+  zone.addEventListener("pointerenter", function (e) { survol = e.pointerType === "mouse"; });
+  zone.addEventListener("pointerleave", function () { survol = false; });
+  zone.addEventListener("focusin", function (e) { clavier = e.target.matches(":focus-visible"); });
+  zone.addEventListener("focusout", function () { clavier = false; });
+  relancer();
 })();

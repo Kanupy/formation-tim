@@ -38,6 +38,7 @@ with tarfile.open(fileobj=io.BytesIO(octets)) as t:
         pathlib.Path("build-docs/javascripts", cible).write_bytes(t.extractfile("package/" + source).read())
 PY
 # Accueil : le bandeau (site-src/overrides/home.html) remplace le logo et le titre du README.
+# Pas de menu latéral sur ordinateur : les cartes en tiennent lieu (le menu ☰ du téléphone reste).
 python3 - <<'PY'
 import re
 p = "build-docs/index.md"
@@ -47,7 +48,7 @@ s = re.sub(r'^# .*\n', "# Présentation\n", s, count=1, flags=re.M)
 s = s.replace(" (Mermaid, affichés directement par GitHub)", "").replace(" (SVG originaux)", "")
 s = s.split("<!-- depot -->")[0]  # la suite ne concerne que le dépôt, pas les TIM
 s = re.sub(r"^> (📌 .*)$", r'<p class="tim-avis" markdown="1">\1</p>', s, count=1, flags=re.M)
-open(p, "w", encoding="utf-8").write("---\ntemplate: home.html\ntitle: Accueil\n---\n\n" + s)
+open(p, "w", encoding="utf-8").write("---\ntemplate: home.html\ntitle: Accueil\nhide:\n  - navigation\n---\n\n" + s)
 PY
 # Accueil et menu générés depuis modules/catalogue.yml (cartes des modules, mkdocs-site.yml).
 python3 site-src/catalogue.py

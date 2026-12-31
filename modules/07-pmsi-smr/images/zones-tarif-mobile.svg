@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 612" width="400" height="612" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Le tarif selon la durée du séjour</title>
+<desc id="d">GME 0831SB1, tarif public 2026 hors coefficients. De 1 à 21 jours, zone basse : le tarif augmente de 234,97 euros par jour. De 22 à 28 jours : 5 169,42 euros. De 29 à 35 jours : 6 416,71 euros. De 36 à 42 jours : 7 842,86 euros. Au-delà de 42 jours, zone haute : 183,49 euros de plus par jour.</desc>
+<rect width="400" height="612" rx="14" fill="#FFFFFF"/>
+<text x="20" y="36" font-size="19" fill="#0E5E6F" font-weight="bold" text-anchor="start">Le tarif selon la durée du séjour</text>
+<text x="20" y="62" font-size="15.5" fill="#444" text-anchor="start">0831SB1, tarif public 2026,</text>
+<text x="20" y="83" font-size="15.5" fill="#444" text-anchor="start">hors coefficients</text>
+<rect x="171.3" y="130" width="116.0" height="280" fill="#E3F1F4"/>
+<path d="M58 410.0 H384" stroke="#444" stroke-width="1.2"/>
+<text x="50" y="415.0" font-size="15" fill="#555" text-anchor="end">0</text>
+<path d="M58 323.3 H384" stroke="#D5DCDE" stroke-width="1.2"/>
+<text x="50" y="328.3" font-size="15" fill="#555" text-anchor="end">4 k€</text>
+<path d="M58 236.7 H384" stroke="#D5DCDE" stroke-width="1.2"/>
+<text x="50" y="241.7" font-size="15" fill="#555" text-anchor="end">8 k€</text>
+<path d="M58 150.0 H384" stroke="#D5DCDE" stroke-width="1.2"/>
+<text x="50" y="155.0" font-size="15" fill="#555" text-anchor="end">12 k€</text>
+<path d="M171.3 130 V410" stroke="#0E5E6F" stroke-width="1.5" stroke-dasharray="5 4"/>
+<path d="M287.3 130 V410" stroke="#0E5E6F" stroke-width="1.5" stroke-dasharray="5 4"/>
+<path d="M58.0 404.9 L171.3 300.5" stroke="#0E5E6F" stroke-width="4" fill="none" stroke-linecap="round"/>
+<path d="M171.3 298.0 H209.9" stroke="#E4572E" stroke-width="6"/>
+<path d="M209.9 271.0 H248.6" stroke="#E4572E" stroke-width="6"/>
+<path d="M248.6 240.1 H287.3" stroke="#E4572E" stroke-width="6"/>
+<path d="M287.3 240.1 L384.0 168.5" stroke="#0E5E6F" stroke-width="4" fill="none" stroke-linecap="round"/>
+<text x="58.0" y="432" font-size="15" fill="#444" text-anchor="middle">1</text>
+<text x="174.0" y="432" font-size="15" fill="#444" text-anchor="middle">22</text>
+<text x="284.5" y="432" font-size="15" fill="#444" text-anchor="middle">42</text>
+<text x="384.0" y="432" font-size="15" fill="#444" text-anchor="middle">60</text>
+<text x="221.0" y="454" font-size="15.5" fill="#444" text-anchor="middle">Journées de présence</text>
+<text x="113.3" y="122" font-size="15.5" fill="#0E5E6F" font-weight="bold" text-anchor="middle">Basse</text>
+<text x="229.3" y="122" font-size="15.5" fill="#0E5E6F" font-weight="bold" text-anchor="middle">Forfaitaire</text>
+<text x="339.8" y="122" font-size="15.5" fill="#0E5E6F" font-weight="bold" text-anchor="middle">Haute</text>
+<rect x="20" y="474" width="14" height="14" rx="3" fill="#0E5E6F"/>
+<text x="44" y="486" font-size="15.5" fill="#222" text-anchor="start">Zone basse : + 234,97 € par jour</text>
+<rect x="20" y="500" width="14" height="14" rx="3" fill="#E4572E"/>
+<text x="44" y="512" font-size="15.5" fill="#222" text-anchor="start">22 à 28 jours : 5 169,42 €</text>
+<rect x="20" y="526" width="14" height="14" rx="3" fill="#E4572E"/>
+<text x="44" y="538" font-size="15.5" fill="#222" text-anchor="start">29 à 35 jours : 6 416,71 €</text>
+<rect x="20" y="552" width="14" height="14" rx="3" fill="#E4572E"/>
+<text x="44" y="564" font-size="15.5" fill="#222" text-anchor="start">36 à 42 jours : 7 842,86 €</text>
+<rect x="20" y="578" width="14" height="14" rx="3" fill="#0E5E6F"/>
+<text x="44" y="590" font-size="15.5" fill="#222" text-anchor="start">Zone haute : + 183,49 € par jour</text>
+</svg>

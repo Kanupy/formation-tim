@@ -133,6 +133,7 @@ Femme de 84 ans, hospitalisée en **gastroentérologie** pour méléna. Hémoglo
 - **DAS : D62** anémie posthémorragique aiguë ; **I21.48** infarctus sans sus-décalage, « autres prises en charge ».
 - **Pourquoi I21 ?** Par convention, le type 2 se code comme les autres infarctus (fascicule ATIH).
 - **Pourquoi 8 ?** Le traitement vise l'anémie, pas la reperfusion. Lecture du fascicule à **valider avec le DIM**.
+- **Pourquoi pas I21.9- ?** Ce code vaut pour un **MINOCA**, qui suppose une coronarographie sans obstruction. Ici, elle n'a pas été faite, et l'absence de sus-décalage est connue.
 - **CMA** : I21.48 (niveau 2) compte avec un DP K25.4. **D62 ne compte pas** : il est exclu par ce DP.
 - Si le cardiologue avait écrit « élévation de troponine sur anémie », **pas de I21**.
 

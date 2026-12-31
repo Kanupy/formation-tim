@@ -15,7 +15,7 @@
 |---|---|---|
 | Angor instable / stable | **I20.0** / **I20.8** | 2 / non |
 | ST+ antérieur / inférieur / autre paroi | **I21.0-** / **I21.1-** / **I21.2-** | 3 (initiale), 2 (autre) |
-| ST− (NSTEMI) | **I21.4-** | 3 / 2 |
+| ST− (NSTEMI) ; MINOCA | **I21.4-** ; **I21.9-** | 3 / 2 |
 | Athérome coronaire ; infarctus ancien | **I25.1** ; **I25.2** | non |
 | Choc cardiogénique ; arrêt réanimé | **R57.0** ; **I46.0** | 3 |
 | FV ; BAV complet ; insuffisance cardiaque | **I49.0** ; **I44.2** ; **I50.-** | 2 |

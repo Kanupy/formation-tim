@@ -27,7 +27,9 @@ flowchart TD
     D -- "Oui" --> I252["I25.2"]
     D -- "Non" --> R{"Un autre infarctus dans<br/>les 28 jours précédents,<br/>hors thrombose de stent ?"}
     R -- "Oui" --> I22["I22.-<br/>selon la paroi"]
-    R -- "Non" --> ST{"Sus-décalage de ST ?"}
+    R -- "Non" --> M{"Le médecin conclut-il<br/>à un MINOCA ?"}
+    M -- "Oui" --> I219M["I21.9-"]
+    M -- "Non" --> ST{"Sus-décalage de ST ?"}
     ST -- "Non, ou ECG<br/>non interprétable" --> I214["I21.4-"]
     ST -- "Information absente" --> I219["I21.9-<br/>après avoir cherché l'ECG"]
     ST -- "Oui" --> P{"Quelle paroi ?"}

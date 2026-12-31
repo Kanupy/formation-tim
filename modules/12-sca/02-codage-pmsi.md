@@ -19,7 +19,8 @@
 | SCA **ST+**, **autre** paroi (latéral, postérieur, septal) | **I21.2-** | 3 / 2 |
 | SCA **ST+**, paroi non précisée | **I21.3-** | 3 / 2 |
 | SCA **ST−** avec troponine élevée (NSTEMI) | **I21.4-** | 3 / 2 |
-| Infarctus **sans précision**, **MINOCA** (AGORA n° 232123) | **I21.9-** | 3 / 2 |
+| **MINOCA** : infarctus à coronaires non obstruées (AGORA n° 232123) | **I21.9-** | 3 / 2 |
+| Infarctus **sans précision** | **I21.9-** | 3 / 2 |
 | Occlusion coronaire aiguë **sans** infarctus | **I24.0** | 2 |
 
 « 3 / 2 » : niveau 3 en prise en charge initiale, niveau 2 en « autre prise en charge » (voir 2.3).
@@ -114,6 +115,15 @@ Après une **intervention chirurgicale** : **I21.-** + **T81.8** + **Y83.-** (gu
 - pour le 5ᵉ caractère, le texte réserve le « 0 » à la prise en charge qui vise la reperfusion. Traité seulement par la transfusion ou le remplissage, un type 2 relève donc plutôt du **8** (**I21.48**).
 
 > ⚠️ Ce dernier point est une **lecture du fascicule**, pas un exemple écrit par l'ATIH : à valider par le médecin DIM.
+
+### Type 2 ou MINOCA ?
+
+| Le médecin conclut à… | Code |
+|---|---|
+| **MINOCA** : la coronarographie ne montre pas d'obstruction | **I21.9-** (AGORA n° 232123 : I21.4- décrit les SCA « classiques ») |
+| **Infarctus de type 2**, sans sus-décalage de ST, sans conclusion de MINOCA | **I21.4-** (convention du fascicule et consigne de 2016) |
+
+Sans coronarographie, on ne parle pas de MINOCA. En DAS, **I21.48** et **I21.98** ont le **même niveau de CMA** (2) et la même liste d'exclusions : le choix porte sur la justesse du code.
 
 ### Tako-tsubo, dissection, angor à coronaires saines
 

@@ -30,6 +30,19 @@
       - "racine médicale : pneumonies et pleurésies banales"
       - "niveau de sévérité : 3 sur 4"
 
+- numero: "13"
+  titre: Choisir le DP, le DR et les DAS
+  domaine: Pour commencer
+  resume: Lire un dossier avec méthode et mettre chaque diagnostic à sa place, avec 24 cas courts et 2 dossiers complets. À suivre après le module 00.
+  dossier: 13-choix-dp-dr-das
+  duree: 4 h
+  etat: Référentiels 2026, textes 2027 vérifiés
+  exemple:
+    code: ["Z08", ".0"]
+    parties:
+      - "catégorie : examen de contrôle après traitement d'une tumeur maligne"
+      - "sous-catégorie : après traitement chirurgical (DP, avec le cancer en DR)"
+
 - numero: "07"
   titre: Le PMSI SMR et son financement
   domaine: Pour commencer

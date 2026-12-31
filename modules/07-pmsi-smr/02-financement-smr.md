@@ -122,11 +122,19 @@ Deux actes oubliés sur une venue peuvent suffire à changer de groupe pour tout
 
 ## 2.6 Suppléments, coefficients et part du patient
 
-**Suppléments**, ajoutés au GMT :
+**Suppléments**, qui s'ajoutent au GMT :
 
-- le **transport** : transfert définitif vers un autre établissement, transfert provisoire pour un acte ou une consultation, permission, selon la distance ;
-- la **dialyse péritonéale** ;
-- depuis 2026, un supplément de **17 € par jour** pour certains patients atteints de cancer, dans les unités autorisées en oncologie.
+| Supplément | Quand ? | Combien ? |
+|---|---|---|
+| Transport **ST4** | Transfert vers un autre établissement pour **plus de 2 jours** | Selon la distance, une fois par séjour |
+| Transport **ST5** | Aller-retour pour un acte ou une consultation **externe** | Selon la distance, à chaque aller-retour |
+| Transport **ST6** | **Permission** de sortie | Selon la distance, à chaque aller-retour |
+| **Dialyse péritonéale** | Dialyse poursuivie pendant le séjour, automatisée (DPA) ou manuelle (DPCA) | Forfait par **semaine** de traitement, facturé par la structure de dialyse |
+| **Cancérologie** (ONC), nouveau en 2026 | Tumeur maligne (8 groupes nosologiques) **et** unité autorisée en oncologie | **17 € par jour** |
+
+> ⚠️ **Pas de ST5 pendant une prestation** faite dans un autre établissement ou un autre champ (voir [3.7](03-arbres-decision.md#37-un-acte-realise-hors-de-letablissement)).
+
+Les 8 groupes du supplément cancérologie : **0106**, **0303**, **0403**, **0603**, **0821**, **0912**, **1103** et **1603**. Une MMP ou une AE imprécise, qui oriente vers un autre groupe, fait donc perdre le supplément.
 
 **Coefficients**, qui multiplient les tarifs : le coefficient **géographique** (7 % en Île-de-France, 11 % en Corse, de 27 à 34 % outre-mer), un coefficient lié aux revalorisations salariales, un coefficient prudentiel. Le montant réellement perçu n'est donc jamais exactement celui de la grille.
 

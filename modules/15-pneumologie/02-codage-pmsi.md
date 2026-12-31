@@ -1,6 +1,6 @@
 # 2. Codage PMSI MCO en pneumologie
 
-> 📚 Vérifié sur les référentiels **2026** : CIM-10 FR à usage PMSI, **guide méthodologique MCO 2026** (BO du 29 avril 2026), **fascicule de codage ATIH « Maladies infectieuses »** (mise à jour 2023), **manuel des GHM 2026** (annexes des CMA et listes d'exclusion ; CMD 04), **CCAM descriptive à usage PMSI 2026** et **CoCoA 2026**. Les numéros AGORA cités sont ceux repris par CoCoA, sauf la réponse sur BPCO et pneumopathie (2.3).
+> 📚 Vérifié sur les référentiels **2026** : CIM-10 FR à usage PMSI, **guide méthodologique MCO 2026** (BO du 29 avril 2026), **fascicule de codage ATIH « Maladies infectieuses »** (mise à jour 2023), **manuel des GHM 2026** (annexes des CMA et listes d'exclusion ; CMD 04), **CCAM descriptive à usage PMSI 2026** et **CoCoA 2026**. Les numéros AGORA cités sont ceux repris par CoCoA.
 
 ## 2.1 La règle de départ : la maladie d'abord, la gravité ensuite
 
@@ -110,7 +110,7 @@ Le fascicule ATIH donne l'exemple d'une pneumopathie sans germe avec choc septiq
 
 > 📖 **Guide méthodologique 2026, règle D6** : quand la CIM-10 a un code spécial pour la poussée aiguë, il est le DP, et non la maladie chronique. Exemples du guide : exacerbation de BPCO **J44.1**, état de mal asthmatique **J46**.
 
-- **BPCO et bronchite aiguë** : **J44.0** seul. La CIM-10 exclut J44.0 et J44.1 du groupe J20-J22 (voir plus bas).
+- **BPCO et bronchite aiguë** : **J44.0** seul. La CIM-10 exclut J44.0 et J44.1 du groupe J20-J22.
 - **BPCO et grippe** : la CIM-10 exclut la grippe de J44.0. On code la grippe **J10.-**, avec J44.1 si l'exacerbation est écrite, ou J44.9.
 - « **Asthme obstructif chronique** » se code en **J44**, pas en J45.
 - **Asthme aigu grave avec insuffisance respiratoire aiguë** : DP **J46**, DAS **J96.0-** si les critères sont réunis (AGORA n° 123106). Avec un DP J46, J96.0- compte. Avec un DP **J45.-**, elle ne compte **pas** : bien distinguer la crise simple de l'asthme aigu grave.
@@ -119,28 +119,11 @@ Le fascicule ATIH donne l'exemple d'une pneumopathie sans germe avec choc septiq
 
 ### Pneumopathie chez un patient atteint de BPCO
 
-Les deux codes **s'associent** : l'infection et la maladie chronique se codent **séparément**. Le DP dépend de la **situation clinique** et des diagnostics de sortie.
+Les deux codes **peuvent être associés** : **J44.-** et la **pneumopathie**. Le **DP dépend du contexte clinique**, c'est-à-dire de ce qui a surtout motivé la prise en charge.
 
-> 📖 **Réponse AGORA sur ce cas** (elle renvoie à la réponse n° 213824). Une exacerbation est l'aggravation de la maladie chronique ; elle n'équivaut pas à une infection superposée, même si une infection peut la déclencher. L'ATIH parle de **propositions** : les consignes ne sont « pas encore précisées ».
-
-| Diagnostics de sortie | DP | DAS |
-|---|---|---|
-| **Insuffisance respiratoire aiguë** avec hypoxie sur BPCO, et pneumopathie **sans germe** | **J44.1** | **J18.-**, et **J96.0-** si les critères sont réunis |
-| **Pneumopathie à germe identifié** (exemple : pneumocoque) **et exacerbation** de BPCO | **J13** | **J44.1** |
-| **Pneumopathie**, avec une BPCO **sous-jacente**, sans exacerbation écrite | La **pneumopathie** | **J44.0** |
-
-- **Deux questions à poser** : le médecin a-t-il écrit une **exacerbation** ? Qu'est-ce qui a surtout motivé la prise en charge, la **décompensation** de la BPCO ou l'**infection** ?
-- Ces lignes sont des exemples, pas une règle automatique. Un dossier qui n'y ressemble pas se discute avec le **médecin DIM**.
-- J44.- et la pneumopathie **s'excluent** comme CMA, dans les deux sens : **J96.0-** est alors le code qui décrit la gravité.
-- La **racine** suit le DP : **04M20** avec J44.1, **04M05** avec J13 ou J18.- (04M07 pour J15.0, J15.1, J15.2).
-
-La condition est la même partout : une **pneumopathie écrite**, avec une image.
-
-### Surinfection bronchique sans pneumopathie
-
-Crachats purulents, radiographie sans foyer : ce module retient **J44.0 seul**, en DP si c'est le motif du séjour. La CIM-10 exclut en effet J44.0 et J44.1 du groupe J20-J22.
-
-> ⚠️ La même réponse AGORA propose aussi **J20.- en DP et J44.0 en DAS** pour une surinfection bronchique sur BPCO. Cette association contredit la note d'exclusion de la CIM-10 : à valider avec le médecin DIM.
+- La pneumopathie doit être **écrite**, avec une image. Une BPCO avec crachats purulents et radiographie sans foyer se code **J44.0** seul.
+- Les deux codes **s'excluent** comme CMA, dans les deux sens : si les critères sont réunis, c'est **J96.0-** qui décrit la gravité.
+- La **racine** suit le DP : **04M20** avec J44.0 ou J44.1, **04M05** ou **04M07** avec la pneumopathie, selon le germe.
 
 ## 2.4 L'insuffisance respiratoire
 
@@ -357,8 +340,8 @@ Vérifié le 31 décembre 2026 sur les textes en ligne :
 | J96.0- avec J80 | **J80** seul |
 | J96.1- parce que la BPCO est « sévère » | PaO₂ inférieure à 60 mmHg **prolongée** nécessaire |
 | Exacerbation de BPCO codée J44.9 | **J44.1**, ou **J44.0** si infection |
-| J44.0 et J20.9 ensemble | **J44.0** seul (voir la réserve en 2.3) |
-| Pneumopathie chez un BPCO : un seul des deux codes | **Associer** J44.0 ou J44.1 et la pneumopathie ; le DP dépend du contexte |
+| J44.0 et J20.9 ensemble | **J44.0** seul |
+| Pneumopathie chez un BPCO : un seul des deux codes | **Associer** J44.- et la pneumopathie ; le DP dépend du contexte |
 | J18.9 alors que le germe est au laboratoire | **J13, J14, J15.-**, A48.1… |
 | Légionellose codée J15.8 | **A48.1** |
 | Fausse route codée J18.9 | **J69.0** si l'inhalation est écrite |

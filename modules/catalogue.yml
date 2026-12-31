@@ -137,6 +137,19 @@
       - "catégorie : autres sepsis"
       - "sous-catégorie : autres germes Gram négatif (dont E. coli)"
 
+- numero: "09"
+  titre: Coder les soins critiques
+  domaine: Réanimation et urgences
+  resume: Vérifier un IGS II, choisir entre REA, STF et SRC, repérer les actes marqueurs et s'y retrouver dans la réforme des autorisations.
+  dossier: 09-soins-critiques
+  duree: 3 h 30
+  etat: Référentiels et tarifs 2026
+  exemple:
+    code: ["J95", ".2"]
+    parties:
+      - "catégorie : troubles respiratoires après un acte"
+      - "sous-catégorie : insuffisance pulmonaire aiguë après chirurgie non thoracique"
+
 - numero: "10"
   titre: Obstétrique
   domaine: Obstétrique

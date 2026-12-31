@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 616" width="1000" height="616" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Où se gagnent les points de l&#x27;IGS II</title>
+<desc id="d">Nombre maximal de points par variable, et la situation qui le donne : Glasgow, 26 points (avant la sédation) ; Âge, 18 points (80 ans et plus) ; Maladie chronique, 17 points (sida) ; Pression systolique, 13 points (moins de 70 mmHg) ; Leucocytes, 12 points (moins de 1 G/L) ; Fréquence cardiaque, 11 points (moins de 40/min) ; PaO₂/FiO₂, 11 points (moins de 100, sous ventilation) ; Diurèse, 11 points (moins de 0,5 L) ; Urée, 10 points (30 mmol/L et plus) ; Bilirubine, 9 points (102,6 µmol/L et plus) ; Type d&#x27;admission, 8 points (chirurgie non programmée) ; Bicarbonates, 6 points (moins de 15 mmol/L) ; Sodium, 5 points (moins de 125 mmol/L) ; Température, 3 points (39 °C et plus) ; Potassium, 3 points (moins de 3 ou 5 et plus). Total maximal : 163.</desc>
+<rect width="1000" height="616" rx="14" fill="#FFFFFF"/>
+<text x="40" y="42" font-size="22" fill="#0E5E6F" font-weight="bold" text-anchor="start">Où se gagnent les points de l&#x27;IGS II</text>
+<text x="40" y="68" font-size="16" fill="#444" text-anchor="start">Nombre maximal de points par variable, sur un total de 163</text>
+<text x="245" y="110" font-size="16.5" fill="#222" font-weight="bold" text-anchor="end">Glasgow</text>
+<path d="M260 92 H620.0 a4 4 0 0 1 4 4 V112 a4 4 0 0 1 -4 4 H260 Z" fill="#C2410F"/>
+<text x="634" y="110" font-size="16.5" fill="#C2410F" font-weight="bold" text-anchor="start">26</text>
+<text x="666" y="110" font-size="15.5" fill="#555" text-anchor="start">avant la sédation</text>
+<text x="245" y="144" font-size="16.5" fill="#222" font-weight="bold" text-anchor="end">Âge</text>
+<path d="M260 126 H508.0 a4 4 0 0 1 4 4 V146 a4 4 0 0 1 -4 4 H260 Z" fill="#0E5E6F"/>
+<text x="522" y="144" font-size="16.5" fill="#0E5E6F" font-weight="bold" text-anchor="start">18</text>
+<text x="554" y="144" font-size="15.5" fill="#555" text-anchor="start">80 ans et plus</text>
+<text x="245" y="178" font-size="16.5" fill="#222" font-weight="bold" text-anchor="end">Maladie chronique</text>
+<path d="M260 160 H494.0 a4 4 0 0 1 4 4 V180 a4 4 0 0 1 -4 4 H260 Z" fill="#0E5E6F"/>
+<text x="508" y="178" font-size="16.5" fill="#0E5E6F" font-weight="bold" text-anchor="start">17</text>
+<text x="540" y="178" font-size="15.5" fill="#555" text-anchor="start">sida</text>
+<text x="245" y="212" font-size="16.5" fill="#222" font-weight="bold" text-anchor="end">Pression systolique</text>
+<path d="M260 194 H438.0 a4 4 0 0 1 4 4 V214 a4 4 0 0 1 -4 4 H260 Z" fill="#0E5E6F"/>
+<text x="452" y="212" font-size="16.5" fill="#0E5E6F" font-weight="bold" text-anchor="start">13</text>
+<text x="484" y="212" font-size="15.5" fill="#555" text-anchor="start">moins de 70 mmHg</text>
+<text x="245" y="246" font-size="16.5" fill="#222" font-weight="bold" text-anchor="end">Leucocytes</text>
+<path d="M260 228 H424.0 a4 4 0 0 1 4 4 V248 a4 4 0 0 1 -4 4 H260 Z" fill="#0E5E6F"/>
+<text x="438" y="246" font-size="16.5" fill="#0E5E6F" font-weight="bold" text-anchor="start">12</text>
+<text x="470" y="246" font-size="15.5" fill="#555" text-anchor="start">moins de 1 G/L</text>
+<text x="245" y="280" font-size="16.5" fill="#222" font-weight="bold" text-anchor="end">Fréquence cardiaque</text>
+<path d="M260 262 H410.0 a4 4 0 0 1 4 4 V282 a4 4 0 0 1 -4 4 H260 Z" fill="#0E5E6F"/>
+<text x="424" y="280" font-size="16.5" fill="#0E5E6F" font-weight="bold" text-anchor="start">11</text>
+<text x="456" y="280" font-size="15.5" fill="#555" text-anchor="start">moins de 40/min</text>
+<text x="245" y="314" font-size="16.5" fill="#222" font-weight="bold" text-anchor="end">PaO₂/FiO₂</text>
+<path d="M260 296 H410.0 a4 4 0 0 1 4 4 V316 a4 4 0 0 1 -4 4 H260 Z" fill="#0E5E6F"/>
+<text x="424" y="314" font-size="16.5" fill="#0E5E6F" font-weight="bold" text-anchor="start">11</text>
+<text x="456" y="314" font-size="15.5" fill="#555" text-anchor="start">moins de 100, sous ventilation</text>
+<text x="245" y="348" font-size="16.5" fill="#222" font-weight="bold" text-anchor="end">Diurèse</text>
+<path d="M260 330 H410.0 a4 4 0 0 1 4 4 V350 a4 4 0 0 1 -4 4 H260 Z" fill="#0E5E6F"/>
+<text x="424" y="348" font-size="16.5" fill="#0E5E6F" font-weight="bold" text-anchor="start">11</text>
+<text x="456" y="348" font-size="15.5" fill="#555" text-anchor="start">moins de 0,5 L</text>
+<text x="245" y="382" font-size="16.5" fill="#222" font-weight="bold" text-anchor="end">Urée</text>
+<path d="M260 364 H396.0 a4 4 0 0 1 4 4 V384 a4 4 0 0 1 -4 4 H260 Z" fill="#0E5E6F"/>
+<text x="410" y="382" font-size="16.5" fill="#0E5E6F" font-weight="bold" text-anchor="start">10</text>
+<text x="442" y="382" font-size="15.5" fill="#555" text-anchor="start">30 mmol/L et plus</text>
+<text x="245" y="416" font-size="16.5" fill="#222" font-weight="bold" text-anchor="end">Bilirubine</text>
+<path d="M260 398 H382.0 a4 4 0 0 1 4 4 V418 a4 4 0 0 1 -4 4 H260 Z" fill="#0E5E6F"/>
+<text x="396" y="416" font-size="16.5" fill="#0E5E6F" font-weight="bold" text-anchor="start">9</text>
+<text x="428" y="416" font-size="15.5" fill="#555" text-anchor="start">102,6 µmol/L et plus</text>
+<text x="245" y="450" font-size="16.5" fill="#222" font-weight="bold" text-anchor="end">Type d&#x27;admission</text>
+<path d="M260 432 H368.0 a4 4 0 0 1 4 4 V452 a4 4 0 0 1 -4 4 H260 Z" fill="#0E5E6F"/>
+<text x="382" y="450" font-size="16.5" fill="#0E5E6F" font-weight="bold" text-anchor="start">8</text>
+<text x="414" y="450" font-size="15.5" fill="#555" text-anchor="start">chirurgie non programmée</text>
+<text x="245" y="484" font-size="16.5" fill="#222" font-weight="bold" text-anchor="end">Bicarbonates</text>
+<path d="M260 466 H340.0 a4 4 0 0 1 4 4 V486 a4 4 0 0 1 -4 4 H260 Z" fill="#0E5E6F"/>
+<text x="354" y="484" font-size="16.5" fill="#0E5E6F" font-weight="bold" text-anchor="start">6</text>
+<text x="386" y="484" font-size="15.5" fill="#555" text-anchor="start">moins de 15 mmol/L</text>
+<text x="245" y="518" font-size="16.5" fill="#222" font-weight="bold" text-anchor="end">Sodium</text>
+<path d="M260 500 H326.0 a4 4 0 0 1 4 4 V520 a4 4 0 0 1 -4 4 H260 Z" fill="#0E5E6F"/>
+<text x="340" y="518" font-size="16.5" fill="#0E5E6F" font-weight="bold" text-anchor="start">5</text>
+<text x="372" y="518" font-size="15.5" fill="#555" text-anchor="start">moins de 125 mmol/L</text>
+<text x="245" y="552" font-size="16.5" fill="#222" font-weight="bold" text-anchor="end">Température</text>
+<path d="M260 534 H298.0 a4 4 0 0 1 4 4 V554 a4 4 0 0 1 -4 4 H260 Z" fill="#0E5E6F"/>
+<text x="312" y="552" font-size="16.5" fill="#0E5E6F" font-weight="bold" text-anchor="start">3</text>
+<text x="344" y="552" font-size="15.5" fill="#555" text-anchor="start">39 °C et plus</text>
+<text x="245" y="586" font-size="16.5" fill="#222" font-weight="bold" text-anchor="end">Potassium</text>
+<path d="M260 568 H298.0 a4 4 0 0 1 4 4 V588 a4 4 0 0 1 -4 4 H260 Z" fill="#0E5E6F"/>
+<text x="312" y="586" font-size="16.5" fill="#0E5E6F" font-weight="bold" text-anchor="start">3</text>
+<text x="344" y="586" font-size="15.5" fill="#555" text-anchor="start">moins de 3 ou 5 et plus</text>
+</svg>

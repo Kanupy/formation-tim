@@ -143,7 +143,7 @@ La durée se compte en **nuits** : le jour de sortie n'est pas compté. Une bor
 | **SRC** | Surveillance continue | 399,94 € |
 | **NN1** / **NN2** / **NN3** | Néonatalogie / avec soins intensifs / réanimation néonatale | 390,92 € / 586,35 € / 1 172,74 € |
 
-Le passage dans l'unité ne suffit pas toujours : pour la réanimation et la surveillance continue, il existe des **critères** de gravité, de diagnostics ou d'actes. D'où l'importance de l'**IGS II** et des actes de suppléance. Sauf décès, le jour de sortie de l'unité n'est pas facturé.
+Le passage dans l'unité ne suffit pas toujours : pour la réanimation et la surveillance continue, il existe des **critères** de gravité, de diagnostics ou d'actes. D'où l'importance de l'**IGS II** et des actes de suppléance. Sauf décès, le jour de sortie de l'unité n'est pas facturé. Le détail est dans le [module 09](../09-soins-critiques/README.md).
 
 ### 3. Les produits « en sus »
 

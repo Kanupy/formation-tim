@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 650" width="1000" height="650" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Quel supplément selon l&#x27;unité ?</title>
+<desc id="d">Tarifs publics 2026 par jour. Réanimation : REA, 1 034,68 euros, si IGS II d&#x27;au moins 15 âge compris et acte marqueur ; sinon STF, 503,04 euros. Soins intensifs de spécialité : STF sans condition. Soins intensifs polyvalents : STF si une condition sur quatre est remplie, sinon rien. Surveillance continue : SRC, 399,94 euros, avec les mêmes conditions, sinon rien. Les quatre conditions : transfert direct d&#x27;une réanimation en REA ; IGS II hors âge ≥ 7 + diagnostic de la liste 1 ; IGS II hors âge ≥ 15 ; acte de la liste 2 (chirurgie lourde).</desc>
+<rect width="1000" height="650" rx="14" fill="#FFFFFF"/>
+<text x="40" y="42" font-size="22" fill="#0E5E6F" font-weight="bold" text-anchor="start">Quel supplément selon l&#x27;unité ?</text>
+<text x="40" y="68" font-size="16" fill="#444" text-anchor="start">Adultes, tarif public 2026 par jour, hors coefficients</text>
+<rect x="30" y="88" width="940" height="108" rx="12" fill="#F7FBFC" stroke="#9CCFD8" stroke-width="2"/>
+<text x="50" y="139.0" font-size="17" fill="#0E5E6F" font-weight="bold" text-anchor="start">Réanimation</text>
+<text x="50" y="162.0" font-size="15.5" fill="#555" text-anchor="start">unité 01A</text>
+<text x="745" y="126" font-size="16" fill="#222" text-anchor="end">IGS II ≥ 15 (âge compris) et acte marqueur</text>
+<rect x="765" y="103" width="190" height="34" rx="17" fill="#C2410F"/><text x="860.0" y="126" font-size="16" fill="#FFFFFF" font-weight="bold" text-anchor="middle">REA  1 034,68 €</text>
+<text x="745" y="170" font-size="16" fill="#222" text-anchor="end">sinon</text>
+<rect x="765" y="147" width="190" height="34" rx="17" fill="#0E5E6F"/><text x="860.0" y="170" font-size="16" fill="#FFFFFF" font-weight="bold" text-anchor="middle">STF  503,04 €</text>
+<rect x="30" y="208" width="940" height="64" rx="12" fill="#F7FBFC" stroke="#9CCFD8" stroke-width="2"/>
+<text x="50" y="237.0" font-size="17" fill="#0E5E6F" font-weight="bold" text-anchor="start">Soins intensifs de spécialité</text>
+<text x="50" y="260.0" font-size="15.5" fill="#555" text-anchor="start">unité 02E, 02F, 02H, 02I</text>
+<text x="745" y="246" font-size="16" fill="#222" text-anchor="end">chaque jour, sans condition</text>
+<rect x="765" y="223" width="190" height="34" rx="17" fill="#0E5E6F"/><text x="860.0" y="246" font-size="16" fill="#FFFFFF" font-weight="bold" text-anchor="middle">STF  503,04 €</text>
+<rect x="30" y="284" width="940" height="108" rx="12" fill="#F7FBFC" stroke="#9CCFD8" stroke-width="2"/>
+<text x="50" y="335.0" font-size="17" fill="#0E5E6F" font-weight="bold" text-anchor="start">Soins intensifs polyvalents</text>
+<text x="50" y="358.0" font-size="15.5" fill="#555" text-anchor="start">unité 24C, 24D</text>
+<text x="745" y="322" font-size="16" fill="#222" text-anchor="end">une des quatre conditions</text>
+<rect x="765" y="299" width="190" height="34" rx="17" fill="#0E5E6F"/><text x="860.0" y="322" font-size="16" fill="#FFFFFF" font-weight="bold" text-anchor="middle">STF  503,04 €</text>
+<text x="745" y="366" font-size="16" fill="#222" text-anchor="end">sinon</text>
+<rect x="765" y="343" width="190" height="34" rx="17" fill="#FFFFFF" stroke="#888" stroke-width="2" stroke-dasharray="5 4"/><text x="860.0" y="366" font-size="16" fill="#555" font-weight="bold" text-anchor="middle">rien</text>
+<rect x="30" y="404" width="940" height="108" rx="12" fill="#F7FBFC" stroke="#9CCFD8" stroke-width="2"/>
+<text x="50" y="455.0" font-size="17" fill="#0E5E6F" font-weight="bold" text-anchor="start">Surveillance continue</text>
+<text x="50" y="478.0" font-size="15.5" fill="#555" text-anchor="start">unité 03A</text>
+<text x="745" y="442" font-size="16" fill="#222" text-anchor="end">une des quatre conditions</text>
+<rect x="765" y="419" width="190" height="34" rx="17" fill="#4A6A72"/><text x="860.0" y="442" font-size="16" fill="#FFFFFF" font-weight="bold" text-anchor="middle">SRC  399,94 €</text>
+<text x="745" y="486" font-size="16" fill="#222" text-anchor="end">sinon</text>
+<rect x="765" y="463" width="190" height="34" rx="17" fill="#FFFFFF" stroke="#888" stroke-width="2" stroke-dasharray="5 4"/><text x="860.0" y="486" font-size="16" fill="#555" font-weight="bold" text-anchor="middle">rien</text>
+<rect x="30" y="524" width="940" height="104" rx="12" fill="#FFF6F2" stroke="#E4572E" stroke-width="2"/>
+<text x="50" y="554" font-size="17" fill="#C2410F" font-weight="bold" text-anchor="start">Les quatre conditions (une seule suffit)</text>
+<text x="50" y="582" font-size="16" fill="#222" text-anchor="start">1. transfert direct d&#x27;une réanimation en REA</text>
+<text x="510" y="582" font-size="16" fill="#222" text-anchor="start">2. IGS II hors âge ≥ 7 + diagnostic de la liste 1</text>
+<text x="50" y="610" font-size="16" fill="#222" text-anchor="start">3. IGS II hors âge ≥ 15</text>
+<text x="510" y="610" font-size="16" fill="#222" text-anchor="start">4. acte de la liste 2 (chirurgie lourde)</text>
+</svg>

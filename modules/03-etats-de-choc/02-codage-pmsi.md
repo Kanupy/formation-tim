@@ -178,9 +178,9 @@ Les actes de suppléance et de surveillance sont **décrits « par 24 heures »*
 
 ### Le supplément de réanimation
 
-Les séjours en unité de réanimation autorisée donnent lieu à un **supplément journalier** si le patient remplit des conditions de gravité : un **IGS II** minimal et la présence d'**actes marqueurs de suppléance vitale** (le manuel des GHM, volume 1, les cite parmi les actes « non classants » qui jouent un rôle dans la valorisation).
+En réanimation autorisée, le supplément **REA** s'ajoute au GHS pour chaque journée, si le patient adulte remplit **deux** conditions : un **IGS II d'au moins 15**, et la réalisation dans l'unité d'un **acte marqueur de suppléance** (noradrénaline **EQLF003**, ventilation **GLLD008**, épuration extrarénale **JVJF005**…) ou de **trois** ventilations **GLLD015**. Sinon, c'est le supplément de soins intensifs, **STF**, moitié moindre.
 
-> ⚠️ **À vérifier** : les seuils d'IGS II et la liste des actes marqueurs sont fixés par l'arrêté « prestations » de l'année, qui n'est pas repris dans les référentiels ATIH utilisés ici. Consulter l'arrêté en vigueur. Retenir le principe : **un acte de suppléance oublié peut faire perdre le supplément**, d'où l'importance de coder chaque jour d'amines, de ventilation ou d'épuration extrarénale.
+> 💡 **Un acte de suppléance oublié peut faire perdre le supplément.** L'intubation, la voie centrale et le cathéter artériel ne sont pas des actes marqueurs. Les règles complètes, unité par unité, sont dans le [module 09](../09-soins-critiques/02-supplements-et-codage.md).
 
 ## 2.7 Groupage
 

@@ -12,7 +12,7 @@ C'est l'**accident vasculaire cérébral** : un déficit neurologique **soudain*
 
 ## 1.2 Boucher ou saigner : les grands types
 
-![Quatre mécanismes : infarctus cérébral par artère bouchée, AIT par bouchon passager, hémorragie intracérébrale par rupture d'une petite artère, hémorragie sous-arachnoïdienne par rupture d'anévrisme, avec les codes](images/mecanismes-avc.svg)
+![Quatre têtes de profil avec un zoom sur l'artère : infarctus cérébral, un caillot bloque le sang (I63) ; AIT, le caillot se dissout (G45) ; hémorragie intracérébrale, la paroi se rompt et un hématome se forme dans le cerveau (I61) ; hémorragie sous-arachnoïdienne, un anévrisme se rompt et le sang se répand autour du cerveau (I60)](images/mecanismes-avc.svg)
 
 | Type | Ce qui se passe | Code |
 |---|---|---|

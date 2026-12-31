@@ -39,6 +39,7 @@ Chaque module clinique associe :
 | 11 | [Accident vasculaire cérébral](modules/11-avc/) | 2026 (textes 2027 vérifiés) |
 | 12 | [Syndromes coronariens aigus (SCA)](modules/12-sca/) | 2026 (textes 2027 vérifiés) |
 | 14 | [Cancérologie](modules/14-cancerologie/) | 2026 (radiothérapie : 2027) |
+| 16 | [Diabète](modules/16-diabete/) | 2026 (textes 2027 vérifiés) |
 
 ## Utilisation
 

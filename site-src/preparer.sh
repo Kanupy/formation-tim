@@ -9,6 +9,15 @@ cp -r assets build-docs/assets
 cp -r modules build-docs/modules
 cp site-src/extra.css build-docs/stylesheets/extra.css
 mkdir -p build-docs/javascripts && cp site-src/codes.js site-src/schemas.js build-docs/javascripts/
+# Chaque dessin doit déclarer sa taille (width et height sur <svg>) : sans elle, le navigateur
+# lui donne une largeur nulle dans son cadre et le dessin disparaît de la page.
+python3 - <<'PY'
+import pathlib, re, sys
+sans = [str(f) for f in sorted(pathlib.Path("modules").glob("*/images/*.svg"))
+        if not re.search(r"\swidth=", re.search(r"<svg\b[^>]*>", f.read_text(encoding="utf-8")).group(0))]
+if sans:
+    sys.exit("Dessins sans width/height sur <svg> :\n  " + "\n  ".join(sans))
+PY
 # Mermaid est servi par le site, dans une version fixée et contrôlée : les réseaux qui bloquent
 # les serveurs extérieurs affichent quand même les arbres.
 python3 - <<'PY'

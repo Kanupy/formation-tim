@@ -82,20 +82,34 @@ flowchart TD
 
 ## 3.4 Déterminer le DP
 
+### Selon le motif d'admission
+
 ```mermaid
 flowchart TD
     S(["Séjour d'un<br/>patient diabétique"]) --> A{"Motif d'admission ?"}
     A -- "Découverte<br/>du diabète" --> D1["DP = le diabète<br/>(règle D1)"]
-    A -- "Acidocétose, coma" --> D6["DP = E1x.1 ou E1x.0<br/>(règle D6)"]
-    A -- "Complication" --> D7["DP = la complication<br/>(règle D7)"]
-    A -- "Changement complet<br/>de stratégie" --> R{"Un critère du guide<br/>est rempli et tracé ?<br/>(voir 2.6)"}
-    R -- "Oui" --> T["DP = le diabète"]
-    R -- "Non" --> Z
-    A -- "Bilan programmé" --> B{"Affection nouvelle<br/>liée au diabète ?"}
-    B -- "Oui" --> SD["DP = l'affection<br/>découverte (règle SD1)"]
-    B -- "Non" --> Z["DP = Z09.8, DR = le diabète<br/>(règle de l'établissement)"]
-    A -- "Autre chose" --> X["DP = ce motif<br/>DAS = le diabète<br/>s'il est surveillé ou traité"]
+    A -- "Acidocétose,<br/>coma" --> D6["DP = E1x.1<br/>ou E1x.0<br/>(règle D6)"]
+    A -- "Complication" --> D7["DP = la<br/>complication<br/>(règle D7)"]
+    A -- "Bilan, diabète<br/>déséquilibré" --> B["Voir l'arbre<br/>suivant"]
+    A -- "Autre chose" --> X["DP = ce motif<br/>DAS = le diabète<br/>surveillé ou traité"]
 ```
+
+### Bilan ou diabète déséquilibré
+
+```mermaid
+flowchart TD
+    S(["Bilan ou diabète<br/>déséquilibré"]) --> N{"Nouvelle complication,<br/>ou affection qui<br/>déséquilibre le diabète ?"}
+    N -- "Oui" --> SD["DP = cette affection<br/>DAS = le diabète"]
+    N -- "Non" --> V{"Traitement déjà adapté<br/>en ville, sans succès ?"}
+    V -- "Non" --> Z["DP = Z09.8<br/>DR = le diabète<br/>(règle de l'établissement)"]
+    V -- "Oui" --> R{"Au moins un critère<br/>de rupture tracé ?<br/>(voir 2.6)"}
+    R -- "Non : doses<br/>adaptées seulement" --> Z
+    R -- "Oui" --> G{"Toute la prise<br/>en charge réévaluée ?"}
+    G -- "Non" --> Z
+    G -- "Oui" --> T["DP = le diabète"]
+```
+
+Séjour consacré à la prise en charge diététique : **Z71.3** possible à la place de Z09.8, voir [2.6](02-codage-pmsi.md#26-le-diagnostic-principal). Mise sous pompe d'un patient équilibré : **Z45.1**.
 
 ## 3.5 Le diabète en DAS compte-t-il comme CMA ?
 

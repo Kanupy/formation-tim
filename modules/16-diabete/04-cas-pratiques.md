@@ -86,9 +86,9 @@ Femme de 38 ans, diabète de type 1 depuis 15 ans, sous pompe à insuline. Hôpi
 - **DR : E10.9** diabète de type 1, sans complication.
 - **DAS : Z96.4** possible, pour la pompe.
 - **Acte : BGQP007** rétinographie en couleur.
-- **Pas de diabète en DP** : modifier un débit pendant un séjour de surveillance fait partie de la surveillance (guide, page 135).
+- **Pas de diabète en DP** : le diabète est équilibré, et modifier un débit fait partie de la surveillance (guide, page 136). Il n'y a pas de rupture dans la prise en charge.
 - **Racine : 10M13** Explorations et surveillance pour affections endocriniennes et métaboliques (choisie par le DR).
-- Discussion : si la rétinographie **découvrait** une rétinopathie diabétique, la surveillance deviendrait positive (règle SD1) : DP **H36.0\*** ou **E10.3†** selon la prise en charge, l'autre en DAS.
+- Discussion : si la rétinographie **découvrait** une rétinopathie diabétique, la surveillance deviendrait positive (règle SD1) : DP **H36.0\***, avec **E10.3†** en DAS.
 
 </details>
 
@@ -102,11 +102,11 @@ Homme de 58 ans, diabète de type 2, obésité avec IMC à 42 kg/m², hypertensi
 <summary>Corrigé</summary>
 
 - **DP : E11.90** diabète de type 2 **insulinotraité**, sans complication. L'insuline est poursuivie à la maison.
-- **Pourquoi pas un code Z ?** L'adaptation en ville a échoué, le patient passe à plusieurs injections par jour, et toute la prise en charge est réévaluée : c'est la situation décrite par le guide, page 133.
+- **Pourquoi pas un code Z ?** Les trois conditions du guide (page 133) sont réunies : l'adaptation en ville a échoué, le patient passe à plusieurs injections par jour, et toute la prise en charge est réévaluée. C'est une rupture, assimilée à un traitement unique.
 - **DAS : E66.06** obésité due à un excès calorique, IMC de 40 à moins de 50, si le médecin retient cette origine ; **I10** hypertension.
 - **CMA** : E66.06 est de niveau 2 et compte avec ce DP.
 - **Racine : 10M02** Diabète, âge supérieur à 35 ans.
-- Discussion : si l'on avait seulement augmenté la dose d'une insuline déjà en place, sans critère du guide, le DP serait **Z09.8**.
+- D'autres issues pour le même motif : voir le cas 9.
 
 </details>
 
@@ -140,6 +140,33 @@ Homme de 74 ans, sans diabète connu, hospitalisé 6 jours pour **exacerbation d
 - **DAS : R73.9** hyperglycémie, sans précision ; **Y42.0** glucocorticoïdes, au cours de leur usage thérapeutique.
 - **Pas de E13.-** : le médecin n'a pas retenu un diabète.
 - Discussion : s'il avait conclu à un « **diabète cortico-induit** », on aurait codé **E13.9** + **Y42.0** (AGORA n° 255286). Ni E13.9 ni R73.9 ne sont des CMA.
+
+</details>
+
+---
+
+## Cas 9 : un même motif, quatre codages
+
+Quatre patients ont un diabète de type 2 et sont hospitalisés 4 jours pour « **bilan de diabète déséquilibré** », après échec des adaptations faites en ville. Tous voient le diabétologue, la diététicienne et l'infirmière d'éducation. Aucun n'avait de complication connue.
+
+- **Patient A**, sous comprimés : une injection d'insuline lente le soir est ajoutée, et poursuivie à la sortie. Ni infarctus, ni AVC, ni autre risque particulier.
+- **Patiente B**, sous comprimés : même changement, une injection le soir. Elle a fait un **infarctus il y a cinq mois**.
+- **Patient C**, sous insuline : le bilan découvre une **neuropathie végétative diabétique**. Les doses d'insuline sont adaptées.
+- **Patiente D**, sous insuline : le bilan découvre une **pyélonéphrite aiguë**, que le médecin retient comme cause du déséquilibre. Elle est traitée.
+
+<details>
+<summary>Corrigé</summary>
+
+| Patient | DP | DR ou DAS | Pourquoi |
+|---|---|---|---|
+| **A** | **Z09.8** 📌 | DR : **E11.90** | Une injection par jour, sans haut risque : aucun critère du guide |
+| **B** | **E11.90** | DAS : **I25.2** infarctus ancien | Insuline **débutée** chez une patiente à haut risque (syndrome coronaire aigu de moins d'un an) : rupture |
+| **C** | **G99.0\*** | DAS : **E11.40†** | Nouvelle complication : surveillance positive (règle SD1) |
+| **D** | **N10** pyélonéphrite aiguë | DAS : **E11.90**, le germe | L'affection qui déséquilibre le diabète explique le séjour |
+
+- Pour A et B, le 5ᵉ caractère est **0** : l'insuline est poursuivie à la maison.
+- **Racines** : A en **10M13**, B en **10M02**, C en **01M12**, D en CMD 11.
+- La différence entre A et B tient à **une date dans les antécédents**. Si elle manque au courrier, le séjour de B sera codé comme celui de A.
 
 </details>
 

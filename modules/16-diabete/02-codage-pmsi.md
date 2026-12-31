@@ -1,6 +1,6 @@
 # 2. Codage PMSI MCO du diabète
 
-> 📚 Vérifié sur les référentiels **2026** : CIM-10 FR à usage PMSI, **guide méthodologique MCO 2026** (BO du 29 avril 2026), **manuel des GHM 2026** (volume 1 : annexe des CMA et listes d'exclusion ; volume 2 : racines), **CCAM descriptive à usage PMSI 2026** et **CoCoA 2026** (Solimed) pour les consignes AGORA. Les points marqués **📌** sont des règles de l'établissement, les points marqués **⚠️ À valider** n'ont pas de consigne nationale retrouvée.
+> 📚 Vérifié sur les référentiels **2026** : CIM-10 FR à usage PMSI, **guide méthodologique MCO 2026** (BO du 29 avril 2026), **manuel des GHM 2026** (volume 1 : annexe des CMA et listes d'exclusion ; volume 2 : racines), **CCAM descriptive à usage PMSI 2026** et **CoCoA 2026** (Solimed) pour les consignes AGORA. Les points marqués **📌** sont des règles de l'établissement.
 
 ## 2.1 Un code qui se construit
 
@@ -84,7 +84,7 @@ On ajoute la cause si elle est prise en charge (infection), et les troubles asso
 - Avec **coma** écrit : **E11.00** ou **E11.08**. Le coma « hyperosmolaire » est une inclusion du 4ᵉ caractère .0.
 - Hypernatrémie supérieure à 150 mmol/L : ajouter **E87.00** ; hyperosmolarité sans ce seuil : **E87.08**.
 
-> ⚠️ **À valider avec le DIM : hyperosmolarité sans coma.** Le caractère .0 s'intitule « avec coma ». Nous n'avons pas trouvé de consigne nationale pour un syndrome hyperosmolaire chez un patient conscient. Proposition de ce module : **E11.60 ou E11.68** (autres complications précisées) + **E87.00 ou E87.08**. Devant une somnolence ou une confusion, demander au médecin s'il retient un coma.
+> 📌 **Règle de l'établissement : hyperosmolarité sans coma.** Le caractère .0 s'intitule « avec coma », et nous n'avons pas trouvé de consigne nationale pour un patient conscient. On code **E11.60 ou E11.68** (autres complications précisées) + **E87.00 ou E87.08**. Devant une somnolence ou une confusion, demander au médecin s'il retient un coma.
 
 ### Hypoglycémie
 
@@ -98,7 +98,7 @@ On ajoute la cause si elle est prise en charge (infection), et les troubles asso
 
 > 📖 **AGORA n° 271531 (février 2026)** : pour l'hypoglycémie causée par l'insuline chez un diabétique, « le code E16.0 est justifié ».
 
-> 💡 **Coma hypoglycémique d'un diabétique : jamais E15**, qui s'intitule « coma hypoglycémique **non diabétique** ». La version de l'OMS range ce coma sous le 4ᵉ caractère **.0**. La version française 2026 ne le cite pas explicitement à cet endroit : en cas de doute, demander l'avis du DIM.
+> 📌 **Coma hypoglycémique d'un diabétique : jamais E15**, qui s'intitule « coma hypoglycémique **non diabétique** ». La version de l'OMS range ce coma sous le 4ᵉ caractère **.0**. La version française 2026 ne le cite pas explicitement à cet endroit : **E1x.0** est la règle de l'établissement.
 
 > 📖 **Effet indésirable ou intoxication ?** Guide, pages 89-90. Traitement bien pris : on code l'**effet**, plus un code **Y**. Erreur ou prise volontaire : c'est une **intoxication**, code **T** en DP, et l'effet en DAS.
 
@@ -158,32 +158,77 @@ Dans le mal perforant plantaire, le **code principal est L97** (AGORA n° 21745)
 | **Acidocétose**, **coma** | **E1x.1**, **E1x.0** (règle D6) | La cause déclenchante |
 | **Hypoglycémie** du traitement | **E16.0** (règle D7) | Le diabète, **Y42.3** |
 | **Complication** chronique qui motive le séjour : plaie, poussée de rétinopathie | **La complication** (règle D7), dague ou astérisque selon la prise en charge | L'autre code du couple |
-| **Changement de stratégie thérapeutique** (voir ci-dessous) | **Le diabète** | |
-| **Bilan** d'un diabète connu, sans affection nouvelle | 📌 **Z09.8** (règle S1) | **DR** : le diabète |
-| **Bilan** qui découvre une complication | **La complication** (règle SD1) | |
+| Diabète **déséquilibré** avec **rupture dans la prise en charge** (voir ci-dessous), même lors d'un bilan | **Le diabète** | Les complications prises en charge |
+| **Bilan** d'un diabète connu, sans affection nouvelle **ni rupture** | 📌 **Z09.8** (règle S1) | **DR** : le diabète |
+| **Bilan** qui découvre une complication | **La complication** (règle SD1) | Le diabète en DAS |
 | Diabétique hospitalisé pour **autre chose** | Cet autre motif | Le diabète en **DAS** |
 
 > 📖 **Le diabète stable est un DAS.** Guide, page 66 : « diabétique stable hospitalisé pour un autre motif principal : le diabète est un DAS car glycémie et glycosurie sont surveillées et le traitement est poursuivi ».
 
-### « Équilibration du diabète » : diabète ou code Z ?
+### Diabète déséquilibré, bilan : trois questions
 
-Un diabète connu en DP, hors complication, demande une **rupture dans la prise en charge**. Le guide (page 133) exige que l'adaptation en ville ait échoué, et **au moins un** de ces critères :
+« Hospitalisé pour bilan de diabète déséquilibré » ne donne pas le DP. Trois séjours très différents portent ce titre. On pose les questions **dans l'ordre** :
 
-1. passage à **plusieurs injections d'insuline par jour**, ou à une **pompe** ;
-2. **échec** d'un schéma à plusieurs injections, à reconsidérer ;
-3. insuline débutée ou modifiée chez un patient **à haut risque** :
-   - syndrome coronaire aigu ou AVC de **moins d'un an** ;
-   - rétinopathie préproliférante sévère, ou proliférante non stabilisée ;
-   - DFG inférieur à **30 mL/min** ;
-   - hypoglycémies sévères, répétées (plus de 4 par semaine) ou non ressenties ;
-   - **grossesse** chez une patiente diabétique ;
-   - précarité et isolement social.
+| Question | Si oui : DP | Ailleurs |
+|---|---|---|
+| **1.** Le séjour découvre-t-il une **nouvelle complication** du diabète, ou l'**affection qui le déséquilibre** (une infection, par exemple) ? | **Cette complication ou cette affection** (règle SD1 ou D1) | Diabète en **DAS**, avec les autres complications prises en charge |
+| **2.** Y a-t-il une **rupture dans la prise en charge**, au sens du guide (voir ci-dessous) ? | **Le diabète** | Complications prises en charge en **DAS** |
+| **3.** Ni l'un ni l'autre : le bilan est **négatif** | 📌 **Z09.8** (règle S1) | Diabète en **DR**, complications prises en charge en **DAS** |
 
-**Toute** la prise en charge est réévaluée pendant le séjour : alimentation, autosurveillance, traitement, comorbidités.
+> 📖 **Un bilan peut donc avoir le diabète en DP.** En règle générale, adapter un traitement pendant une surveillance ne permet pas de coder la maladie en DP. Le guide (page 136) prévoit une exception : « la nécessité d'une rupture de la prise en charge globale avec changement thérapeutique chez les patients diabétiques ». Le séjour équivaut alors à un **traitement unique**, même s'il était programmé et intitulé « bilan ».
 
-> ⚠️ « Il ne peut pas s'agir seulement, au cours du séjour, de **modifications posologiques progressives** du traitement antérieur. » Dans ce cas, la situation est une **surveillance** : code Z en DP.
+#### Question 1 : une affection nouvelle
 
-> 📌 **Règle de l'établissement : pour les bilans, Z09.-** avec la maladie surveillée en **DR** (même règle que dans le [module 04](../04-insuffisance-renale/02-codage-pmsi.md)). À savoir : le guide (page 134) cite aussi **Z71.3** « pour les affections nutritionnelles ou métaboliques » en surveillance négative. Le groupage diffère, voir 2.10.
+Le DP est la **manifestation** découverte : **G99.0\*** neuropathie végétative, **H36.0\*** rétinopathie, **N08.3\*** néphropathie. Le code du diabète avec la même complication (**E1x.4†**, **E1x.3†**, **E1x.2†**) va en DAS.
+
+> ⚠️ Une complication **déjà connue** avant le séjour n'est pas une découverte. Et une affection trouvée par hasard, **sans rapport** avec le diabète, reste un DAS : le bilan est alors négatif (guide, page 136).
+
+#### Question 2 : la rupture dans la prise en charge
+
+Le guide (pages 132-133) demande **trois conditions ensemble** :
+
+1. l'adaptation du traitement **en ville n'a pas suffi** ;
+2. la stratégie change, avec **au moins un** des critères du tableau ;
+3. **toute** la prise en charge est réévaluée pendant le séjour : alimentation, autosurveillance, traitement oral ou injectable associé à l'insuline, comorbidités.
+
+| Critère | Ce que le TIM cherche dans le dossier |
+|---|---|
+| Passage à **plusieurs injections d'insuline par jour**, ou à une **pompe** | Ordonnances d'entrée et de sortie |
+| **Échec** d'un schéma à plusieurs injections, à reconsidérer | Traitement d'entrée, conclusion du diabétologue |
+| Insuline **débutée ou modifiée** chez un patient **à haut risque**, c'est-à-dire avec au moins un des points suivants : | |
+| • syndrome coronaire aigu ou AVC de **moins d'un an** | Date de l'événement |
+| • rétinopathie préproliférante sévère, ou proliférante non stabilisée | Fond d'œil, avis ophtalmologique |
+| • DFG **inférieur à 30 mL/min** (MDRD ou CKD-EPI) | Biologie |
+| • antécédent d'hypoglycémies **sévères**, **répétées** (plus de 4 par semaine) ou **non perçues** | Interrogatoire, carnet, lecteur de glycémie |
+| • **grossesse** chez une patiente diabétique de type 1 ou 2 | Le DP relève alors du chapitre O, voir plus bas |
+| • **précarité et isolement social** | Évaluation sociale |
+
+**Ce n'est pas une rupture**, sauf si un critère du tableau est rempli :
+
+- augmenter les doses du traitement déjà en place ;
+- ajouter une injection quotidienne d'insuline aux comprimés ;
+- mettre en place peu à peu le traitement de sortie.
+
+> 📖 Guide, page 133 : « Il ne peut pas s'agir seulement, au cours du séjour, de modifications posologiques progressives du traitement antérieur, ou de la mise en place progressive du traitement avec lequel le patient quittera l'unité. »
+
+> 💡 **Première administration d'un traitement au long cours.** Le guide (page 132) assimile aussi au traitement unique l'hospitalisation **nécessitée** par la première prise d'un médicament qui sera poursuivi. Exemple : un type 2 connu, suivi par un régime seul, chez qui le séjour institue le premier traitement oral. Le DP est le diabète.
+
+#### Question 3 : le bilan négatif
+
+- 📌 **Règle de l'établissement : Z09.8** en DP et le diabète en **DR**, comme dans le [module 04](../04-insuffisance-renale/02-codage-pmsi.md).
+- **Z71.3** Surveillance et conseils diététiques est possible en DP quand le séjour a **pour objet la prise en charge diététique**. Le guide (page 134) le cite pour les affections métaboliques, et la CIM-10 y inclut le diabète sucré. L'évaluation par la diététicienne doit figurer au dossier.
+- Le DR décrit le diabète **tel qu'il est**. 📌 Un patient qui a déjà une complication chronique n'a plus un diabète « sans complication » : on n'utilise pas **.9**.
+
+> ⚠️ **Le DP se choisit sur le dossier, jamais sur le tarif.** Z09.8, Z71.3 et le diabète ne donnent pas le même GHM (voir 2.10). Le critère de rupture ou la prise en charge diététique doivent pouvoir se montrer en cas de contrôle.
+
+### Pompe à insuline
+
+| Situation | DP | Ailleurs |
+|---|---|---|
+| Mise sous pompe d'un patient **déséquilibré** (critère de rupture) | **Le diabète** | **Z96.4** |
+| Mise sous pompe ou réglage chez un patient **non déséquilibré** | **Z45.1** Ajustement et entretien d'une pompe à perfusion | Le diabète en **DR** |
+
+Z45.1 comprend la mise en place et l'ablation de la pompe (guide, page 98).
 
 ### Grossesse
 
@@ -275,6 +320,8 @@ Le manuel des GHM classe le diabète compliqué dans la CMD de **l'organe attein
 | M14.6 | **08M10** Maladies osseuses et arthropathies spécifiques |
 | **E16.0**, E15 | **10M16** Troubles métaboliques (plus de 17 ans) |
 | **Z09.8** + DR **E1x.9** | **10M13** Explorations et surveillance pour affections endocriniennes et métaboliques |
+| **Z45.1** | **05M17** Autres affections de l'appareil circulatoire |
+| G99.0 | **01M12** Autres affections du système nerveux |
 | Z71.3 | **23M06** Autres facteurs influant sur l'état de santé |
 | T38.3 | **21M10** Effets toxiques des médicaments (plus de 17 ans) |
 
@@ -303,6 +350,8 @@ Vérifié le 31 décembre 2026 sur les versions provisoires :
 | E87.2 en plus d'une acidocétose diabétique | **E1x.1** suffit |
 | E15 chez un diabétique | **E16.0**, ou **E1x.0** en cas de coma |
 | Diabète en DP pour un simple bilan annuel | **Z09.8**, diabète en DR |
+| Z09.8 par réflexe, alors que le bilan a conduit à une **rupture** de prise en charge | **Le diabète** en DP |
+| Diabète en DP parce qu'on a augmenté les doses | **Z09.8**, diabète en DR |
 | Diabète gestationnel codé E14 | **O24.4** |
 
 ➡️ Suite : [Arbres de décision](03-arbres-decision.md)

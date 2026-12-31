@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 546" width="1000" height="546" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Un séjour, cinq séquences</title>
+<desc id="d">Un séjour à temps plein du 8 janvier au 6 mars, 57 journées. Séquence 1 : 8 au 31 janvier, unité A, demande d'un tiers, 23 journées, close par la fin du mois. Séquence 2 : 31 janvier au 1er février, unité A, demande d'un tiers, 1 journée, close par le changement d'unité. Séquence 3 : 1er au 4 février, unité B, demande d'un tiers, 3 journées, close par le changement de mode légal. Séquence 4 : 4 au 28 février, unité B, soins libres, 24 journées, close par la fin du mois. Séquence 5 : 28 février au 6 mars, unité B, soins libres, 6 journées, close par la sortie.</desc>
+<rect width="1000" height="546" rx="14" fill="#FFFFFF"/>
+<text x="500" y="38" font-size="22" fill="#0E5E6F" font-weight="bold" text-anchor="middle">Un séjour, cinq séquences</text>
+<text x="500" y="64" font-size="16" fill="#444" text-anchor="middle">Temps plein, du 8 janvier au 6 mars : 57 journées, un seul numéro de séjour</text>
+<rect x="40.0" y="92" width="371.2" height="50" fill="#FDEDE8" stroke="#E4572E" stroke-width="2"/>
+<text x="226" y="124" font-size="20" fill="#A8322B" font-weight="bold" text-anchor="middle">1</text>
+<path d="M225.6 142 L112 188" stroke="#E4572E" stroke-width="2" fill="none"/>
+<rect x="20" y="188" width="184" height="196" rx="12" fill="#FDEDE8" stroke="#E4572E" stroke-width="2"/>
+<text x="112" y="218" font-size="17.5" fill="#A8322B" font-weight="bold" text-anchor="middle">Séquence 1</text>
+<text x="112" y="246" font-size="16" fill="#222" text-anchor="middle">8 janv.</text>
+<text x="112" y="267" font-size="16" fill="#222" text-anchor="middle">au 31 janv.</text>
+<text x="112" y="296" font-size="16" fill="#222" font-weight="bold" text-anchor="middle">Unité A</text>
+<text x="112" y="320" font-size="15.5" fill="#222" text-anchor="middle">Demande d'un tiers</text>
+<text x="112" y="340" font-size="15" fill="#444" text-anchor="middle">(code 7)</text>
+<text x="112" y="368" font-size="16" fill="#222" font-weight="bold" text-anchor="middle">23 journées</text>
+<path d="M112 390 L112 416 M105 406 L112 416 L119 406" fill="none" stroke="#555" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="112" y="440" font-size="15.5" fill="#222" font-weight="bold" text-anchor="middle">Fin du mois</text>
+<rect x="411.2" y="92" width="16.1" height="50" fill="#FDEDE8" stroke="#E4572E" stroke-width="2"/>
+<path d="M419.3 142 L306 188" stroke="#E4572E" stroke-width="2" fill="none"/>
+<rect x="214" y="188" width="184" height="196" rx="12" fill="#FDEDE8" stroke="#E4572E" stroke-width="2"/>
+<text x="306" y="218" font-size="17.5" fill="#A8322B" font-weight="bold" text-anchor="middle">Séquence 2</text>
+<text x="306" y="246" font-size="16" fill="#222" text-anchor="middle">31 janv.</text>
+<text x="306" y="267" font-size="16" fill="#222" text-anchor="middle">au 1er févr.</text>
+<text x="306" y="296" font-size="16" fill="#222" font-weight="bold" text-anchor="middle">Unité A</text>
+<text x="306" y="320" font-size="15.5" fill="#222" text-anchor="middle">Demande d'un tiers</text>
+<text x="306" y="340" font-size="15" fill="#444" text-anchor="middle">(code 7)</text>
+<text x="306" y="368" font-size="16" fill="#222" font-weight="bold" text-anchor="middle">1 journée</text>
+<path d="M306 390 L306 416 M299 406 L306 416 L313 406" fill="none" stroke="#555" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="306" y="440" font-size="15.5" fill="#222" font-weight="bold" text-anchor="middle">Changement d'unité</text>
+<rect x="427.4" y="92" width="48.4" height="50" fill="#FDEDE8" stroke="#E4572E" stroke-width="2"/>
+<text x="452" y="124" font-size="20" fill="#A8322B" font-weight="bold" text-anchor="middle">3</text>
+<path d="M451.6 142 L500 188" stroke="#E4572E" stroke-width="2" fill="none"/>
+<rect x="408" y="188" width="184" height="196" rx="12" fill="#FDEDE8" stroke="#E4572E" stroke-width="2"/>
+<text x="500" y="218" font-size="17.5" fill="#A8322B" font-weight="bold" text-anchor="middle">Séquence 3</text>
+<text x="500" y="246" font-size="16" fill="#222" text-anchor="middle">1er févr.</text>
+<text x="500" y="267" font-size="16" fill="#222" text-anchor="middle">au 4 févr.</text>
+<text x="500" y="296" font-size="16" fill="#222" font-weight="bold" text-anchor="middle">Unité B</text>
+<text x="500" y="320" font-size="15.5" fill="#222" text-anchor="middle">Demande d'un tiers</text>
+<text x="500" y="340" font-size="15" fill="#444" text-anchor="middle">(code 7)</text>
+<text x="500" y="368" font-size="16" fill="#222" font-weight="bold" text-anchor="middle">3 journées</text>
+<path d="M500 390 L500 416 M493 406 L500 416 L507 406" fill="none" stroke="#555" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="500" y="440" font-size="15.5" fill="#222" font-weight="bold" text-anchor="middle">Changement de</text>
+<text x="500" y="460" font-size="15.5" fill="#222" font-weight="bold" text-anchor="middle">mode légal</text>
+<rect x="475.8" y="92" width="387.4" height="50" fill="#EAF5F7" stroke="#0E5E6F" stroke-width="2"/>
+<text x="669" y="124" font-size="20" fill="#0E5E6F" font-weight="bold" text-anchor="middle">4</text>
+<path d="M669.5 142 L694 188" stroke="#0E5E6F" stroke-width="2" fill="none"/>
+<rect x="602" y="188" width="184" height="196" rx="12" fill="#EAF5F7" stroke="#0E5E6F" stroke-width="2"/>
+<text x="694" y="218" font-size="17.5" fill="#0E5E6F" font-weight="bold" text-anchor="middle">Séquence 4</text>
+<text x="694" y="246" font-size="16" fill="#222" text-anchor="middle">4 févr.</text>
+<text x="694" y="267" font-size="16" fill="#222" text-anchor="middle">au 28 févr.</text>
+<text x="694" y="296" font-size="16" fill="#222" font-weight="bold" text-anchor="middle">Unité B</text>
+<text x="694" y="320" font-size="15.5" fill="#222" text-anchor="middle">Soins libres</text>
+<text x="694" y="340" font-size="15" fill="#444" text-anchor="middle">(code 1)</text>
+<text x="694" y="368" font-size="16" fill="#222" font-weight="bold" text-anchor="middle">24 journées</text>
+<path d="M694 390 L694 416 M687 406 L694 416 L701 406" fill="none" stroke="#555" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="694" y="440" font-size="15.5" fill="#222" font-weight="bold" text-anchor="middle">Fin du mois</text>
+<rect x="863.2" y="92" width="96.8" height="50" fill="#EAF5F7" stroke="#0E5E6F" stroke-width="2"/>
+<text x="912" y="124" font-size="20" fill="#0E5E6F" font-weight="bold" text-anchor="middle">5</text>
+<path d="M911.6 142 L888 188" stroke="#0E5E6F" stroke-width="2" fill="none"/>
+<rect x="796" y="188" width="184" height="196" rx="12" fill="#EAF5F7" stroke="#0E5E6F" stroke-width="2"/>
+<text x="888" y="218" font-size="17.5" fill="#0E5E6F" font-weight="bold" text-anchor="middle">Séquence 5</text>
+<text x="888" y="246" font-size="16" fill="#222" text-anchor="middle">28 févr.</text>
+<text x="888" y="267" font-size="16" fill="#222" text-anchor="middle">au 6 mars</text>
+<text x="888" y="296" font-size="16" fill="#222" font-weight="bold" text-anchor="middle">Unité B</text>
+<text x="888" y="320" font-size="15.5" fill="#222" text-anchor="middle">Soins libres</text>
+<text x="888" y="340" font-size="15" fill="#444" text-anchor="middle">(code 1)</text>
+<text x="888" y="368" font-size="16" fill="#222" font-weight="bold" text-anchor="middle">6 journées</text>
+<path d="M888 390 L888 416 M881 406 L888 416 L895 406" fill="none" stroke="#555" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="888" y="440" font-size="15.5" fill="#222" font-weight="bold" text-anchor="middle">Sortie</text>
+<text x="500" y="498" font-size="16.5" fill="#222" font-weight="bold" text-anchor="middle">Le dernier jour d'une séquence est le premier jour de la suivante.</text>
+<text x="500" y="524" font-size="15" fill="#444" text-anchor="middle">Exemple du guide méthodologique du RIM-P, pour une année non bissextile</text>
+</svg>

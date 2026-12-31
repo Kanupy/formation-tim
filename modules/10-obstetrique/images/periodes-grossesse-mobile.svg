@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 982" width="400" height="982" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Le terme et la période choisissent les codes</title>
+<desc id="d">Frise de la grossesse en semaines d'aménorrhée (SA). Avant 22 SA, une grossesse qui se termine est un avortement au sens médical : codes O00 à O08. De 22 à 36 SA, accouchement prématuré ; de 37 à 41 SA, accouchement à terme : Z37 en DAS et un acte d'accouchement. Après la naissance, pendant six semaines, suites de couches : Z39. Hospitalisation pendant la grossesse, sans accouchement : Z35. Un RUM est produit pour l'enfant dès 22 SA ou 500 g.</desc>
+<rect width="400" height="982" rx="14" fill="#FFFFFF"/>
+<text x="200" y="34" font-size="20" fill="#0E5E6F" font-weight="bold" text-anchor="middle">Le terme et la période</text>
+<text x="200" y="58" font-size="20" fill="#0E5E6F" font-weight="bold" text-anchor="middle">choisissent les codes</text>
+<rect x="12" y="76" width="376" height="118" rx="12" fill="#EAF4F7" stroke="#0E5E6F" stroke-width="2.5"/>
+<rect x="12" y="76" width="376" height="36" rx="12" fill="#0E5E6F" stroke="none" stroke-width="2.5"/>
+<text x="200" y="100" font-size="17" fill="#fff" font-weight="bold" text-anchor="middle">Pendant la grossesse</text>
+<text x="28" y="136" font-size="16" fill="#0E5E6F" font-weight="bold">Hospitalisée, elle n'accouche pas</text>
+<rect x="28" y="148" width="81" height="30" rx="8" fill="#C2410F" stroke="none" stroke-width="2.5"/>
+<text x="68.5" y="168" font-size="18" fill="#fff" font-weight="bold" text-anchor="middle">Z35.-</text>
+<text x="116" y="169" font-size="16" fill="#222">obligatoire, DP ou DAS</text>
+<rect x="12" y="208" width="376" height="216" rx="12" fill="#FDECE8" stroke="#D9482B" stroke-width="2.5"/>
+<rect x="12" y="208" width="376" height="36" rx="12" fill="#D9482B" stroke="none" stroke-width="2.5"/>
+<text x="200" y="232" font-size="17" fill="#fff" font-weight="bold" text-anchor="middle">Avant 22 SA</text>
+<text x="28" y="268" font-size="16" fill="#8E2A14" font-weight="bold">La grossesse se termine</text>
+<rect x="28" y="280" width="50" height="27" rx="8" fill="#C2410F" stroke="none" stroke-width="2.5"/>
+<text x="53.0" y="297" font-size="15" fill="#fff" font-weight="bold" text-anchor="middle">O00</text>
+<text x="92" y="300" font-size="16" fill="#222">extra-utérine</text>
+<rect x="28" y="314" width="50" height="27" rx="8" fill="#C2410F" stroke="none" stroke-width="2.5"/>
+<text x="53.0" y="331" font-size="15" fill="#fff" font-weight="bold" text-anchor="middle">O03</text>
+<text x="92" y="334" font-size="16" fill="#222">fausse couche</text>
+<rect x="28" y="348" width="50" height="27" rx="8" fill="#C2410F" stroke="none" stroke-width="2.5"/>
+<text x="53.0" y="365" font-size="15" fill="#fff" font-weight="bold" text-anchor="middle">O04</text>
+<text x="92" y="368" font-size="16" fill="#222">IVG, IMG</text>
+<rect x="28" y="382" width="50" height="27" rx="8" fill="#C2410F" stroke="none" stroke-width="2.5"/>
+<text x="53.0" y="399" font-size="15" fill="#fff" font-weight="bold" text-anchor="middle">O08</text>
+<text x="92" y="402" font-size="16" fill="#222">complication</text>
+<rect x="12" y="438" width="188" height="36" rx="8" fill="#D9A521" stroke="none" stroke-width="2.5"/>
+<text x="106" y="462" font-size="17" fill="#222" font-weight="bold" text-anchor="middle">22 à 36 SA</text>
+<rect x="204" y="438" width="184" height="36" rx="8" fill="#7DB88B" stroke="none" stroke-width="2.5"/>
+<text x="296" y="462" font-size="17" fill="#222" font-weight="bold" text-anchor="middle">37 à 41 SA</text>
+<text x="106" y="494" font-size="16" fill="#7A5A00" font-weight="bold" text-anchor="middle">Prématuré</text>
+<text x="296" y="494" font-size="16" fill="#1F5A2A" font-weight="bold" text-anchor="middle">À terme</text>
+<rect x="12" y="506" width="376" height="146" rx="12" fill="#F2F9F4" stroke="#7DB88B" stroke-width="2.5"/>
+<text x="28" y="532" font-size="16" fill="#1F5A2A" font-weight="bold">L'enfant naît : accouchement</text>
+<rect x="28" y="544" width="81" height="30" rx="8" fill="#C2410F" stroke="none" stroke-width="2.5"/>
+<text x="68.5" y="564" font-size="18" fill="#fff" font-weight="bold" text-anchor="middle">Z37.-</text>
+<text x="116" y="565" font-size="16" fill="#222">en DAS</text>
+<text x="28" y="594" font-size="16" fill="#222">+ un acte CCAM d'accouchement</text>
+<text x="28" y="617" font-size="16" fill="#222">+ l'âge gestationnel, le même</text>
+<text x="28" y="639" font-size="16" fill="#222">chez la mère et chez l'enfant</text>
+<rect x="12" y="666" width="376" height="142" rx="12" fill="#F3EEF8" stroke="#5B2A86" stroke-width="2.5"/>
+<rect x="12" y="666" width="376" height="36" rx="12" fill="#5B2A86" stroke="none" stroke-width="2.5"/>
+<text x="200" y="690" font-size="17" fill="#fff" font-weight="bold" text-anchor="middle">6 semaines après</text>
+<text x="28" y="726" font-size="16" fill="#5B2A86" font-weight="bold">Suites de couches</text>
+<rect x="28" y="738" width="81" height="30" rx="8" fill="#C2410F" stroke="none" stroke-width="2.5"/>
+<text x="68.5" y="758" font-size="18" fill="#fff" font-weight="bold" text-anchor="middle">Z39.-</text>
+<text x="116" y="759" font-size="16" fill="#222">obligatoire, DP ou DAS</text>
+<text x="28" y="792" font-size="16" fill="#222">Pas d'acte d'accouchement ni de Z37</text>
+<rect x="12" y="822" width="376" height="122" rx="12" fill="#FFFFFF" stroke="#0E5E6F" stroke-width="2.5"/>
+<text x="28" y="848" font-size="17" fill="#0E5E6F" font-weight="bold">Dossier de l'enfant</text>
+<text x="28" y="874" font-size="16" fill="#222">Un RUM pour chaque enfant né</text>
+<text x="28" y="897" font-size="16" fill="#222">vivant, et pour l'enfant né sans vie</text>
+<text x="28" y="920" font-size="16" fill="#222">dès 22 SA ou 500 g</text>
+<text x="200" y="966" font-size="15" fill="#555" text-anchor="middle">SA : semaines d'aménorrhée</text>
+</svg>

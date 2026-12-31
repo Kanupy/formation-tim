@@ -24,6 +24,8 @@ Chaque module clinique associe :
 | N° | Thème | Référentiels |
 |----|-------|--------------|
 | 00 | [Les bases du PMSI MCO et de la T2A](modules/00-pmsi-t2a/) : à suivre en premier | 2026 (nouveautés 2027) |
+| 07 | [Le PMSI SMR et son financement](modules/07-pmsi-smr/) : à lire après le module 00 | 2026 (nouveautés 2027) |
+| 08 | [Le PMSI en psychiatrie et son financement](modules/08-pmsi-psy/) : à lire après le module 00 | 2026 (nouveautés 2027) |
 | 01 | [Insuffisance cardiaque](modules/01-insuffisance-cardiaque/) | 2026 |
 | 02 | [Troubles du rythme et de la conduction (focus FA)](modules/02-troubles-du-rythme/) | 2026 |
 | 03 | [États de choc](modules/03-etats-de-choc/) | 2026 |
@@ -31,6 +33,7 @@ Chaque module clinique associe :
 | 05 | [Anémies](modules/05-anemies/) | 2026 |
 | 06 | [Sepsis et choc septique](modules/06-sepsis/) | 2026 (textes 2027 vérifiés) |
 | 09 | [Coder les soins critiques](modules/09-soins-critiques/) : IGS II, suppléments, autorisations | 2026 |
+| 10 | [Obstétrique](modules/10-obstetrique/) | 2026 (textes 2027 vérifiés) |
 
 ## Utilisation
 
@@ -44,6 +47,8 @@ Chaque module clinique associe :
 - Guide méthodologique de production des informations relatives à l'activité médicale et à sa facturation en MCO (ATIH, BO santé)
 - Manuel des GHM, volumes 1 (CMA et listes d'exclusion) et 2 (racines de GHM)
 - CCAM descriptive à usage PMSI (ATIH), pour les actes
+- Guide méthodologique SMR, manuel des GME et CSAR (ATIH), pour le module 07
+- Guide méthodologique de production du recueil d'informations médicalisé en psychiatrie (ATIH), pour le module 08
 - Recommandations des sociétés savantes (ESC, SRLF, SFAR…) pour la physiopathologie et la prise en charge
 
 > Support pédagogique : il ne remplace pas les référentiels officiels, qui font foi.

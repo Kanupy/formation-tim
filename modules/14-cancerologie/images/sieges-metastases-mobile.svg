@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 1010" width="400" height="1010" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Où vont les métastases, et leur code</title>
+<desc id="d">Silhouette humaine de face avec les principaux sièges de métastases. Cerveau et méninges C79.3, ganglions C77, plèvre C78.2, surrénale C79.7, péritoine C78.6, poumon C78.0, foie C78.7, os C79.5. Le code de la tumeur d&#x27;origine s&#x27;ajoute toujours : cancer actif C00 à C97, ou antécédent Z85.</desc>
+<rect width="400" height="1010" rx="14" fill="#FFFFFF"/>
+<text x="200" y="34" font-size="20" fill="#0E5E6F" font-weight="bold" text-anchor="middle">Où vont les métastases,</text>
+<text x="200" y="58" font-size="20" fill="#0E5E6F" font-weight="bold" text-anchor="middle">et leur code</text>
+<g transform="translate(85 72) scale(0.88)" stroke-linejoin="round" stroke-linecap="round">
+<path d="M112 92 V108 C100 118 66 116 52 132 C38 150 34 190 30 226 C28 250 22 276 24 292 C26 304 40 304 44 292 C50 262 58 226 66 190 C70 220 72 250 70 280 C68 330 74 400 80 478 H118 C120 420 124 372 130 330 C136 372 140 420 142 478 H180 C186 400 192 330 190 280 C188 250 190 220 194 190 C202 226 210 262 216 292 C220 304 234 304 236 292 C238 276 232 250 230 226 C226 190 222 150 208 132 C194 116 160 118 148 108 V92 Z" fill="#EAF4F7" stroke="#0E5E6F" stroke-width="3" />
+<ellipse cx="130" cy="56" rx="37" ry="45" fill="#EAF4F7" stroke="#0E5E6F" stroke-width="3"/>
+<path d="M101 50 C99 26 118 18 131 20 C150 18 162 32 159 52 C157 64 146 66 136 64 C124 68 103 66 101 50 Z" fill="#D9C3EA" stroke="#5B2A86" stroke-width="2"/><path d="M130 21 V64 M112 34 q8 6 4 16 M147 34 q-8 6 -3 16" fill="none" stroke="#5B2A86" stroke-width="1.6"/>
+<path d="M120 126 C98 122 80 150 78 192 C78 204 92 206 120 200 Z M140 126 C162 122 180 150 182 192 C182 204 168 206 140 200 Z" fill="#F7C9BE" stroke="#D9482B" stroke-width="4"/>
+<rect x="124" y="118" width="12" height="12" rx="3" fill="#FFF7E3" stroke="#A67C00" stroke-width="1.8"/>
+<rect x="124" y="135" width="12" height="12" rx="3" fill="#FFF7E3" stroke="#A67C00" stroke-width="1.8"/>
+<rect x="124" y="152" width="12" height="12" rx="3" fill="#FFF7E3" stroke="#A67C00" stroke-width="1.8"/>
+<rect x="124" y="169" width="12" height="12" rx="3" fill="#FFF7E3" stroke="#A67C00" stroke-width="1.8"/>
+<rect x="124" y="186" width="12" height="12" rx="3" fill="#FFF7E3" stroke="#A67C00" stroke-width="1.8"/>
+<rect x="124" y="203" width="12" height="12" rx="3" fill="#FFF7E3" stroke="#A67C00" stroke-width="1.8"/>
+<rect x="124" y="220" width="12" height="12" rx="3" fill="#FFF7E3" stroke="#A67C00" stroke-width="1.8"/>
+<rect x="124" y="237" width="12" height="12" rx="3" fill="#FFF7E3" stroke="#A67C00" stroke-width="1.8"/>
+<rect x="124" y="254" width="12" height="12" rx="3" fill="#FFF7E3" stroke="#A67C00" stroke-width="1.8"/>
+<path d="M80 212 C76 250 82 288 104 304 H156 C178 288 184 250 180 212 Z" fill="#DDF0E0" stroke="#3C8A4E" stroke-width="2.5" stroke-dasharray="6 5" fill-opacity=".8"/>
+<path d="M82 212 C98 206 134 206 152 216 C146 232 118 240 94 246 C84 238 82 224 82 212 Z" fill="#B5583F" stroke="#7A3422" stroke-width="2"/>
+<path d="M156 238 l9 -11 l9 11 Z" fill="#D9A521" stroke="#7A5A00" stroke-width="2"/>
+<path d="M92 330 L98 420" stroke="#A67C00" stroke-width="9"/><path d="M92 330 L98 420" stroke="#FFF7E3" stroke-width="5"/>
+<circle cx="62" cy="146" r="5" fill="#7DB88B" stroke="#1F5A2A" stroke-width="1.6"/>
+<circle cx="68" cy="156" r="5" fill="#7DB88B" stroke="#1F5A2A" stroke-width="1.6"/>
+<circle cx="58" cy="160" r="5" fill="#7DB88B" stroke="#1F5A2A" stroke-width="1.6"/>
+<circle cx="198" cy="146" r="5" fill="#7DB88B" stroke="#1F5A2A" stroke-width="1.6"/>
+<circle cx="192" cy="156" r="5" fill="#7DB88B" stroke="#1F5A2A" stroke-width="1.6"/>
+<circle cx="202" cy="160" r="5" fill="#7DB88B" stroke="#1F5A2A" stroke-width="1.6"/>
+<circle cx="146" cy="316" r="5" fill="#7DB88B" stroke="#1F5A2A" stroke-width="1.6"/>
+<circle cx="156" cy="322" r="5" fill="#7DB88B" stroke="#1F5A2A" stroke-width="1.6"/>
+<circle cx="114" cy="316" r="5" fill="#7DB88B" stroke="#1F5A2A" stroke-width="1.6"/>
+<circle cx="104" cy="322" r="5" fill="#7DB88B" stroke="#1F5A2A" stroke-width="1.6"/>
+</g>
+<circle cx="217" cy="107" r="12" fill="#222" stroke="#fff" stroke-width="2"/>
+<text x="217" y="113" font-size="15" fill="#fff" font-weight="bold" text-anchor="middle">1</text>
+<rect x="12" y="512" width="376" height="38" rx="10" fill="#fff" stroke="#0E5E6F" stroke-width="2"/>
+<circle cx="34" cy="531" r="12" fill="#222"/>
+<text x="34" y="536.5" font-size="15" fill="#fff" font-weight="bold" text-anchor="middle">1</text>
+<rect x="56" y="517" width="78" height="29" rx="8" fill="#C2410F" stroke="none" stroke-width="2.5"/>
+<text x="95.0" y="537" font-size="16" fill="#fff" font-weight="bold" text-anchor="middle">C79.3</text>
+<text x="146" y="537" font-size="17" fill="#222" font-weight="bold" text-anchor="start">Cerveau, méninges</text>
+<circle cx="263" cy="206" r="12" fill="#222" stroke="#fff" stroke-width="2"/>
+<text x="263" y="211" font-size="15" fill="#fff" font-weight="bold" text-anchor="middle">2</text>
+<rect x="12" y="556" width="376" height="38" rx="10" fill="#fff" stroke="#0E5E6F" stroke-width="2"/>
+<circle cx="34" cy="575" r="12" fill="#222"/>
+<text x="34" y="580.5" font-size="15" fill="#fff" font-weight="bold" text-anchor="middle">2</text>
+<rect x="56" y="561" width="78" height="29" rx="8" fill="#C2410F" stroke="none" stroke-width="2.5"/>
+<text x="95.0" y="581" font-size="16" fill="#fff" font-weight="bold" text-anchor="middle">C77.-</text>
+<text x="146" y="581" font-size="17" fill="#222" font-weight="bold" text-anchor="start">Ganglions</text>
+<circle cx="171" cy="217" r="12" fill="#222" stroke="#fff" stroke-width="2"/>
+<text x="171" y="223" font-size="15" fill="#fff" font-weight="bold" text-anchor="middle">3</text>
+<rect x="12" y="600" width="376" height="38" rx="10" fill="#fff" stroke="#0E5E6F" stroke-width="2"/>
+<circle cx="34" cy="619" r="12" fill="#222"/>
+<text x="34" y="624.5" font-size="15" fill="#fff" font-weight="bold" text-anchor="middle">3</text>
+<rect x="56" y="605" width="78" height="29" rx="8" fill="#C2410F" stroke="none" stroke-width="2.5"/>
+<text x="95.0" y="625" font-size="16" fill="#fff" font-weight="bold" text-anchor="middle">C78.0</text>
+<text x="146" y="625" font-size="17" fill="#222" font-weight="bold" text-anchor="start">Poumon</text>
+<circle cx="243" cy="236" r="12" fill="#222" stroke="#fff" stroke-width="2"/>
+<text x="243" y="241" font-size="15" fill="#fff" font-weight="bold" text-anchor="middle">4</text>
+<rect x="12" y="644" width="376" height="38" rx="10" fill="#fff" stroke="#0E5E6F" stroke-width="2"/>
+<circle cx="34" cy="663" r="12" fill="#222"/>
+<text x="34" y="668.5" font-size="15" fill="#fff" font-weight="bold" text-anchor="middle">4</text>
+<rect x="56" y="649" width="78" height="29" rx="8" fill="#C2410F" stroke="none" stroke-width="2.5"/>
+<text x="95.0" y="669" font-size="16" fill="#fff" font-weight="bold" text-anchor="middle">C78.2</text>
+<text x="146" y="669" font-size="17" fill="#222" font-weight="bold" text-anchor="start">Plèvre</text>
+<circle cx="173" cy="271" r="12" fill="#222" stroke="#fff" stroke-width="2"/>
+<text x="173" y="276" font-size="15" fill="#fff" font-weight="bold" text-anchor="middle">5</text>
+<rect x="12" y="688" width="376" height="38" rx="10" fill="#fff" stroke="#0E5E6F" stroke-width="2"/>
+<circle cx="34" cy="707" r="12" fill="#222"/>
+<text x="34" y="712.5" font-size="15" fill="#fff" font-weight="bold" text-anchor="middle">5</text>
+<rect x="56" y="693" width="78" height="29" rx="8" fill="#C2410F" stroke="none" stroke-width="2.5"/>
+<text x="95.0" y="713" font-size="16" fill="#fff" font-weight="bold" text-anchor="middle">C78.7</text>
+<text x="146" y="713" font-size="17" fill="#222" font-weight="bold" text-anchor="start">Foie</text>
+<circle cx="233" cy="277" r="12" fill="#222" stroke="#fff" stroke-width="2"/>
+<text x="233" y="283" font-size="15" fill="#fff" font-weight="bold" text-anchor="middle">6</text>
+<rect x="12" y="732" width="376" height="38" rx="10" fill="#fff" stroke="#0E5E6F" stroke-width="2"/>
+<circle cx="34" cy="751" r="12" fill="#222"/>
+<text x="34" y="756.5" font-size="15" fill="#fff" font-weight="bold" text-anchor="middle">6</text>
+<rect x="56" y="737" width="78" height="29" rx="8" fill="#C2410F" stroke="none" stroke-width="2.5"/>
+<text x="95.0" y="757" font-size="16" fill="#fff" font-weight="bold" text-anchor="middle">C79.7</text>
+<text x="146" y="757" font-size="17" fill="#222" font-weight="bold" text-anchor="start">Surrénale</text>
+<circle cx="233" cy="318" r="12" fill="#222" stroke="#fff" stroke-width="2"/>
+<text x="233" y="324" font-size="15" fill="#fff" font-weight="bold" text-anchor="middle">7</text>
+<rect x="12" y="776" width="376" height="38" rx="10" fill="#fff" stroke="#0E5E6F" stroke-width="2"/>
+<circle cx="34" cy="795" r="12" fill="#222"/>
+<text x="34" y="800.5" font-size="15" fill="#fff" font-weight="bold" text-anchor="middle">7</text>
+<rect x="56" y="781" width="78" height="29" rx="8" fill="#C2410F" stroke="none" stroke-width="2.5"/>
+<text x="95.0" y="801" font-size="16" fill="#fff" font-weight="bold" text-anchor="middle">C78.6</text>
+<text x="146" y="801" font-size="17" fill="#222" font-weight="bold" text-anchor="start">Péritoine</text>
+<circle cx="169" cy="415" r="12" fill="#222" stroke="#fff" stroke-width="2"/>
+<text x="169" y="421" font-size="15" fill="#fff" font-weight="bold" text-anchor="middle">8</text>
+<rect x="12" y="820" width="376" height="38" rx="10" fill="#fff" stroke="#0E5E6F" stroke-width="2"/>
+<circle cx="34" cy="839" r="12" fill="#222"/>
+<text x="34" y="844.5" font-size="15" fill="#fff" font-weight="bold" text-anchor="middle">8</text>
+<rect x="56" y="825" width="78" height="29" rx="8" fill="#C2410F" stroke="none" stroke-width="2.5"/>
+<text x="95.0" y="845" font-size="16" fill="#fff" font-weight="bold" text-anchor="middle">C79.5</text>
+<text x="146" y="845" font-size="17" fill="#222" font-weight="bold" text-anchor="start">Os</text>
+<rect x="12" y="872" width="376" height="56" rx="12" fill="#F3EEF8" stroke="#5B2A86" stroke-width="2.5"/>
+<text x="200" y="896" font-size="17" fill="#5B2A86" font-weight="bold" text-anchor="middle">+ la tumeur d&#x27;origine</text>
+<text x="200" y="918" font-size="16" fill="#222" text-anchor="middle">active : C.. ; antécédent : Z85.-</text>
+<rect x="12" y="940" width="376" height="56" rx="12" fill="#FDECE8" stroke="#D9482B" stroke-width="2.5"/>
+<text x="200" y="964" font-size="17" fill="#8E2A14" font-weight="bold" text-anchor="middle">Un code par siège</text>
+<text x="200" y="986" font-size="16" fill="#222" text-anchor="middle">« multiples » ne suffit pas</text>
+</svg>

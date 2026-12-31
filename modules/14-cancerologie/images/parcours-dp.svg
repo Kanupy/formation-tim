@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 650" width="1000" height="650" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Un même cancer, un DP différent à chaque étape</title>
+<desc id="d">Parcours d&#x27;un patient. Découverte et bilan initial : DP la tumeur. Chirurgie : DP la tumeur. Chimiothérapie : DP Z51.1, DR la tumeur. Radiothérapie : DP Z51.00 ou Z51.01, ou Z51.02 si la préparation date de 2027 ou après, DR la tumeur. Surveillance normale : DP Z08, DR le cancer ou Z85. Puis, si la maladie évolue : métastase nouvelle, DP C77 à C79 ; récidive après rémission complète, DP la tumeur ; soins palliatifs, DP Z51.5, DR la maladie. Une complication à n&#x27;importe quelle étape : DP la complication, cancer en DAS.</desc>
+<rect width="1000" height="650" rx="14" fill="#FFFFFF"/>
+<text x="500" y="42" font-size="24" fill="#0E5E6F" font-weight="bold" text-anchor="middle">Un même cancer, un DP différent à chaque étape</text>
+<rect x="22" y="72" width="178" height="190" rx="12" fill="#EAF4F7" stroke="#0E5E6F" stroke-width="2.5"/>
+<rect x="22" y="72" width="178" height="38" rx="12" fill="#0E5E6F" stroke="none" stroke-width="2.5"/>
+<text x="111.0" y="98" font-size="17" fill="#fff" font-weight="bold" text-anchor="middle">Découverte</text>
+<text x="111.0" y="134" font-size="15" fill="#333" text-anchor="middle">et bilan initial</text>
+<rect x="80.5" y="152" width="61" height="33" rx="8" fill="#C2410F" stroke="none" stroke-width="2.5"/>
+<text x="111.0" y="176" font-size="20" fill="#fff" font-weight="bold" text-anchor="middle">C..</text>
+<text x="111.0" y="208" font-size="16" fill="#222" font-weight="bold" text-anchor="middle">la tumeur</text>
+<text x="111.0" y="246" font-size="15" fill="#333" text-anchor="middle">pas de DR</text>
+<path d="M201 167 h14 m-6 -6 l6 6 l-6 6" fill="none" stroke="#444" stroke-width="2.5" />
+<rect x="216" y="72" width="178" height="190" rx="12" fill="#EAF4F7" stroke="#0E5E6F" stroke-width="2.5"/>
+<rect x="216" y="72" width="178" height="38" rx="12" fill="#0E5E6F" stroke="none" stroke-width="2.5"/>
+<text x="305.0" y="98" font-size="17" fill="#fff" font-weight="bold" text-anchor="middle">Chirurgie</text>
+<text x="305.0" y="134" font-size="15" fill="#333" text-anchor="middle">de la tumeur</text>
+<rect x="274.5" y="152" width="61" height="33" rx="8" fill="#C2410F" stroke="none" stroke-width="2.5"/>
+<text x="305.0" y="176" font-size="20" fill="#fff" font-weight="bold" text-anchor="middle">C..</text>
+<text x="305.0" y="208" font-size="16" fill="#222" font-weight="bold" text-anchor="middle">la tumeur</text>
+<text x="305.0" y="246" font-size="15" fill="#333" text-anchor="middle">pas de DR</text>
+<path d="M395 167 h14 m-6 -6 l6 6 l-6 6" fill="none" stroke="#444" stroke-width="2.5" />
+<rect x="410" y="72" width="178" height="190" rx="12" fill="#F3EEF8" stroke="#5B2A86" stroke-width="2.5"/>
+<rect x="410" y="72" width="178" height="38" rx="12" fill="#5B2A86" stroke="none" stroke-width="2.5"/>
+<text x="499.0" y="98" font-size="17" fill="#fff" font-weight="bold" text-anchor="middle">Chimiothérapie</text>
+<text x="499.0" y="134" font-size="15" fill="#333" text-anchor="middle">cure ou séance</text>
+<rect x="455.0" y="152" width="88" height="33" rx="8" fill="#C2410F" stroke="none" stroke-width="2.5"/>
+<text x="499.0" y="176" font-size="20" fill="#fff" font-weight="bold" text-anchor="middle">Z51.1</text>
+<text x="499.0" y="246" font-size="15" fill="#333" text-anchor="middle">DR : la tumeur</text>
+<path d="M589 167 h14 m-6 -6 l6 6 l-6 6" fill="none" stroke="#444" stroke-width="2.5" />
+<rect x="604" y="72" width="178" height="190" rx="12" fill="#F3EEF8" stroke="#5B2A86" stroke-width="2.5"/>
+<rect x="604" y="72" width="178" height="38" rx="12" fill="#5B2A86" stroke="none" stroke-width="2.5"/>
+<text x="693.0" y="98" font-size="17" fill="#fff" font-weight="bold" text-anchor="middle">Radiothérapie</text>
+<text x="693.0" y="134" font-size="15" fill="#333" text-anchor="middle">Z51.02 dès 2027</text>
+<rect x="612" y="150" width="76" height="28" rx="8" fill="#C2410F" stroke="none" stroke-width="2.5"/>
+<text x="650.0" y="169" font-size="15" fill="#fff" font-weight="bold" text-anchor="middle">Z51.00</text>
+<rect x="698" y="150" width="76" height="28" rx="8" fill="#C2410F" stroke="none" stroke-width="2.5"/>
+<text x="736.0" y="169" font-size="15" fill="#fff" font-weight="bold" text-anchor="middle">Z51.01</text>
+<rect x="651.0" y="184" width="84" height="28" rx="8" fill="#C2410F" stroke="none" stroke-width="2.5"/>
+<text x="693.0" y="203" font-size="15" fill="#fff" font-weight="bold" text-anchor="middle">Z51.02</text>
+<text x="693.0" y="246" font-size="15" fill="#333" text-anchor="middle">DR : la tumeur</text>
+<path d="M783 167 h14 m-6 -6 l6 6 l-6 6" fill="none" stroke="#444" stroke-width="2.5" />
+<rect x="798" y="72" width="178" height="190" rx="12" fill="#EAF6EC" stroke="#1F5A2A" stroke-width="2.5"/>
+<rect x="798" y="72" width="178" height="38" rx="12" fill="#1F5A2A" stroke="none" stroke-width="2.5"/>
+<text x="887.0" y="98" font-size="17" fill="#fff" font-weight="bold" text-anchor="middle">Surveillance</text>
+<text x="887.0" y="134" font-size="15" fill="#333" text-anchor="middle">rien de nouveau</text>
+<rect x="843.0" y="152" width="88" height="33" rx="8" fill="#C2410F" stroke="none" stroke-width="2.5"/>
+<text x="887.0" y="176" font-size="20" fill="#fff" font-weight="bold" text-anchor="middle">Z08.-</text>
+<text x="887.0" y="246" font-size="15" fill="#333" text-anchor="middle">DR : C.. ou Z85.-</text>
+<path d="M887 264 V292 H500 V318 m-7 -8 l7 8 l7 -8" fill="none" stroke="#444" stroke-width="2.5" />
+<text x="520" y="312" font-size="16" fill="#333" font-weight="bold" text-anchor="start">si la maladie évolue</text>
+<rect x="60" y="328" width="272" height="190" rx="12" fill="#FDECE8" stroke="#D9482B" stroke-width="2.5"/>
+<rect x="60" y="328" width="272" height="38" rx="12" fill="#D9482B" stroke="none" stroke-width="2.5"/>
+<text x="196.0" y="354" font-size="17" fill="#fff" font-weight="bold" text-anchor="middle">Métastase nouvelle</text>
+<text x="196.0" y="390" font-size="15" fill="#333" text-anchor="middle">trouvée au suivi</text>
+<rect x="138.5" y="408" width="115" height="33" rx="8" fill="#C2410F" stroke="none" stroke-width="2.5"/>
+<text x="196.0" y="432" font-size="20" fill="#fff" font-weight="bold" text-anchor="middle">C77-C79</text>
+<text x="196.0" y="464" font-size="16" fill="#222" font-weight="bold" text-anchor="middle">la métastase</text>
+<text x="196.0" y="502" font-size="15" fill="#333" text-anchor="middle">primitif en DAS</text>
+<rect x="364" y="328" width="272" height="190" rx="12" fill="#FDECE8" stroke="#D9482B" stroke-width="2.5"/>
+<rect x="364" y="328" width="272" height="38" rx="12" fill="#D9482B" stroke="none" stroke-width="2.5"/>
+<text x="500.0" y="354" font-size="17" fill="#fff" font-weight="bold" text-anchor="middle">Récidive</text>
+<text x="500.0" y="390" font-size="15" fill="#333" text-anchor="middle">après rémission complète</text>
+<rect x="469.5" y="408" width="61" height="33" rx="8" fill="#C2410F" stroke="none" stroke-width="2.5"/>
+<text x="500.0" y="432" font-size="20" fill="#fff" font-weight="bold" text-anchor="middle">C..</text>
+<text x="500.0" y="464" font-size="16" fill="#222" font-weight="bold" text-anchor="middle">la tumeur</text>
+<text x="500.0" y="502" font-size="15" fill="#333" text-anchor="middle">pas de DR</text>
+<rect x="668" y="328" width="272" height="190" rx="12" fill="#FFF7E3" stroke="#7A5A00" stroke-width="2.5"/>
+<rect x="668" y="328" width="272" height="38" rx="12" fill="#7A5A00" stroke="none" stroke-width="2.5"/>
+<text x="804.0" y="354" font-size="17" fill="#fff" font-weight="bold" text-anchor="middle">Soins palliatifs</text>
+<text x="804.0" y="390" font-size="15" fill="#333" text-anchor="middle">soulager, accompagner</text>
+<rect x="760.0" y="408" width="88" height="33" rx="8" fill="#C2410F" stroke="none" stroke-width="2.5"/>
+<text x="804.0" y="432" font-size="20" fill="#fff" font-weight="bold" text-anchor="middle">Z51.5</text>
+<text x="804.0" y="502" font-size="15" fill="#333" text-anchor="middle">DR : la maladie</text>
+<rect x="60" y="540" width="880" height="86" rx="12" fill="#fff" stroke="#444" stroke-width="2.5"/>
+<text x="500" y="574" font-size="18" fill="#222" font-weight="bold" text-anchor="middle">À toute étape : une complication motive le séjour</text>
+<text x="500" y="604" font-size="17" fill="#222" text-anchor="middle">DP = la complication (D70, G95.2, E83.50…), cancer en DAS</text>
+</svg>

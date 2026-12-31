@@ -21,7 +21,9 @@ En 2022, en France, 49 216 patients ont été hospitalisés pour un SCA ST+ et 7
 
 Au fil des années, du cholestérol se dépose dans la paroi des coronaires et forme une **plaque d'athérome**. Tant qu'elle est stable, elle gêne le passage du sang à l'effort seulement. Le jour où elle **se rompt**, un **caillot** se forme à son contact en quelques minutes. C'est le syndrome coronarien aigu.
 
-![De la plaque stable à l'artère bouchée : angor stable, angor instable, infarctus ST moins et infarctus ST plus, avec l'ECG, la troponine et le code de chacun](images/plaque-sca.svg)
+![De la plaque stable à l'artère bouchée : angor stable, angor instable, infarctus ST moins et infarctus ST plus, avec l'artère, le muscle, l'ECG, la troponine et le code de chacun](images/plaque-sca.svg)
+
+> 👀 **Lire le dessin.** La plaque est faite de graisses recouvertes d'une **chape**. Quand la chape se rompt, le sang touche les graisses et **coagule**. Le muscle meurt d'abord du côté de la **cavité**, d'où le mot « sous-endocardique » dans le libellé d'I21.4.
 
 | Situation | L'artère | Le muscle | Troponine | Code |
 |---|---|---|---|---|

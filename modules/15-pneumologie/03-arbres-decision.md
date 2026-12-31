@@ -38,12 +38,14 @@ Dans tous les cas : ajouter la **résistance** (U82, U83) si elle a changé le t
 
 ## 3.2 BPCO : quel code ?
 
+### Étape 1 : la situation
+
 ```mermaid
 flowchart TD
     S(["BPCO écrite<br/>dans le dossier"]) --> P{"Épisode aigu ?"}
     P -- "Non" --> A["J44.8 ou J44.9,<br/>en DAS si prise en charge"]
     P -- "Oui" --> Q{"Pneumopathie écrite,<br/>avec une image ?"}
-    Q -- "Oui" --> B["DP = la pneumopathie<br/>DAS = J44.0<br/>(à valider avec le DIM)"]
+    Q -- "Oui" --> B["Voir l'étape 2 :<br/>BPCO et pneumopathie"]
     Q -- "Non" --> G{"Grippe ?"}
     G -- "Oui" --> C["J10.- ou J11.-<br/>+ J44.1 ou J44.9"]
     G -- "Non" --> I{"Infection des<br/>bronches écrite ?"}
@@ -51,7 +53,19 @@ flowchart TD
     I -- "Non" --> E["DP = J44.1"]
 ```
 
-Puis : voir 3.3 pour l'insuffisance respiratoire.
+### Étape 2 : BPCO et pneumopathie
+
+```mermaid
+flowchart TD
+    S(["BPCO et<br/>pneumopathie écrites"]) --> E{"Exacerbation ou<br/>décompensation<br/>de la BPCO écrite ?"}
+    E -- "Non" --> A["DP = la pneumopathie<br/>DAS = J44.0"]
+    E -- "Oui" --> M{"Qu'est-ce qui a surtout<br/>motivé la prise<br/>en charge ?"}
+    M -- "L'infection" --> B["DP = la pneumopathie<br/>DAS = J44.1"]
+    M -- "La décompensation<br/>respiratoire" --> C["DP = J44.1<br/>DAS = la pneumopathie"]
+    M -- "Le dossier ne permet<br/>pas de trancher" --> D["Discuter avec<br/>le médecin DIM"]
+```
+
+D'après les propositions d'une réponse AGORA, détaillées dans le [chapitre codage](02-codage-pmsi.md#23-bpco-et-asthme). Puis : voir 3.3 pour l'insuffisance respiratoire.
 
 ## 3.3 Peut-on coder J96.0- ?
 

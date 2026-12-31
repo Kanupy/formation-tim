@@ -12,6 +12,7 @@
 - ATIH, **[Campagne de financement MCO et HAD 2026](https://www.atih.sante.fr/campagnes-de-financement/campagne-de-financement-des-etablissements-mco-et-had-2026)** : tarifs des GHS.
 - ATIH, **[Guide méthodologique MCO 2027](https://www.atih.sante.fr/recueillir-les-donnees/guides-et-documentations/guide-methodologique-mco-2027)** et **[CIM-10 FR à usage PMSI 2027](https://www.atih.sante.fr/recueillir-les-donnees/guides-et-documentations/cim-10-fr-usage-pmsi-2027)**.
 - **CoCoA 2026**, vademecum de codage CIM-10 pour le PMSI MCO et SMR (collectif CoCoA, diffusé par Solimed : https://www.solimed.fr/cocoa/). Consignes AGORA citées : n° 26590 (réglage de VNI), 61357 (post-opératoire), 64986 (épanchement), 68175 (BPCO et apnées), 69691 (hypoxémie), 97289 (un seul type), 97879 (œdème pulmonaire), 123106 (asthme aigu grave), 152266 (enfant), 255283 (SDRA). Outil d'aide : il ne remplace pas les publications de l'ATIH.
+- ATIH, plateforme **AGORA** : réponse sur le codage d'une BPCO avec pneumopathie, qui renvoie à la réponse n° 213824. Texte transmis par l'établissement, non consulté en ligne ; numéro à compléter.
 
 ## Références médicales
 

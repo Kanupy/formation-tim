@@ -30,7 +30,7 @@ Homme de 68 ans, BPCO connue, fumeur dépendant. Essoufflement et crachats purul
 
 - **DP : J44.0** maladie pulmonaire obstructive chronique avec infection aiguë des voies respiratoires inférieures.
 - **DAS : J96.01** insuffisance respiratoire aiguë de type II hypercapnique ; **E87.2** acidose ; **F17.2** dépendance au tabac si elle est prise en charge.
-- **Pas de J20.9** : la note de la CIM-10 exclut la BPCO de la bronchite aiguë. **Pas de J44.1** en plus.
+- **Pas de J20.9** : la CIM-10 exclut J44.0 et J44.1 du groupe J20-J22 (voir la réserve en [2.3](02-codage-pmsi.md#23-bpco-et-asthme)). **Pas de J44.1** en plus.
 - **Pas de J96.1-** : aucune insuffisance respiratoire **chronique** n'est écrite.
 - **Acte : GLLD019**, au moins 2 heures cumulées sur 12 heures, à coder pour chaque période qui remplit la condition.
 - **CMA** : J96.01 (3) et E87.2 (2) comptent avec un DP J44.0.
@@ -40,19 +40,23 @@ Homme de 68 ans, BPCO connue, fumeur dépendant. Essoufflement et crachats purul
 
 ---
 
-## Cas 3 : BPCO et foyer au scanner
+## Cas 3 : BPCO et pneumopathie, trois patients
 
-Même terrain : homme de 74 ans, BPCO stade III. Fièvre à 39 °C, essoufflement. Scanner : **foyer de pneumopathie** du lobe supérieur droit. Crachat : *Haemophilus influenzae*, retenu par le pneumologue. Courrier : « pneumopathie à *Haemophilus* chez un patient BPCO, surinfection bronchique ». SaO₂ à 93 % en air ambiant. Sortie après 5 nuits.
+Trois patients ont une BPCO connue et un **foyer de pneumopathie** au scanner. Seul le courrier change.
+
+- **Patient A** : « insuffisance respiratoire aiguë hypoxique sur **décompensation de BPCO**, pneumopathie sans germe retrouvé ». PaO₂ 51 mmHg en air ambiant, PaCO₂ 40 mmHg. Le séjour est centré sur la détresse respiratoire. 6 nuits.
+- **Patient B** : « **pneumonie à pneumocoque** avec exacerbation de BPCO ». SaO₂ à 93 % en air ambiant. Le séjour est centré sur l'infection. 5 nuits.
+- **Patient C** : « pneumopathie à ***Haemophilus influenzae*** chez un patient porteur d'une BPCO ». Aucune exacerbation écrite, SaO₂ à 94 % en air ambiant. 4 nuits.
 
 <details>
 <summary>Corrigé</summary>
 
-- **DP : J14** pneumopathie due à *Haemophilus influenzae* : c'est elle qui motive l'hospitalisation et le traitement.
-- **DAS : J44.0** BPCO avec infection aiguë des voies respiratoires inférieures.
-- **Pas de J96.0-** : rien n'est écrit et la saturation dépasse 90 %. **Pas de B96.3** : J14 nomme le germe.
-- **CMA** : J44.0 (niveau 3) est **exclue** par le DP J14. Le séjour reste au niveau 1.
-- **Racine : 04M05.**
-- ⚠️ L'ordre J14 puis J44.0 est la **proposition de ce module** : aucun texte ne tranche. Avec J44.0 en DP, J14 serait exclue à son tour et la racine serait 04M20.
+- **Patient A** : DP **J44.1** ; DAS **J18.9** et **J96.00**. J96.00 (niveau 3) compte, J18.9 ne compte pas. **Racine 04M20**, niveau 3.
+- **Patient B** : DP **J13** ; DAS **J44.1**. J44.1 ne compte pas. **Racine 04M05**, niveau 1.
+- **Patient C** : DP **J14** ; DAS **J44.0**. J44.0 ne compte pas. **Racine 04M05**, niveau 1.
+- **Pas de J96.0-** pour B et C : rien n'est écrit et la saturation dépasse 90 %. **Pas de B95.3 ni de B96.3** : J13 et J14 nomment le germe.
+- Leçon : la BPCO et la pneumopathie se codent **toutes les deux**. Le contexte clinique choisit le DP, jamais les CMA.
+- Ces trois codages suivent les **propositions** d'une réponse AGORA, et non une consigne ferme : voir [2.3](02-codage-pmsi.md#23-bpco-et-asthme).
 
 </details>
 
@@ -159,6 +163,7 @@ Femme de 63 ans. **RUM 1**, chirurgie digestive : colectomie pour cancer du côl
 8. PaO₂ basse et PaCO₂ haute chez un insuffisant respiratoire chronique : un ou deux codes J96.1- ?
 9. Racine d'une pneumopathie à staphylocoque : 04M05 ou 04M07 ?
 10. Asthme aigu grave avec insuffisance respiratoire aiguë : quel DP ?
+11. BPCO et pneumopathie dans le même séjour : un code ou deux ?
 
 <details>
 <summary>Réponses</summary>
@@ -173,6 +178,7 @@ Femme de 63 ans. **RUM 1**, chirurgie digestive : colectomie pour cancer du côl
 8. **Un seul**, la forme dominante : hypercapnique en principe (AGORA n° 97289).
 9. **04M07**, comme *Klebsiella* et *Pseudomonas*.
 10. **J46**, avec J96.0- en DAS si les critères sont réunis.
+11. **Deux** : J44.0 ou J44.1, et la pneumopathie. Le DP dépend de la situation clinique.
 
 </details>
 

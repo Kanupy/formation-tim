@@ -26,7 +26,7 @@
 ## Les pièges
 
 - **DP J69.0** : J96.0-, J80 et F05.- ne comptent pas comme CMA. On code tout quand même.
-- **Pneumopathie et BPCO** se neutralisent comme CMA ; pneumopathie en DP, J44.0 en DAS (à valider avec le DIM).
+- **BPCO et pneumopathie : coder les deux**, elles s'excluent comme CMA. Décompensation au premier plan : DP J44.1. Infection au premier plan : DP la pneumopathie, DAS J44.1, ou J44.0 sans exacerbation écrite.
 - **DP I26.-** : la phlébite I80.- ne compte pas.
 - **Après une prothèse** : I26.- + T84.8 + Y83.1. **Enceinte** : O88.2.
 - **Pneumonie postopératoire** : J18.9 (ou le germe) + T81.4 + Y83.-.

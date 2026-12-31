@@ -217,6 +217,20 @@
       - "catégorie : métastase d'un organe respiratoire ou digestif"
       - "sous-catégorie : foie et voies biliaires intrahépatiques"
 
+- numero: "15"
+  titre: Pneumologie
+  domaine: Pneumologie
+  resume: Coder pneumopathies, BPCO, insuffisance respiratoire aiguë et embolie pulmonaire.
+  dossier: 15-pneumologie
+  duree: 4 h
+  etat: Référentiels 2026, textes 2027 vérifiés
+  exemple:
+    code: ["J96", ".0", "1"]
+    parties:
+      - "catégorie : insuffisance respiratoire"
+      - "sous-catégorie : aiguë"
+      - "extension : type II, hypercapnique"
+
 - numero: "16"
   titre: Diabète
   domaine: Endocrinologie

@@ -84,7 +84,7 @@ Chaque défaillance **prise en charge** (définition du DAS : prise en charge di
 
 > 💡 La **nécrose tubulaire aiguë** (N17.0, niveau 4) est fréquente après un choc. Si le néphrologue ou le réanimateur l'écrit, ne pas se contenter de N17.9 (niveau 3).
 
-> 💡 **SDRA** : J80 est une CMA de **niveau 4**, contre 3 pour l'insuffisance respiratoire aiguë J96.0-. Si le dossier décrit les deux, coder les deux.
+> 💡 **SDRA** : J80 est une CMA de **niveau 4**, contre 3 pour l'insuffisance respiratoire aiguë J96.0-. En cas de SDRA, coder **J80 uniquement** : la CIM-10 exclut le SDRA de la catégorie J96.
 
 ## 2.4 Le diagnostic principal (DP)
 

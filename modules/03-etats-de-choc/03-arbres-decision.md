@@ -69,7 +69,7 @@ flowchart TD
     D1 --> D2["2. La cause<br/>(DP ou DAS)"]
     D2 --> D3{"3. Défaillances<br/>prises en charge ?"}
     D3 --> R1["Rein : N17.0 / N17.9"]
-    D3 --> R2["Poumon : J96.0-, J80"]
+    D3 --> R2["Poumon : J96.0-,<br/>ou J80 seul si SDRA"]
     D3 --> R3["Foie : K72.0"]
     D3 --> R4["Coagulation : D65"]
     D3 --> R5["Sang : D62"]

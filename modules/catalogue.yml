@@ -30,6 +30,20 @@
       - "racine médicale : pneumonies et pleurésies banales"
       - "niveau de sévérité : 3 sur 4"
 
+- numero: "08"
+  titre: Le PMSI en psychiatrie et son financement
+  domaine: Pour commencer
+  resume: Découper un parcours en séquences, coder les actes ambulatoires et comprendre les dotations. À lire après le module 00.
+  dossier: 08-pmsi-psy
+  duree: 3 h 30
+  etat: Référentiels 2026, nouveautés 2027
+  exemple:
+    code: ["F20", ".0", "9"]
+    parties:
+      - "catégorie : schizophrénie"
+      - "sous-catégorie : schizophrénie paranoïde"
+      - "extension : période d'observation trop brève"
+
 - numero: "01"
   titre: Insuffisance cardiaque
   domaine: Cardiologie

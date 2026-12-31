@@ -37,6 +37,7 @@ Chaque module clinique associe :
 | 09 | [Coder les soins critiques](modules/09-soins-critiques/) : IGS II, suppléments, autorisations | 2026 |
 | 10 | [Obstétrique](modules/10-obstetrique/) | 2026 (textes 2027 vérifiés) |
 | 11 | [Accident vasculaire cérébral](modules/11-avc/) | 2026 (textes 2027 vérifiés) |
+| 12 | [Syndromes coronariens aigus (SCA)](modules/12-sca/) | 2026 (textes 2027 vérifiés) |
 | 14 | [Cancérologie](modules/14-cancerologie/) | 2026 (radiothérapie : 2027) |
 
 ## Utilisation

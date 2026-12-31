@@ -98,6 +98,20 @@
       - "catégorie : fibrillation et flutter auriculaires"
       - "sous-catégorie : FA persistante (réduite par cardioversion)"
 
+- numero: "12"
+  titre: Syndromes coronariens aigus (SCA)
+  domaine: Cardiologie
+  resume: Distinguer angor instable et infarctus, choisir le code I21 jusqu'au 6e caractère, coder stents et complications.
+  dossier: 12-sca
+  duree: 3 h 30
+  etat: Référentiels 2026, textes 2027 vérifiés
+  exemple:
+    code: ["I21", ".0", "00"]
+    parties:
+      - "catégorie : infarctus aigu du myocarde"
+      - "sous-catégorie : paroi antérieure, avec sus-décalage de ST"
+      - "extension : prise en charge initiale, 24 heures ou moins"
+
 - numero: "03"
   titre: États de choc
   domaine: Réanimation et urgences

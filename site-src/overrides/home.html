@@ -24,8 +24,9 @@
       </figure>
       {% endfor %}
       {% if exemples | length > 1 %}
-      <div class="tim-exemples__points" role="group" aria-label="Choisir un exemple">
-        {% for ex in exemples %}<button type="button" aria-label="Exemple {{ loop.index }} : {{ ex.module }}"{% if loop.first %} aria-current="true"{% endif %}></button>{% endfor %}
+      <div class="tim-exemples__actions" hidden>
+        <button type="button" data-tim-pause>Pause</button>
+        <button type="button" data-tim-suivant>Exemple suivant</button>
       </div>
       {% endif %}
     </div>

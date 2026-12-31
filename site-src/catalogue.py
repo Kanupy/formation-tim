@@ -70,7 +70,7 @@ def menu(modules):
         for f in sorted(dossier.glob("*.md")):
             if f.name != "README.md":
                 pages.append({titre_page(f): f"modules/{m['dossier']}/{f.name}"})
-        nav.append({f"Module {m['numero']} : {m['titre']}": pages})
+        nav.append({f"{m['numero']} · {m['titre']}": pages})
     return nav
 
 

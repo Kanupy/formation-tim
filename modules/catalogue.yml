@@ -163,3 +163,16 @@
       - "catégorie : hémorragie du postpartum"
       - "sous-catégorie : autres hémorragies immédiates (atonie de l'utérus)"
       - "extension : sévère"
+
+- numero: "11"
+  titre: Accident vasculaire cérébral
+  domaine: Neurologie
+  resume: Distinguer infarctus, hémorragie et AIT, coder les déficits, et savoir quand l'AVC devient une séquelle.
+  dossier: 11-avc
+  duree: 3 h 30
+  etat: Référentiels 2026, textes 2027 vérifiés
+  exemple:
+    code: ["I63", ".4"]
+    parties:
+      - "catégorie : infarctus cérébral"
+      - "sous-catégorie : embolie d'une artère cérébrale"

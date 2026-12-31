@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 658" width="1000" height="658" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Le même AVC, plusieurs codages</title>
+<desc id="d">Phase aiguë, le patient reste en MCO : premier séjour, urgences et unité neurovasculaire, DP I60 à I63 ; mutation ou transfert vers un autre hôpital MCO, même DP I60 à I63. Puis le patient quitte le MCO, pour son domicile ou un SMR. S&#x27;il revient en MCO : avec des séquelles, coder le motif du séjour et la séquelle, avec I69 en DAS ou en DR, jamais en DP ; sans séquelle, Z86.70 ; avec un nouvel AVC confirmé par l&#x27;imagerie, de nouveau I60 à I63.</desc>
+<rect width="1000" height="658" rx="14" fill="#FFFFFF"/>
+<text x="500" y="42" font-size="24" fill="#0E5E6F" font-weight="bold" text-anchor="middle">Le même AVC, plusieurs codages</text>
+<rect x="20" y="64" width="960" height="206" rx="14" fill="#F2F9F4" stroke="#7DB88B" stroke-width="2"/><text x="40" y="94" font-size="18" fill="#1F5A2A" font-weight="bold">Phase aiguë : le patient n&#x27;a pas quitté le MCO</text>
+<rect x="40" y="110" width="420" height="144" rx="12" fill="#FFFFFF" stroke="#7DB88B" stroke-width="2"/><text x="56" y="140" font-size="17" fill="#1F5A2A" font-weight="bold">Premier séjour</text>
+<text x="56" y="166.0" font-size="16" fill="#222">Urgences, unité neurovasculaire…</text>
+<rect x="56" y="208" width="132" height="32" rx="16.0" fill="#C2410F"/><text x="122.1" y="229.5" font-size="18" fill="#FFFFFF" font-weight="bold" text-anchor="middle">I60 à I63</text>
+<path d="M464 182 L528.0 182.0" stroke="#0E5E6F" stroke-width="4"/><path d="M536 182 L524.6 175.8 L524.6 188.2 Z" fill="#0E5E6F"/>
+<rect x="540" y="110" width="420" height="144" rx="12" fill="#FFFFFF" stroke="#7DB88B" stroke-width="2"/><text x="556" y="140" font-size="17" fill="#1F5A2A" font-weight="bold">Mutation ou transfert en MCO</text>
+<text x="556" y="166.0" font-size="16" fill="#222">L&#x27;AVC est toujours le sujet des soins</text>
+<rect x="556" y="208" width="132" height="32" rx="16.0" fill="#C2410F"/><text x="622.1" y="229.5" font-size="18" fill="#FFFFFF" font-weight="bold" text-anchor="middle">I60 à I63</text>
+<path d="M500 272 L500.0 304.0" stroke="#0E5E6F" stroke-width="4"/><path d="M500 312 L506.2 300.6 L493.8 300.6 Z" fill="#0E5E6F"/>
+<rect x="250" y="314" width="500" height="50" rx="25" fill="#0E5E6F"/><text x="500" y="346" font-size="19" fill="#FFFFFF" font-weight="bold" text-anchor="middle">Il quitte le MCO : domicile ou SMR</text>
+<text x="500" y="394" font-size="17" fill="#0E5E6F" font-weight="bold" text-anchor="middle">Puis il revient en MCO :</text>
+<path d="M500 404 L180.0 435.2" stroke="#0E5E6F" stroke-width="4"/><path d="M172 436 L184.0 441.1 L182.7 428.7 Z" fill="#0E5E6F"/>
+<path d="M500 404 L500.0 428.0" stroke="#0E5E6F" stroke-width="4"/><path d="M500 436 L506.2 424.6 L493.8 424.6 Z" fill="#0E5E6F"/>
+<path d="M500 404 L820.0 435.2" stroke="#0E5E6F" stroke-width="4"/><path d="M828 436 L817.3 428.7 L816.0 441.1 Z" fill="#0E5E6F"/>
+<rect x="20" y="440" width="304" height="198" rx="12" fill="#FFF7E3" stroke="#D9A521" stroke-width="2"/><text x="36" y="470" font-size="17" fill="#6B4E00" font-weight="bold">Il garde une séquelle</text>
+<text x="36" y="496.0" font-size="16" fill="#222">Coder le motif et la séquelle,</text>
+<text x="36" y="518.08" font-size="16" fill="#222">puis I69 en DAS ou en DR.</text>
+<text x="36" y="540.16" font-size="16" fill="#222">Jamais I69 en DP.</text>
+<rect x="36" y="592" width="83" height="32" rx="16.0" fill="#C2410F"/><text x="77.6" y="613.5" font-size="18" fill="#FFFFFF" font-weight="bold" text-anchor="middle">I69.-</text>
+<rect x="348" y="440" width="304" height="198" rx="12" fill="#EAF4F7" stroke="#0E5E6F" stroke-width="2"/><text x="364" y="470" font-size="17" fill="#0E5E6F" font-weight="bold">Il ne reste aucune séquelle</text>
+<text x="364" y="496.0" font-size="16" fill="#222">L&#x27;AVC est un antécédent.</text>
+<rect x="364" y="592" width="95" height="32" rx="16.0" fill="#C2410F"/><text x="411.7" y="613.5" font-size="18" fill="#FFFFFF" font-weight="bold" text-anchor="middle">Z86.70</text>
+<rect x="676" y="440" width="304" height="198" rx="12" fill="#FDECE8" stroke="#D9482B" stroke-width="2"/><text x="692" y="470" font-size="17" fill="#8A2510" font-weight="bold">Il fait un nouvel AVC</text>
+<text x="692" y="496.0" font-size="16" fill="#222">Confirmé par l&#x27;imagerie :</text>
+<text x="692" y="518.08" font-size="16" fill="#222">c&#x27;est une nouvelle phase aiguë.</text>
+<rect x="692" y="592" width="132" height="32" rx="16.0" fill="#C2410F"/><text x="758.1" y="613.5" font-size="18" fill="#FFFFFF" font-weight="bold" text-anchor="middle">I60 à I63</text>
+</svg>

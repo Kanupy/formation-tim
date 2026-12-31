@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 1362" width="400" height="1362" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Boucher ou saigner : quatre mécanismes</title>
+<desc id="d">Animation. Infarctus cérébral : un caillot bouche une artère, la zone d&#x27;aval meurt, code I63. AIT : le caillot disparaît à temps, l&#x27;imagerie ne montre pas d&#x27;infarctus, code G45. Hémorragie intracérébrale : une petite artère se rompt dans le cerveau, code I61. Hémorragie sous-arachnoïdienne : un anévrisme se rompt à la surface du cerveau, code I60.</desc>
+<style>
+.f { animation: flot 1.2s linear infinite; }
+.k { animation: caillot 6s ease-in-out infinite; }
+.a { animation: aval 6s linear infinite; }
+.s { animation: sang 4s ease-out infinite; transform-box: fill-box; transform-origin: 50% 50%; }
+@keyframes flot { to { stroke-dashoffset: -24; } }
+@keyframes caillot { 0%, 45% { opacity: 1; } 60%, 92% { opacity: 0; } 100% { opacity: 1; } }
+@keyframes aval { 0%, 50% { opacity: 0; } 62%, 90% { opacity: 1; } 98%, 100% { opacity: 0; } }
+@keyframes sang { 0% { transform: scale(.55); } 60%, 100% { transform: scale(1); } }
+@media (prefers-reduced-motion: reduce) { .f, .k, .a, .s { animation: none !important; } }
+</style>
+<rect width="400" height="1362" rx="14" fill="#FFFFFF"/>
+<text x="200" y="34" font-size="20" fill="#0E5E6F" font-weight="bold" text-anchor="middle">Boucher ou saigner :</text>
+<text x="200" y="60" font-size="20" fill="#0E5E6F" font-weight="bold" text-anchor="middle">quatre mécanismes</text>
+<text x="14" y="96" font-size="17" fill="#6B4E00" font-weight="bold">L&#x27;artère se BOUCHE</text>
+<rect x="12" y="108" width="376" height="288" rx="12" fill="#FFF7E3" stroke="#D9A521" stroke-width="2"/>
+<text x="26" y="138" font-size="18" fill="#6B4E00" font-weight="bold">Infarctus cérébral</text>
+<g transform="translate(20,150)"><ellipse cx="180" cy="75" rx="172" ry="68" fill="#F6DDD6" stroke="#D8A99C" stroke-width="2"/><path d="M200 14 A172 68 0 0 1 200 136 Z" fill="#A9A3B0"/><path d="M8 75 H200" stroke="#B3261E" stroke-width="22" stroke-linecap="round"/><path d="M200 75 H330" stroke="#D9B5B0" stroke-width="22" stroke-linecap="round"/><path class="f" d="M20 75 H168" stroke="#FFFFFF" stroke-width="4" stroke-dasharray="8 16" stroke-linecap="round" fill="none"/><ellipse cx="196" cy="75" rx="20" ry="13" fill="#4A0F0B"/></g>
+<text x="26" y="316.0" font-size="15.5" fill="#222">Un caillot bouche une artère.</text>
+<text x="26" y="337.39" font-size="15.5" fill="#222">La zone d&#x27;aval meurt.</text>
+<rect x="26" y="352" width="87" height="33" rx="16.5" fill="#C2410F"/><text x="69.3" y="374.5" font-size="19" fill="#FFFFFF" font-weight="bold" text-anchor="middle">I63.-</text>
+<rect x="12" y="408" width="376" height="288" rx="12" fill="#F2F9F4" stroke="#7DB88B" stroke-width="2"/>
+<text x="26" y="438" font-size="18" fill="#1F5A2A" font-weight="bold">AIT : accident transitoire</text>
+<g transform="translate(20,450)"><ellipse cx="180" cy="75" rx="172" ry="68" fill="#F6DDD6" stroke="#D8A99C" stroke-width="2"/><path d="M8 75 H330" stroke="#B3261E" stroke-width="22" stroke-linecap="round"/><path class="f" d="M20 75 H168" stroke="#FFFFFF" stroke-width="4" stroke-dasharray="8 16" stroke-linecap="round" fill="none"/><g class="a"><path class="f" d="M176 75 H326" stroke="#FFFFFF" stroke-width="4" stroke-dasharray="8 16" stroke-linecap="round" fill="none"/></g><ellipse class="k" cx="196" cy="75" rx="20" ry="13" fill="#4A0F0B"/></g>
+<text x="26" y="616.0" font-size="15.5" fill="#222">Le caillot disparaît à temps.</text>
+<text x="26" y="637.39" font-size="15.5" fill="#222">Imagerie : pas d&#x27;infarctus.</text>
+<rect x="26" y="652" width="87" height="33" rx="16.5" fill="#C2410F"/><text x="69.3" y="674.5" font-size="19" fill="#FFFFFF" font-weight="bold" text-anchor="middle">G45.-</text>
+<text x="14" y="726" font-size="17" fill="#8A2510" font-weight="bold">L&#x27;artère se ROMPT</text>
+<rect x="12" y="738" width="376" height="288" rx="12" fill="#FDECE8" stroke="#D9482B" stroke-width="2"/>
+<text x="26" y="768" font-size="18" fill="#8A2510" font-weight="bold">Hémorragie intracérébrale</text>
+<g transform="translate(20,780)"><ellipse cx="180" cy="75" rx="172" ry="68" fill="#F6DDD6" stroke="#D8A99C" stroke-width="2"/><path d="M8 75 H190" stroke="#B3261E" stroke-width="16" stroke-linecap="round"/><path d="M222 75 H330" stroke="#D9B5B0" stroke-width="16" stroke-linecap="round"/><path class="f" d="M20 75 H170" stroke="#FFFFFF" stroke-width="4" stroke-dasharray="8 16" stroke-linecap="round" fill="none"/><path class="s" d="M160 78 Q158 38 200 36 Q250 30 256 70 Q262 116 214 116 Q166 118 160 78 Z" fill="#7F1710"/></g>
+<text x="26" y="946.0" font-size="15.5" fill="#222">Une petite artère se rompt</text>
+<text x="26" y="967.39" font-size="15.5" fill="#222">dans le cerveau : un hématome.</text>
+<rect x="26" y="982" width="87" height="33" rx="16.5" fill="#C2410F"/><text x="69.3" y="1004.5" font-size="19" fill="#FFFFFF" font-weight="bold" text-anchor="middle">I61.-</text>
+<rect x="12" y="1038" width="376" height="310" rx="12" fill="#F3EEF8" stroke="#5B2A86" stroke-width="2"/>
+<text x="26" y="1068" font-size="18" fill="#5B2A86" font-weight="bold">Hémorragie</text>
+<text x="26" y="1090" font-size="18" fill="#5B2A86" font-weight="bold">sous-arachnoïdienne</text>
+<g transform="translate(20,1102)"><ellipse cx="180" cy="86" rx="172" ry="62" fill="#F6DDD6" stroke="#D8A99C" stroke-width="2"/><path class="s" d="M90 42 Q180 -14 290 44 Q180 14 90 42 Z" fill="#7F1710"/><path d="M40 62 Q180 26 330 66" stroke="#B3261E" stroke-width="12" fill="none" stroke-linecap="round"/><circle cx="186" cy="26" r="17" fill="#B3261E" stroke="#4A0F0B" stroke-width="2.5"/><path d="M178 13 l8 8 l7 -10" stroke="#FFFFFF" stroke-width="3" fill="none"/></g>
+<text x="26" y="1268.0" font-size="15.5" fill="#222">Un anévrisme se rompt</text>
+<text x="26" y="1289.39" font-size="15.5" fill="#222">à la surface du cerveau.</text>
+<rect x="26" y="1304" width="87" height="33" rx="16.5" fill="#C2410F"/><text x="69.3" y="1326.5" font-size="19" fill="#FFFFFF" font-weight="bold" text-anchor="middle">I60.-</text>
+</svg>

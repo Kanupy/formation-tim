@@ -24,6 +24,7 @@ Quand un module a été relu, compléter `relecteur` et `relu_le` dans le catalo
 
 - Un dessin `images/x.svg` (1000 de large) s'accompagne d'une version verticale `images/x-mobile.svg` (400 de large, texte de 15 au moins). Le site l'affiche tout seul sur téléphone ; dans le Markdown, on n'insère que `images/x.svg`.
 - Un code ou un seuil modifié dans un dessin doit l'être **dans les deux versions**.
+- La balise `<svg>` porte `width` et `height` en plus de `viewBox` (par exemple `width="1000" height="620" viewBox="0 0 1000 620"`). Sans eux, le dessin s'affiche avec une largeur nulle ; la construction du site s'arrête si l'un manque.
 - Les animations sont en CSS dans le SVG et s'arrêtent si le lecteur a réduit les animations (`prefers-reduced-motion`). Le site leur ajoute un bouton « Pause » : rien à écrire en plus.
 
 ## Fiche mémo

@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 640" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" role="img" aria-labelledby="t d">
+<svg width="1000" height="640" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 640" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" role="img" aria-labelledby="t d">
 <title id="t">Du choc aux défaillances d'organes</title>
 <desc id="d">Au centre, l'état de choc : les organes reçoivent trop peu de sang et d'oxygène, les cellules produisent des lactates. Autour, les défaillances d'organes qui en découlent et leur code CIM-10 le plus courant : cerveau (confusion, coma, R40.28), poumons (insuffisance respiratoire aiguë J96.0-, SDRA J80), cœur (arrêt cardiaque réanimé I46.0), reins (insuffisance rénale aiguë N17.-), foie (insuffisance hépatique aiguë K72.0), coagulation (CIVD D65). Chaque défaillance prise en charge se code en plus du choc.</desc>
 <defs><marker id="ao" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#E4572E"/></marker></defs>

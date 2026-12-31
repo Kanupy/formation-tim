@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 576" width="1000" height="576" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Du soin au fichier national : le circuit du RIM-P</title>
+<desc id="d">Le temps complet, l'accueil familial thérapeutique et le temps partiel produisent des RPS, un par séquence. L'ambulatoire produit des RAA, un relevé d'actes. Le logiciel DRUIDES les rend anonymes : RPSA et R3A. Ils sont envoyés chaque mois sur e-PMSI et servent au financement et à la connaissance.</desc>
+<rect width="1000" height="576" rx="14" fill="#FFFFFF"/>
+<text x="500" y="38" font-size="22" fill="#0E5E6F" font-weight="bold" text-anchor="middle">Du soin au fichier national : le circuit du RIM-P</text>
+<rect x="20" y="62" width="614" height="386" rx="14" fill="#FAFAF7" stroke="#999" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="40" y="90" font-size="15.5" fill="#444" font-weight="bold" text-anchor="start">Dans l'établissement : secret professionnel</text>
+<rect x="40" y="106" width="290" height="68" rx="12" fill="#FFFFFF" stroke="#0E5E6F" stroke-width="2"/>
+<text x="185" y="135" font-size="17" fill="#222" font-weight="bold" text-anchor="middle">Temps complet</text>
+<text x="185" y="158" font-size="15" fill="#444" text-anchor="middle">temps plein, post-aigus, crise…</text>
+<path d="M338 140 L392 140 M382 133 L392 140 L382 147" fill="none" stroke="#555" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="40" y="190" width="290" height="68" rx="12" fill="#FFFFFF" stroke="#0E5E6F" stroke-width="2"/>
+<text x="185" y="219" font-size="17" fill="#222" font-weight="bold" text-anchor="middle">Accueil familial</text>
+<text x="185" y="242" font-size="15" fill="#444" text-anchor="middle">famille d'accueil</text>
+<path d="M338 224 L392 224 M382 217 L392 224 L382 231" fill="none" stroke="#555" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="40" y="274" width="290" height="68" rx="12" fill="#FFFFFF" stroke="#0E5E6F" stroke-width="2"/>
+<text x="185" y="303" font-size="17" fill="#222" font-weight="bold" text-anchor="middle">Temps partiel</text>
+<text x="185" y="326" font-size="15" fill="#444" text-anchor="middle">hôpital de jour, de nuit</text>
+<path d="M338 308 L392 308 M382 301 L392 308 L382 315" fill="none" stroke="#555" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="40" y="364" width="290" height="68" rx="12" fill="#FFFFFF" stroke="#E4572E" stroke-width="2"/>
+<text x="185" y="393" font-size="17" fill="#222" font-weight="bold" text-anchor="middle">Ambulatoire</text>
+<text x="185" y="416" font-size="15" fill="#444" text-anchor="middle">CMP, domicile, liaison…</text>
+<path d="M338 398 L392 398 M382 391 L392 398 L382 405" fill="none" stroke="#555" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="400" y="106" width="220" height="236" rx="12" fill="#EAF5F7" stroke="#0E5E6F" stroke-width="2"/>
+<text x="510" y="190" font-size="28" fill="#0E5E6F" font-weight="bold" text-anchor="middle">RPS</text>
+<text x="510" y="222" font-size="16" fill="#222" text-anchor="middle">résumé par séquence</text>
+<text x="510" y="274" font-size="15" fill="#444" text-anchor="middle">diagnostic, journées,</text>
+<text x="510" y="294" font-size="15" fill="#444" text-anchor="middle">mode légal</text>
+<rect x="400" y="364" width="220" height="68" rx="12" fill="#FDEDE8" stroke="#E4572E" stroke-width="2"/>
+<text x="510" y="393" font-size="23" fill="#A8322B" font-weight="bold" text-anchor="middle">RAA</text>
+<text x="510" y="417" font-size="15" fill="#222" text-anchor="middle">relevé d'actes EDGARX</text>
+<path d="M628 224 L720 224 M710 217 L720 224 L710 231" fill="none" stroke="#555" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M628 398 L720 398 M710 391 L720 398 L710 405" fill="none" stroke="#555" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="680" y="300" font-size="15" fill="#444" font-weight="bold" text-anchor="middle">DRUIDES</text>
+<text x="680" y="321" font-size="15" fill="#444" text-anchor="middle">rend</text>
+<text x="680" y="341" font-size="15" fill="#444" text-anchor="middle">anonyme</text>
+<rect x="726" y="62" width="262" height="386" rx="14" fill="#FAFAF7" stroke="#999" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="857" y="90" font-size="15.5" fill="#444" font-weight="bold" text-anchor="middle">Envoi mensuel sur e-PMSI</text>
+<rect x="738" y="106" width="238" height="236" rx="12" fill="#EAF5F7" stroke="#0E5E6F" stroke-width="2"/>
+<text x="857" y="216" font-size="28" fill="#0E5E6F" font-weight="bold" text-anchor="middle">RPSA</text>
+<text x="857" y="248" font-size="16" fill="#222" text-anchor="middle">RPS anonyme</text>
+<rect x="738" y="364" width="238" height="68" rx="12" fill="#FDEDE8" stroke="#E4572E" stroke-width="2"/>
+<text x="857" y="393" font-size="23" fill="#A8322B" font-weight="bold" text-anchor="middle">R3A</text>
+<text x="857" y="417" font-size="15" fill="#222" text-anchor="middle">RAA anonyme</text>
+<path d="M857 454 L857 482 M850 472 L857 482 L864 472" fill="none" stroke="#555" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="560" y="490" width="200" height="60" rx="12" fill="#FFFFFF" stroke="#888" stroke-width="2"/>
+<text x="660" y="526" font-size="17" fill="#222" font-weight="bold" text-anchor="middle">Financement</text>
+<rect x="780" y="490" width="200" height="60" rx="12" fill="#FFFFFF" stroke="#888" stroke-width="2"/>
+<text x="880" y="526" font-size="17" fill="#222" font-weight="bold" text-anchor="middle">Connaissance</text>
+<text x="40" y="500" font-size="16" fill="#222" text-anchor="start">Le séjour réunit les séquences d'une même</text>
+<text x="40" y="524" font-size="16" fill="#222" text-anchor="start">forme de prise en charge. L'identifiant du</text>
+<text x="40" y="548" font-size="16" fill="#222" text-anchor="start">patient (IPP) relie séjours et actes.</text>
+</svg>

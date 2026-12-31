@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 936" width="400" height="936" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Le circuit du RIM-P</title>
+<desc id="d">Le temps complet, l'accueil familial thérapeutique et le temps partiel produisent des RPS, un par séquence. L'ambulatoire produit des RAA, un relevé d'actes. Le logiciel DRUIDES les rend anonymes : RPSA et R3A. Ils sont envoyés chaque mois sur e-PMSI et servent au financement et à la connaissance.</desc>
+<rect width="400" height="936" rx="14" fill="#FFFFFF"/>
+<text x="200" y="32" font-size="19" fill="#0E5E6F" font-weight="bold" text-anchor="middle">Le circuit du RIM-P</text>
+<rect x="8" y="50" width="384" height="606" rx="14" fill="#FAFAF7" stroke="#999" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="200" y="76" font-size="15.5" fill="#444" font-weight="bold" text-anchor="middle">Établissement : secret professionnel</text>
+<rect x="24" y="90" width="352" height="62" rx="12" fill="#FFFFFF" stroke="#0E5E6F" stroke-width="2"/>
+<text x="200" y="117" font-size="16.5" fill="#222" font-weight="bold" text-anchor="middle">Temps complet</text>
+<text x="200" y="139" font-size="15" fill="#444" text-anchor="middle">temps plein, post-aigus, crise…</text>
+<rect x="24" y="160" width="352" height="62" rx="12" fill="#FFFFFF" stroke="#0E5E6F" stroke-width="2"/>
+<text x="200" y="187" font-size="16.5" fill="#222" font-weight="bold" text-anchor="middle">Accueil familial</text>
+<text x="200" y="209" font-size="15" fill="#444" text-anchor="middle">famille d'accueil</text>
+<rect x="24" y="230" width="352" height="62" rx="12" fill="#FFFFFF" stroke="#0E5E6F" stroke-width="2"/>
+<text x="200" y="257" font-size="16.5" fill="#222" font-weight="bold" text-anchor="middle">Temps partiel</text>
+<text x="200" y="279" font-size="15" fill="#444" text-anchor="middle">hôpital de jour, de nuit</text>
+<path d="M200 298 L200 324 M193 314 L200 324 L207 314" fill="none" stroke="#555" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="332" width="352" height="88" rx="12" fill="#EAF5F7" stroke="#0E5E6F" stroke-width="2"/>
+<text x="200" y="368" font-size="25" fill="#0E5E6F" font-weight="bold" text-anchor="middle">RPS</text>
+<text x="200" y="398" font-size="15.5" fill="#222" text-anchor="middle">un résumé par séquence</text>
+<rect x="24" y="440" width="352" height="62" rx="12" fill="#FFFFFF" stroke="#E4572E" stroke-width="2"/>
+<text x="200" y="467" font-size="16.5" fill="#222" font-weight="bold" text-anchor="middle">Ambulatoire</text>
+<text x="200" y="489" font-size="15" fill="#444" text-anchor="middle">CMP, domicile, liaison…</text>
+<path d="M200 508 L200 534 M193 524 L200 534 L207 524" fill="none" stroke="#555" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="542" width="352" height="88" rx="12" fill="#FDEDE8" stroke="#E4572E" stroke-width="2"/>
+<text x="200" y="578" font-size="25" fill="#A8322B" font-weight="bold" text-anchor="middle">RAA</text>
+<text x="200" y="608" font-size="15.5" fill="#222" text-anchor="middle">relevé d'actes EDGARX</text>
+<path d="M200 662 L200 698 M193 688 L200 698 L207 688" fill="none" stroke="#555" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="216" y="686" font-size="15" fill="#444" font-weight="bold" text-anchor="start">DRUIDES anonymise</text>
+<rect x="24" y="708" width="170" height="76" rx="12" fill="#EAF5F7" stroke="#0E5E6F" stroke-width="2"/>
+<text x="109" y="742" font-size="22" fill="#0E5E6F" font-weight="bold" text-anchor="middle">RPSA</text>
+<text x="109" y="768" font-size="15" fill="#222" text-anchor="middle">RPS anonyme</text>
+<rect x="206" y="708" width="170" height="76" rx="12" fill="#FDEDE8" stroke="#E4572E" stroke-width="2"/>
+<text x="291" y="742" font-size="22" fill="#A8322B" font-weight="bold" text-anchor="middle">R3A</text>
+<text x="291" y="768" font-size="15" fill="#222" text-anchor="middle">RAA anonyme</text>
+<text x="200" y="812" font-size="16" fill="#222" font-weight="bold" text-anchor="middle">Envoi chaque mois sur e-PMSI</text>
+<path d="M200 822 L200 850 M193 840 L200 850 L207 840" fill="none" stroke="#555" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="860" width="170" height="56" rx="12" fill="#FFFFFF" stroke="#888" stroke-width="2"/>
+<text x="109" y="894" font-size="16" fill="#222" font-weight="bold" text-anchor="middle">Financement</text>
+<rect x="206" y="860" width="170" height="56" rx="12" fill="#FFFFFF" stroke="#888" stroke-width="2"/>
+<text x="291" y="894" font-size="16" fill="#222" font-weight="bold" text-anchor="middle">Connaissance</text>
+</svg>

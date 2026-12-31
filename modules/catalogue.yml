@@ -203,3 +203,17 @@
     parties:
       - "catégorie : infarctus cérébral"
       - "sous-catégorie : embolie d'une artère cérébrale"
+
+- numero: "16"
+  titre: Diabète
+  domaine: Endocrinologie
+  resume: Distinguer les types de diabète, coder complications, urgences et pied diabétique, et savoir quand le diabète est le DP.
+  dossier: 16-diabete
+  duree: 3 h 30
+  etat: Référentiels 2026, textes 2027 vérifiés
+  exemple:
+    code: ["E11", ".4", "0"]
+    parties:
+      - "catégorie : diabète de type 2"
+      - "sous-catégorie : avec complications neurologiques"
+      - "extension : insulinotraité au long cours"

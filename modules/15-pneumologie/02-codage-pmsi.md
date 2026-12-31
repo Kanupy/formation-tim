@@ -234,7 +234,7 @@ Un patient qui prend encore des anticoagulants pour une embolie **passée**, san
 
 - **J91** : l'épanchement peut être codé en DAS dès qu'il est **mentionné**, quelle que soit son abondance. L'imagerie suffit (AGORA n° 64986).
 - Séjour pour **évacuer un épanchement** : l'épanchement (J90, J91 ou J94.-) est le DP.
-- **Cancer bronchique** (C34.-) : bilan, chimiothérapie, métastases et soins palliatifs voir le [module 14](../14-cancerologie/02-codage-pmsi.md).
+- **Cancer bronchique** (C34.-), bilan, chimiothérapie, métastases et soins palliatifs : voir le [module 14](../14-cancerologie/02-codage-pmsi.md).
 
 ## 2.7 CMA : les pièges des listes d'exclusion
 

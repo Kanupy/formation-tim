@@ -34,6 +34,7 @@ Chaque module clinique associe :
 | 06 | [Sepsis et choc septique](modules/06-sepsis/) | 2026 (textes 2027 vérifiés) |
 | 09 | [Coder les soins critiques](modules/09-soins-critiques/) : IGS II, suppléments, autorisations | 2026 |
 | 10 | [Obstétrique](modules/10-obstetrique/) | 2026 (textes 2027 vérifiés) |
+| 15 | [Pneumologie](modules/15-pneumologie/) : pneumopathies, BPCO, insuffisance respiratoire aiguë, embolie pulmonaire | 2026 (textes 2027 vérifiés) |
 
 ## Utilisation
 

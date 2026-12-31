@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 570" width="1000" height="570" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Insuffisance respiratoire aiguë : deux types</title>
+<desc id="d">Trois alvéoles au contact du sang. Normal : l'oxygène passe dans le sang et le gaz carbonique en sort ; PaO2 80 à 100, PaCO2 35 à 45 mmHg. Type I, hypoxique : l'alvéole est pleine de pus ou d'eau, l'oxygène ne passe plus ; PaO2 inférieure à 60, PaCO2 normale ou basse ; J96.00. Type II, hypercapnique : la bronche est presque fermée, l'air n'est plus renouvelé, le gaz carbonique s'accumule ; PaO2 inférieure à 60, PaCO2 supérieure à 45 ; J96.01.</desc>
+<rect width="1000" height="570" rx="14" fill="#FFFFFF"/>
+<text x="500" y="42" font-size="24" fill="#0E5E6F" font-weight="bold" text-anchor="middle">Insuffisance respiratoire aiguë : deux types</text>
+<g transform="translate(16,66)"><rect width="312" height="452" rx="12" fill="#F2F9F4" stroke="#7DB88B" stroke-width="2"/><text x="156" y="32" font-size="18" fill="#0E5E6F" font-weight="bold" text-anchor="middle">Normal</text>
+<text x="156" y="55" font-size="15.5" fill="#22333B" font-weight="normal" text-anchor="middle">l'air et le sang échangent</text>
+<path d="M139.0 70 V112 M173.0 70 V112" stroke="#A8553F" stroke-width="5"/><circle cx="156" cy="170" r="62" fill="#FFFFFF" stroke="#A8553F" stroke-width="5"/><rect x="141.5" y="100" width="29" height="16" fill="#fff"/><path d="M20 262 Q156 236 292 262 V300 Q156 274 20 300 Z" fill="#D9482B"/><text x="156" y="277" font-size="15.5" fill="#fff" font-weight="bold" text-anchor="middle">sang</text>
+<path d="M130 196 L130.0 236.0" stroke="#1F78B4" stroke-width="6" fill="none"/><polygon points="130.0,246.0 121.8,232.3 138.2,232.3" fill="#1F78B4"/><path d="M182 246 L182.0 206.0" stroke="#C2410F" stroke-width="6" fill="none"/><polygon points="182.0,196.0 190.2,209.7 173.8,209.7" fill="#C2410F"/><text x="128" y="184" font-size="17" fill="#1F78B4" font-weight="bold" text-anchor="middle">O₂</text>
+<text x="184" y="184" font-size="17" fill="#C2410F" font-weight="bold" text-anchor="middle">CO₂</text>
+<text x="156" y="330" font-size="16" fill="#1F78B4" font-weight="bold" text-anchor="middle">PaO₂ : 80 à 100 mmHg</text>
+<text x="156" y="354" font-size="16" fill="#C2410F" font-weight="bold" text-anchor="middle">PaCO₂ : 35 à 45 mmHg</text>
+<text x="156" y="404" font-size="16" fill="#22333B" font-weight="normal" text-anchor="middle">pas de code J96</text>
+</g><g transform="translate(344,66)"><rect width="312" height="452" rx="12" fill="#F4FAFB" stroke="#9CCFD8" stroke-width="2"/><text x="156" y="32" font-size="18" fill="#0E5E6F" font-weight="bold" text-anchor="middle">Type I : hypoxique</text>
+<text x="156" y="55" font-size="15.5" fill="#22333B" font-weight="normal" text-anchor="middle">l'oxygène ne passe plus</text>
+<path d="M139.0 70 V112 M173.0 70 V112" stroke="#A8553F" stroke-width="5"/><circle cx="156" cy="170" r="62" fill="#FFFFFF" stroke="#A8553F" stroke-width="5"/><rect x="141.5" y="100" width="29" height="16" fill="#fff"/><path d="M97 162 Q126 152 156 162 T215 162 A60 60 0 0 1 97 162 Z" fill="#F3D26B"/><text x="160" y="204" font-size="15" fill="#5A4300" font-weight="bold" text-anchor="middle">pus, eau</text>
+<path d="M20 262 Q156 236 292 262 V300 Q156 274 20 300 Z" fill="#8C5A7B"/><text x="156" y="277" font-size="15.5" fill="#fff" font-weight="bold" text-anchor="middle">sang</text>
+<text x="130" y="136" font-size="17" fill="#1F78B4" font-weight="bold" text-anchor="middle">O₂</text>
+<text x="182" y="144" font-size="17" fill="#C2410F" font-weight="bold" text-anchor="middle">CO₂</text>
+<path d="M130 142 L130.0 160.0" stroke="#1F78B4" stroke-width="6" fill="none"/><polygon points="130.0,170.0 121.8,156.3 138.2,156.3" fill="#1F78B4"/><path d="M119 166 l22 20 M141 166 l-22 20" stroke="#D9482B" stroke-width="5"/><path d="M240 250 L229.0 215.5" stroke="#C2410F" stroke-width="6" fill="none"/><polygon points="226.0,206.0 238.0,216.6 222.3,221.6" fill="#C2410F"/><text x="156" y="330" font-size="16" fill="#1F78B4" font-weight="bold" text-anchor="middle">PaO₂ : moins de 60 mmHg</text>
+<text x="156" y="354" font-size="16" fill="#C2410F" font-weight="bold" text-anchor="middle">PaCO₂ : normale ou basse</text>
+<text x="156" y="384" font-size="15" fill="#22333B" font-weight="normal" text-anchor="middle">pneumopathie, embolie</text>
+<rect x="113.3" y="404" width="85" height="29" rx="7" fill="#C2410F"/><text x="156.0" y="425" font-size="17" fill="#fff" font-weight="bold" text-anchor="middle">J96.00</text>
+</g><g transform="translate(672,66)"><rect width="312" height="452" rx="12" fill="#FFF7E3" stroke="#D9A521" stroke-width="2"/><text x="156" y="32" font-size="18" fill="#0E5E6F" font-weight="bold" text-anchor="middle">Type II : hypercapnique</text>
+<text x="156" y="55" font-size="15.5" fill="#22333B" font-weight="normal" text-anchor="middle">l'air n'est plus renouvelé</text>
+<path d="M149.0 70 V112 M163.0 70 V112" stroke="#A8553F" stroke-width="5"/><circle cx="156" cy="170" r="62" fill="#FFFFFF" stroke="#A8553F" stroke-width="5"/><rect x="151.5" y="100" width="9" height="16" fill="#fff"/><rect x="150" y="76" width="12" height="28" rx="5" fill="#D9A521"/><path d="M20 262 Q156 236 292 262 V300 Q156 274 20 300 Z" fill="#7A4E8A"/><text x="156" y="277" font-size="15.5" fill="#fff" font-weight="bold" text-anchor="middle">sang</text>
+<text x="132" y="160" font-size="17" fill="#C2410F" font-weight="bold" text-anchor="middle">CO₂</text>
+<text x="178" y="180" font-size="17" fill="#C2410F" font-weight="bold" text-anchor="middle">CO₂</text>
+<text x="140" y="204" font-size="17" fill="#C2410F" font-weight="bold" text-anchor="middle">CO₂</text>
+<text x="176" y="146" font-size="15" fill="#1F78B4" font-weight="bold" text-anchor="middle">O₂</text>
+<text x="62" y="284" font-size="16" fill="#fff" font-weight="bold" text-anchor="middle">CO₂</text>
+<text x="250" y="284" font-size="16" fill="#fff" font-weight="bold" text-anchor="middle">CO₂</text>
+<text x="156" y="330" font-size="16" fill="#1F78B4" font-weight="bold" text-anchor="middle">PaO₂ : moins de 60 mmHg</text>
+<text x="156" y="354" font-size="16" fill="#C2410F" font-weight="bold" text-anchor="middle">PaCO₂ : plus de 45 mmHg</text>
+<text x="156" y="384" font-size="15" fill="#22333B" font-weight="normal" text-anchor="middle">BPCO grave, obésité majeure</text>
+<rect x="113.3" y="404" width="85" height="29" rx="7" fill="#C2410F"/><text x="156.0" y="425" font-size="17" fill="#fff" font-weight="bold" text-anchor="middle">J96.01</text>
+</g><text x="500" y="548" font-size="16" fill="#22333B" font-weight="normal" text-anchor="middle">Pour coder J96.0- : la mention du médecin et la mesure en air ambiant (ou une ventilation artificielle).</text>
+</svg>
